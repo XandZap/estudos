@@ -467,9 +467,14 @@ const DATA = {
     "eyebrow": "FAMETRO · Medicina · Preparação N2 Institucional",
     "author": "",
     "theme": "",
-    "rev": 3,
+    "rev": 4,
     "date": "02/12/2026",
     "history": [
+      [
+        "Rev. 4",
+        "02/12/2026",
+        "Reescrita pedagógica das 26 questões objetivas inéditas: alternativas padronizadas em extensão equivalente, distratores estritamente dentro do mesmo tema/sistema (sem opções absurdas) e comentários detalhando o erro de cada alternativa incorreta."
+      ],
       [
         "Rev. 3",
         "02/12/2026",
@@ -1031,14 +1036,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual complicação clássica da meningococcemia explica integralmente o choque refratário e os distúrbios eletrolíticos/hormonais descritos?",
-          "a": "Síndrome de Waterhouse-Friderichsen (CIVD e insuficiência adrenal aguda por necrose hemorrágica bilateral das suprarrenais).",
+          "a": "Síndrome de Waterhouse-Friderichsen, cursando com CIVD e insuficiência adrenal aguda por necrose hemorrágica bilateral das suprarrenais.",
           "opts": [
-            "Síndrome de Waterhouse-Friderichsen (CIVD e insuficiência adrenal aguda por necrose hemorrágica bilateral das suprarrenais).",
-            "Síndrome Inflamatória da Reconstituição Imune (SIRI) com pan-hipopituitarismo.",
-            "Trombose venosa cerebral cortical com secreção inapropriada de ADH isolada.",
-            "Hidrocefalia obstrutiva aguda por obstrução dos forames de Luschka e Magendie."
+            "Síndrome de Waterhouse-Friderichsen, cursando com CIVD e insuficiência adrenal aguda por necrose hemorrágica bilateral das suprarrenais.",
+            "Síndrome da secreção inapropriada de ADH (SIADH), cursando com hiponatremia dilucional, hipervolemia e elevação compensatória do cortisol.",
+            "Choque séptico meningocócico com CIVD isolada e hiperaldosteronismo secundário, preservando o córtex adrenal e a glicemia basal.",
+            "Hidrocefalia obstrutiva aguda pós-meningite com compressão hipotalâmica e pan-hipopituitarismo hipertensivo sem coagulopatia."
           ],
-          "why": "A combinação de meningococcemia (diplococos Gram-negativos), púrpura fulminante/CIVD, choque refratário, hipoglicemia, hiponatremia, hipercalemia e cortisol basal inapropriadamente baixo define a Síndrome de Waterhouse-Friderichsen."
+          "why": "Correta: Waterhouse-Friderichsen explica CIVD/púrpura fulminante + choque refratário + insuficiência adrenal aguda (cortisol baixo, hipoglicemia, hiponatremia e hipercalemia). Erros das demais: SIADH não causa choque refratário, hipercalemia nem cortisol baixo; CIVD isolada com hiperaldosteronismo causaria hipocalemia e cortisol preservado; hidrocefalia obstrutiva não explica a púrpura fulminante nem o colapso adrenal agudo."
         }
       ]
     },
@@ -1096,11 +1101,11 @@ const DATA = {
           "a": "Meningite bacteriana parcialmente tratada (\"decapitada\"); manter antibioticoterapia venosa empírica completa.",
           "opts": [
             "Meningite bacteriana parcialmente tratada (\"decapitada\"); manter antibioticoterapia venosa empírica completa.",
-            "Meningite viral benigna por Enterovírus; suspender antibiótico imediatamente.",
-            "Meningite criptocócica; iniciar Anfotericina B lipossomal + Flucitosina.",
-            "Exame normal por punção traumática; dar alta com analgésico oral."
+            "Meningite viral aguda na fase inicial (primeiras 48h); suspender o antibiótico e manter apenas suporte clínico.",
+            "Meningite criptocócica em imunocompetente; trocar o esquema para anfotericina B lipossomal e flucitosina.",
+            "Punção lombar traumática sem infecção meníngea; liberar o paciente com analgésico oral e observação."
           ],
-          "why": "O uso prévio de antibiótico diminui a celularidade e negativa Gram e cultura, mas a glicose muito baixa (razão 0,26), proteína alta (165 mg/dL) e lactato elevado (42 mg/dL) confirmam o padrão bacteriano."
+          "why": "Correta: o antibiótico prévio reduz a celularidade e negativa Gram/cultura, mas glicose baixa (razão 0,26), proteína alta (165) e lactato > 35 mg/dL mantêm o padrão bacteriano. Erros: meningite viral inicial pode ter PMN, mas mantém glicose normal e lactato < 35; criptocócica tem predomínio linfocítico e não explica resposta a 48h agudas; punção traumática não consome glicose nem eleva lactato para 42 mg/dL."
         }
       ]
     },
@@ -1115,14 +1120,14 @@ const DATA = {
       "qs": [
         {
           "q": "Quais os agentes principais e a 1ª escolha empírica segundo os slides de SNC?",
-          "a": "S. aureus, S. epidermidis e bacilos Gram-negativos aeróbios (Pseudomonas/Acinetobacter); Vancomicina + Cefepime ou Ceftazidime EV.",
+          "a": "S. aureus, S. epidermidis e bacilos Gram-negativos hospitalares (Pseudomonas/Acinetobacter); iniciar Vancomicina + Cefepime ou Ceftazidime EV.",
           "opts": [
-            "S. aureus, S. epidermidis e bacilos Gram-negativos aeróbios (Pseudomonas/Acinetobacter); Vancomicina + Cefepime ou Ceftazidime EV.",
-            "Neisseria meningitidis e H. influenzae; Ceftriaxona isolada.",
-            "Listeria monocytogenes e Streptococcus agalactiae; Ampicilina + Gentamicina.",
-            "Cryptococcus neoformans; Fluconazol oral isolado."
+            "S. aureus, S. epidermidis e bacilos Gram-negativos hospitalares (Pseudomonas/Acinetobacter); iniciar Vancomicina + Cefepime ou Ceftazidime EV.",
+            "Streptococcus pneumoniae e Neisseria meningitidis; iniciar Ceftriaxona em monoterapia combinada apenas com dexametasona precoce.",
+            "Listeria monocytogenes e Streptococcus agalactiae; iniciar Ampicilina associada à Gentamicina por via endovenosa.",
+            "Staphylococcus epidermidis sensível à oxacilina e Haemophilus influenzae; iniciar Oxacilina isolada com troca da DVE."
           ],
-          "why": "Em pós-operatório de neurocirurgia/DVE, os agentes típicos são estafilococos (incluindo MRSA e coagulase-negativo) e Gram-negativos não fermentadores (Pseudomonas, Acinetobacter), exigindo Vancomicina + Cefepime/Ceftazidime (ou Meropenem)."
+          "why": "Correta: DVE/pós-neurocirurgia exige cobertura contra estafilococos (incluindo MRSA e S. epidermidis) e Gram-negativos não fermentadores (Vancomicina + Cefepime/Ceftazidime ou Meropenem). Erros: pneumococo/meningococo com ceftriaxona isolada é esquema comunitário e não cobre MRSA nem Pseudomonas; Listeria/agalactiae ocorre em neonatos, idosos ou etilistas; oxacilina isolada falha contra MRSA e Gram-negativos hospitalares."
         }
       ]
     },
@@ -1137,14 +1142,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a conduta correta quanto ao isolamento hospitalar e aos contatos íntimos?",
-          "a": "Manter precaução para gotículas até completar 24h de antibiótico eficaz, notificar imediatamente e indicar quimioprofilaxia com rifampicina (ou ceftriaxona IM / ciprofloxacino VO) aos colegas de quarto.",
+          "a": "Manter precaução para gotículas por 24h de antibiótico eficaz, notificar imediatamente e prescrever rifampicina (ou ceftriaxona IM / ciprofloxacino VO) aos colegas.",
           "opts": [
-            "Manter precaução para gotículas até completar 24h de antibiótico eficaz, notificar imediatamente e indicar quimioprofilaxia com rifampicina (ou ceftriaxona IM / ciprofloxacino VO) aos colegas de quarto.",
-            "Manter precaução para aerossóis (PFF2) até negativação de duas baciloscopias e vacinar contatos em vez de dar antibiótico.",
-            "Suspender o isolamento imediatamente após a primeira dose EV e observar os contatos sem profilaxia.",
-            "Indicar precaução de contato por 14 dias e prescrever amoxicilina por 7 dias aos contatos."
+            "Manter precaução para gotículas por 24h de antibiótico eficaz, notificar imediatamente e prescrever rifampicina (ou ceftriaxona IM / ciprofloxacino VO) aos colegas.",
+            "Manter precaução para aerossóis (máscara PFF2) por 14 dias, notificar em até 7 dias e indicar apenas vacinação meningocócica de bloqueio aos colegas.",
+            "Suspender o isolamento após 4 horas da primeira dose de ceftriaxona EV, notificar o caso e observar os colegas sem quimioprofilaxia se assintomáticos.",
+            "Manter precaução de contato e gotículas durante toda a internação, notificar o caso e prescrever amoxicilina oral por 7 dias aos colegas de quarto."
           ],
-          "why": "Na doença meningocócica (e Hib), a precaução é para gotículas por 24h de terapia eficaz, a notificação é compulsória imediata e contatos íntimos recebem quimioprofilaxia (rifampicina por 2 dias; alternativas ceftriaxona IM ou ciprofloxacino VO em adultos)."
+          "why": "Correta: gotículas por 24h de terapia eficaz + notificação imediata + quimioprofilaxia (rifampicina 2 dias, ceftriaxona IM ou ciprofloxacino VO). Erros: meningococo transmite por gotículas (não aerossóis) e a vacina demora a gerar proteção, não substituindo quimioprofilaxia; 4h de ceftriaxona ainda não descontamina a nasofaringe (precisa de 24h) e contatos íntimos não ficam só em observação; amoxicilina não erradica o estado de portador na nasofaringe."
         }
       ]
     },
@@ -1198,14 +1203,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual o diagnóstico e o manejo correto da infecção e da TARV?",
-          "a": "Meningite criptocócica (celularidade pode ser normal em HIV grave); iniciar Anfotericina B + Flucitosina por 14 dias e adiar a TARV por 4 a 6 semanas.",
+          "a": "Meningite criptocócica (celularidade pode ser normal no HIV grave); iniciar Anfotericina B + Flucitosina por 14 dias e adiar a TARV por 4 a 6 semanas.",
           "opts": [
-            "Meningite criptocócica (celularidade pode ser normal em HIV grave); iniciar Anfotericina B + Flucitosina por 14 dias e adiar a TARV por 4 a 6 semanas.",
-            "Meningite excluída pois a citometria está normal (4 células/mm³); iniciar TARV imediatamente.",
-            "Meningite tuberculosa; iniciar RHZE + dexametasona e TARV em 7 dias.",
-            "Meningite viral benigna; apenas hidratação e analgesia."
+            "Meningite criptocócica (celularidade pode ser normal no HIV grave); iniciar Anfotericina B + Flucitosina por 14 dias e adiar a TARV por 4 a 6 semanas.",
+            "Meningite criptocócica confirmada pelo CrAg; iniciar Fluconazol em monoterapia oral e introduzir a TARV em até 7 dias pelo CD4 abaixo de 50.",
+            "Meningite tuberculosa subaguda com reação cruzada no CrAg; iniciar esquema RHZE com dexametasona e introduzir TARV em até 2 semanas.",
+            "Ausência de meningite ativa por celularidade normal (4 células); realizar apenas punção de alívio e iniciar TARV imediatamente."
           ],
-          "why": "Na imunossupressão grave, a resposta celular no LCR pode ser mínima/ausente na criptococose, mas a HIC acentuada (36 cmH2O) e o CrAg positivo fecham o diagnóstico. Trata-se com Anfotericina B + Flucitosina (14d) e adia-se a TARV 4–6 semanas pelo risco de SIRI fatal."
+          "why": "Correta: no HIV avançado, a criptococose pode ter celularidade normal no LCR com HIC grave (36 cmH2O) e CrAg+; indução com Anfotericina B + Flucitosina (14d) e adiamento da TARV por 4–6 semanas (evitar SIRI fatal). Erros: fluconazol isolado não é 1ª escolha na indução e iniciar TARV em 7 dias eleva mortalidade por SIRI; CrAg positivo é altamente específico para criptococo, não TB; celularidade normal não exclui meningite criptocócica."
         }
       ]
     },
@@ -1220,14 +1225,14 @@ const DATA = {
       "qs": [
         {
           "q": "Com base nos critérios diagnósticos de encefalite dos slides, essa paciente preenche definição diagnóstica e qual antiviral empírico não deve ser atrasado?",
-          "a": "Sim (1 critério maior + 3 critérios menores: febre > 38 °C, convulsão inédita e pleocitose); iniciar Aciclovir EV empiricamente.",
+          "a": "Sim, pois soma 1 critério maior (estado mental alterado > 24h) a 3 critérios menores (febre, convulsão e pleocitose); iniciar Aciclovir EV imediatamente.",
           "opts": [
-            "Sim (1 critério maior + 3 critérios menores: febre > 38 °C, convulsão inédita e pleocitose); iniciar Aciclovir EV empiricamente.",
-            "Não, pois exige obrigatoriamente rigidez de nuca e hipoglicorraquia para definir encefalite.",
-            "Não, pois o critério maior exige coma (Glasgow ≤ 8) por mais de 72 horas.",
-            "Sim, mas a conduta inicial é apenas corticoide isolado até sair a cultura bacteriana."
+            "Sim, pois soma 1 critério maior (estado mental alterado > 24h) a 3 critérios menores (febre, convulsão e pleocitose); iniciar Aciclovir EV imediatamente.",
+            "Não, pois embora tenha alteração mental > 24h, falta sinal meníngeo clássico (rigidez de nuca) e hipoglicorraquia para confirmar encefalite.",
+            "Não, pois o critério maior exige rebaixamento em coma (Glasgow ≤ 8) por mais de 72 horas associado obrigatoriamente a alteração na RM de crânio.",
+            "Sim, porém deve-se aguardar o resultado da PCR viral no LCR antes de iniciar Aciclovir EV, mantendo apenas dexametasona como proteção neuronal."
           ],
-          "why": "Ela tem o critério maior (estado mental alterado > 24h sem outra causa) somado a 3 critérios menores (febre > 38 °C, convulsão inédita e pleocitose no LCR). Na suspeita de encefalite viral/herpética, inicia-se Aciclovir EV sem atraso."
+          "why": "Correta: preenche 1 critério maior (> 24h de alteração do estado mental) + 3 menores (febre > 38 °C, convulsão nova e pleocitose) e exige Aciclovir EV empírico sem atraso. Erros: rigidez de nuca e hipoglicorraquia pertencem às meningites bacterianas e não definem encefalite; o critério maior não exige coma nem 72h; aguardar PCR para iniciar Aciclovir piora drasticamente o prognóstico na encefalite herpética."
         }
       ]
     },
@@ -1249,7 +1254,7 @@ const DATA = {
             "F – V – V – F",
             "V – V – F – V"
           ],
-          "why": "Todas são verdadeiras: hematogênico gera abscessos múltiplos (endocardite 2–4%); dentário = anaeróbios e pós-NC = S. aureus + enterobactérias; HIV + alvo excêntrico = toxoplasmose (sulfadiazina+pirimetamina+ácido folínico); Nocardia = SMT/TMP + Imipenem."
+          "why": "Todas são verdadeiras: I (hematogênico = múltiplos; endocardite 2–4%); II (dentário = anaeróbios e pós-NC = S. aureus + enterobactérias); III (HIV + alvo excêntrico = neurotoxoplasmose); IV (Nocardia = SMT/TMP + Imipenem)."
         }
       ]
     },
@@ -1293,14 +1298,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual mecanismo e diagnóstico explicam a positividade franca do BAAR no líquido pleural desse paciente?",
-          "a": "Empiema tuberculoso decorrente de ruptura de cavidade tuberculosa para o espaço pleural.",
+          "a": "Empiema tuberculoso secundário à ruptura de cavidade pulmonar tuberculosa para o espaço pleural.",
           "opts": [
-            "Empiema tuberculoso decorrente de ruptura de cavidade tuberculosa para o espaço pleural.",
-            "Derrame pleural tuberculoso clássico por reação de hipersensibilidade paucibacilar.",
-            "Transudato por pericardite constritiva secundária.",
-            "Derrame parapneumônico simples por Streptococcus pneumoniae."
+            "Empiema tuberculoso secundário à ruptura de cavidade pulmonar tuberculosa para o espaço pleural.",
+            "Derrame pleural tuberculoso clássico mediado por hipersensibilidade tipo IV com alta carga bacilar livre.",
+            "Derrame pleural transudativo por pericardite constritiva tuberculosa, com contaminação da coleta pelo escarro.",
+            "Empiema parapneumônico simples por Streptococcus pneumoniae apresentando reação cruzada no Ziehl-Neelsen."
           ],
-          "why": "O derrame pleural tuberculoso comum é paucibacilar (reação de hipersensibilidade, BAAR geralmente negativo, ADA > 40). Quando há ruptura de caverna para a pleura, forma-se empiema tuberculoso purulento com BAAR e cultura positivos."
+          "why": "Correta: a ruptura de caverna para a pleura libera grande carga de bacilos, gerando empiema tuberculoso purulento com BAAR/cultura positivos. Erros: o derrame pleural TB por hipersensibilidade é amarelo-citrino e paucibacilar (BAAR geralmente negativo); os critérios de Light (P/S 0,74 e DHL 0,88) mostram exsudato, não transudato; pneumococo não cora como BAAR no Ziehl-Neelsen."
         }
       ]
     },
@@ -1315,14 +1320,14 @@ const DATA = {
       "qs": [
         {
           "q": "Por que a conduta do médico está incorreta e qual exame deve ser utilizado no acompanhamento mensal e na alta do isolamento?",
-          "a": "O TRM-TB pode dar falso-positivo por detectar DNA de bacilos mortos; o controle de cura e a alta do isolamento devem ser feitos pela baciloscopia (BAAR).",
+          "a": "O TRM-TB pode dar falso-positivo por amplificar DNA de bacilos mortos; o controle mensal e a alta do isolamento exigem baciloscopia (BAAR).",
           "opts": [
-            "O TRM-TB pode dar falso-positivo por detectar DNA de bacilos mortos; o controle de cura e a alta do isolamento devem ser feitos pela baciloscopia (BAAR).",
-            "O TRM-TB só detecta Mycobacterium bovis; o controle deve ser feito com PPD mensal.",
-            "O TRM-TB exige 42 dias de resultado; deve-se usar IGRA para comprovar cura.",
-            "A conduta está correta, pois o TRM-TB negativo no 2º mês permite suspender o tratamento com 2 meses."
+            "O TRM-TB pode dar falso-positivo por amplificar DNA de bacilos mortos; o controle mensal e a alta do isolamento exigem baciloscopia (BAAR).",
+            "O TRM-TB perde sensibilidade após o início da rifampicina; o controle mensal e a alta do isolamento devem ser feitos com teste IGRA seriado.",
+            "O TRM-TB detecta apenas bacilos em fase latente; o controle mensal deve ser feito com prova tuberculínica (PPD) e radiografia semanal.",
+            "A conduta está correta quanto ao pedido do exame, mas um TRM-TB negativo no 2º mês autoriza suspender o RHZE antes dos 6 meses previstos."
           ],
-          "why": "O GeneXpert amplifica DNA de bacilos viáveis ou mortos, gerando falsos-positivos durante e após o tratamento. Tanto o controle mensal quanto a retirada de precauções para aerossóis baseiam-se na baciloscopia (BAAR)."
+          "why": "Correta: o GeneXpert detecta DNA tanto de bacilos vivos quanto mortos (falso-positivo no seguimento), por isso controle mensal e alta do isolamento dependem da baciloscopia (BAAR). Erros: IGRA e PPD avaliam apenas memória imune (ILTB), nunca servindo para controle de cura de TB ativa; mesmo com negativação no 2º mês, o tratamento básico dura no mínimo 6 meses."
         }
       ]
     },
@@ -1337,14 +1342,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a conduta correta diante desse quadro?",
-          "a": "Suspender todo o esquema RHZE por preencher critério de hepatotoxicidade (sintomática com TGP ≥ 3× LSN); após normalização, reintroduzir sequencialmente R+E → H → Z.",
+          "a": "Suspender todo o esquema RHZE (sintomática com TGP ≥ 3× LSN) e, após normalização, reintroduzir sequencialmente R+E → H → Z.",
           "opts": [
-            "Suspender todo o esquema RHZE por preencher critério de hepatotoxicidade (sintomática com TGP ≥ 3× LSN); após normalização, reintroduzir sequencialmente R+E → H → Z.",
-            "Manter o RHZE pois apenas elevações > 5× LSN justificam suspensão, mesmo em sintomáticos.",
-            "Suspender apenas a piridoxina e manter RHZE, pois a vitamina B6 causa colúria.",
-            "Suspender o tratamento definitivamente até o parto por se tratar de gestante."
+            "Suspender todo o esquema RHZE (sintomática com TGP ≥ 3× LSN) e, após normalização, reintroduzir sequencialmente R+E → H → Z.",
+            "Manter o esquema RHZE completo com sintomáticos, pois a suspensão só é indicada quando as transaminases ultrapassam 5× o LSN.",
+            "Suspender apenas a piridoxina e a rifampicina, mantendo isoniazida e pirazinamida até normalização completa das transaminases.",
+            "Suspender definitivamente o esquema básico até o término da gestação, reiniciando o tratamento da TB apenas no puerpério."
           ],
-          "why": "Critérios de suspensão: ≥ 3× LSN com sintomas (icterícia, colúria, dor em HD, vômitos) ou ≥ 5× LSN assintomático. Após normalizar, reintroduz-se R+E, depois H e por último Z (a droga mais hepatotóxica). Na gestação, TB ativa não se adia."
+          "why": "Correta: paciente sintomática com TGP ≥ 3× LSN exige suspensão total do RHZE e reintrodução escalonada na ordem R+E → H → Z após melhora. Erros: o corte de 5× LSN vale para pacientes assintomáticos (em sintomáticos é ≥ 3×); piridoxina não causa hepatotoxicidade e pirazinamida é justamente a droga mais hepatotóxica (última a voltar); TB ativa na gestação nunca deve ser adiada até o parto."
         }
       ]
     },
@@ -1359,14 +1364,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a hipótese diagnóstica e a duração correta do esquema básico?",
-          "a": "Tuberculose osteoarticular (Mal de Pott); 12 meses (2 meses RHZE + 10 meses RH) e avaliação para descompressão cirúrgica se compressão medular.",
+          "a": "Tuberculose osteoarticular (Mal de Pott); esquema por 12 meses (2 meses RHZE + 10 meses RH) e avaliação cirúrgica se compressão medular.",
           "opts": [
-            "Tuberculose osteoarticular (Mal de Pott); 12 meses (2 meses RHZE + 10 meses RH) e avaliação para descompressão cirúrgica se compressão medular.",
-            "Tuberculose osteoarticular (Mal de Pott); 6 meses (2 meses RHZE + 4 meses RH), igual à forma pulmonar.",
-            "Tuberculose pleural complicada; 4 meses de esquema encurtado.",
-            "Abscesso epidural bacteriano; 14 dias de ceftriaxona isolada."
+            "Tuberculose osteoarticular (Mal de Pott); esquema por 12 meses (2 meses RHZE + 10 meses RH) e avaliação cirúrgica se compressão medular.",
+            "Tuberculose osteoarticular (Mal de Pott); esquema padrão de 6 meses (2 meses RHZE + 4 meses RH), igual às demais formas extrapulmonares.",
+            "Tuberculose ganglionar paravertebral; esquema de 9 meses (2 meses RHZE + 7 meses RH) associado obrigatoriamente a dexametasona por 8 semanas.",
+            "Espondilodiscite tuberculosa primária; esquema encurtado de 4 meses de RHZE sem manutenção devido à boa penetração óssea da rifampicina."
           ],
-          "why": "Apenas as formas meningoencefálica e osteoarticular (Mal de Pott) têm duração estendida de 12 meses (2RHZE + 10RH). A RM de coluna é o padrão-ouro para o Mal de Pott."
+          "why": "Correta: apenas TB osteoarticular (Mal de Pott) e TB meningoencefálica duram 12 meses (2RHZE + 10RH), com avaliação neurocirúrgica se déficit motor/compressão. Erros: 6 meses aplica-se à pulmonar, pleural e ganglionar, não ao Mal de Pott; não é ganglionar nem usa esquema de 9 ou 4 meses."
         }
       ]
     },
@@ -1388,7 +1393,7 @@ const DATA = {
             "V – V – F – V",
             "F – V – V – F"
           ],
-          "why": "I, II e III são verdadeiras. IV é falsa: PPD/IGRA rastreiam ILTB (memória celular Th1) e não distinguem infecção latente de TB ativa em adultos (para TB ativa usa-se TRM-TB, baciloscopia e cultura)."
+          "why": "I, II e III são verdadeiras. IV é falsa: PPD e IGRA rastreiam apenas infecção latente (memória celular Th1) e não distinguem ILTB de TB ativa em adultos (para TB ativa usam-se TRM-TB, BAAR e cultura)."
         }
       ]
     },
@@ -1406,11 +1411,11 @@ const DATA = {
           "a": "Infecção por Micobactéria Não Tuberculosa (MNT); cultura em meio específico (Löwenstein-Jensen) com identificação de espécie e teste de sensibilidade.",
           "opts": [
             "Infecção por Micobactéria Não Tuberculosa (MNT); cultura em meio específico (Löwenstein-Jensen) com identificação de espécie e teste de sensibilidade.",
-            "Infecção latente por M. tuberculosis; trocar RHZE por 3HP.",
-            "Reação cruzada vacinal pela BCG; suspender toda investigação.",
-            "Hipersensibilidade tipo III por imunocomplexos; iniciar apenas prednisona."
+            "Infecção latente pelo complexo M. tuberculosis (ILTB); suspender o esquema RHZE e iniciar esquema 3HP semanal com acompanhamento ambulatorial.",
+            "Reação cruzada tardia à vacina BCG em imunossuprimido; repetir a prova tuberculínica (PPD) e manter observação clínica sem antimicrobianos.",
+            "Tuberculose pulmonar sensível com anergia no IGRA; dobrar a dose do esquema RHZE e associar corticoide sistêmico pela imunossupressão grave."
           ],
-          "why": "As MNTs são BAAR ambientais sem fator corda e sem os antígenos ESAT-6/CFP-10 do IGRA. Não respondem ao RHZE padrão (tratar empiricamente como TB aumenta o risco de óbito em 10× em HIV avançado), exigindo cultura (Löwenstein-Jensen) e identificação da espécie."
+          "why": "Correta: MNTs são BAAR ambientais sem fator corda e sem ESAT-6/CFP-10 (IGRA−), exigindo cultura em Löwenstein-Jensen e identificação (tratar MNT com RHZE no HIV eleva mortalidade em 10×). Erros: ILTB não cursa com cavitação pulmonar nem BAAR+; BCG não causa BAAR+ cavitário; cavitação + ausência de fator corda aponta para MNT, e dobrar RHZE piora o desfecho."
         }
       ]
     },
@@ -1447,14 +1452,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a interpretação correta desses dois resultados?",
-          "a": "O antígeno persistente pode refletir fragmentos inviáveis da proteína Spike no muco (confirmar atividade com RT-qPCR); o teste sorológico sem linha C é inválido e deve ser repetido com outro lote.",
+          "a": "O antígeno persistente pode refletir fragmentos da proteína Spike no muco (confirmar atividade com RT-qPCR); a sorologia sem linha C é inválida e exige repetição.",
           "opts": [
-            "O antígeno persistente pode refletir fragmentos inviáveis da proteína Spike no muco (confirmar atividade com RT-qPCR); o teste sorológico sem linha C é inválido e deve ser repetido com outro lote.",
-            "O antígeno prova alta transmissibilidade obrigatória e a linha T isolada confirma soroconversão para IgG.",
-            "O RT-qPCR não detecta RNA porque o SARS-CoV-2 é um vírus de DNA de fita dupla.",
-            "A ausência da linha C indica imunidade estéril por vacinação prévia."
+            "O antígeno persistente pode refletir fragmentos da proteína Spike no muco (confirmar atividade com RT-qPCR); a sorologia sem linha C é inválida e exige repetição.",
+            "O antígeno positivo no 12º dia confirma replicação viral ativa e alta transmissibilidade; a linha T isolada na sorologia já valida soroconversão para IgG.",
+            "O antígeno persistente indica reinfecção imediata por nova variante; a ausência da linha C ocorre apenas quando o paciente tem títulos elevados de IgM.",
+            "O RT-qPCR deve ser evitado após o 10º dia por detectar apenas antígenos de superfície; a sorologia sem linha C deve ser laudada como indeterminada."
           ],
-          "why": "Fragmentos destruídos da proteína Spike aderidos ao muco geram falsos diagnósticos ativos no antígeno por 10–15 dias (RT-qPCR é o padrão-ouro). Na imunocromatografia, sem linha Controle (C), o teste é obrigatoriamente inválido."
+          "why": "Correta: fragmentos inviáveis da Spike no muco podem positivar o antígeno por 10–15 dias (RT-qPCR é o padrão-ouro); sem linha Controle (C), o teste rápido é obrigatoriamente inválido e deve ser repetido com outro lote. Erros: antígeno tardio não prova replicação ativa nem reinfecção; ausência da linha C nunca valida IgG nem é causada por excesso de IgM; RT-qPCR detecta RNA viral (não antígeno de superfície) e teste sem C é inválido, não indeterminado."
         }
       ]
     },
@@ -1469,14 +1474,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual mecanismo explica o pior prognóstico do Paciente B?",
-          "a": "A falha de IFN precoce permite replicação descontrolada, enquanto a ativação de linfócitos B independente de T gera anticorpos de baixa afinidade sem memória, associada a tempestade de citocinas e eosinopenia (marcador de gravidade).",
+          "a": "A falha de IFN precoce permite replicação descontrolada, enquanto anticorpos independentes de T têm baixa afinidade e somam-se à tempestade de citocinas e eosinopenia.",
           "opts": [
-            "A falha de IFN precoce permite replicação descontrolada, enquanto a ativação de linfócitos B independente de T gera anticorpos de baixa afinidade sem memória, associada a tempestade de citocinas e eosinopenia (marcador de gravidade).",
-            "A apoptose induzida por CD8+ é mais destrutiva que a necrose celular no pulmão.",
-            "A eosinopenia é um marcador protetor que impede a formação de NETs.",
-            "A administração de interferon recombinante exógeno garante memória adaptativa permanente."
+            "A falha de IFN precoce permite replicação descontrolada, enquanto anticorpos independentes de T têm baixa afinidade e somam-se à tempestade de citocinas e eosinopenia.",
+            "A secreção precoce de IFN no Paciente A induziu apoptose silenciosa, ao passo que no Paciente B a eosinopenia protegeu o endotélio contra a ação das NETs.",
+            "A ativação de linfócitos B independente de células T gerou memória humoral de alta afinidade, mas a apoptose via CD8+ causou necrose alveolar difusa.",
+            "O atraso de Interferon estimulou macrófagos M2 reparadores desde o 1º dia, impedindo a eliminação viral e bloqueando a ativação da cascata de coagulação."
           ],
-          "why": "Na resposta disfuncional, a falha de IFN precoce, a produção apressada de anticorpos de baixa afinidade independentes de T, a eosinopenia e a tempestade de citocinas/NETs levam à destruição pulmonar e imunotrombose. Já o IFN recombinante exógeno mostrou-se inadequado por prejudicar o engajamento adaptativo natural."
+          "why": "Correta: atraso de IFN deixa o vírus proliferar, anticorpos independentes de T não geram memória duradoura/alta afinidade, e eosinopenia + tempestade de citocinas marcam gravidade. Erros: eosinopenia é marcador de gravidade (não protege contra NETs); ativação B independente de T tem baixa afinidade e apoptose por CD8+ é silenciosa (não gera necrose); na COVID grave predomina hiperinflamação e pró-coagulação (imunotrombose), não bloqueio da coagulação por M2."
         }
       ]
     },
@@ -1491,14 +1496,14 @@ const DATA = {
       "qs": [
         {
           "q": "Sobre esses determinantes genéticos e a imunopatologia do HIV, assinale a correta:",
-          "a": "A mutação homozigota de CCR5 impede a fusão/entrada do vírus M-trópico, enquanto alelos como HLA-B*5701 e HLA-B*27 associam-se a resposta imune celular mais eficiente e menor carga viral.",
+          "a": "A mutação homozigota de CCR5 impede a entrada do HIV M-trópico, enquanto alelos como HLA-B*5701 e HLA-B*27 associam-se a controle celular e menor carga viral.",
           "opts": [
-            "A mutação homozigota de CCR5 impede a fusão/entrada do vírus M-trópico, enquanto alelos como HLA-B*5701 e HLA-B*27 associam-se a resposta imune celular mais eficiente e menor carga viral.",
-            "Anticorpos anti-GP120 atingem pico quando o CD4 está baixo e eliminam completamente o provírus integrado.",
-            "A mutação heterozigota de CCR5 acelera a destruição do GALT e causa progressão rápida em 1 ano.",
-            "O HIV prefere monócitos a linfócitos T CD4 porque monócitos fazem expansão clonal por mitose."
+            "A mutação homozigota de CCR5 impede a entrada do HIV M-trópico, enquanto alelos como HLA-B*5701 e HLA-B*27 associam-se a controle celular e menor carga viral.",
+            "A mutação heterozigota de CCR5 acelera a depleção de linfócitos T CD4+, enquanto anticorpos anti-GP120 na fase tardia neutralizam o provírus integrado.",
+            "O alelo HLA-B*5701 bloqueia a transcrição reversa da região pol viral, enquanto a mutação homozigota de CCR5 impede apenas a entrada de cepas T-trópicas via CXCR4.",
+            "Anticorpos anti-GP120 atingem pico precoce dependente de CD4+ na fase aguda e erradicam o reservatório viral nos linfonodos em portadores de HLA-B*27."
           ],
-          "why": "CCR5 homozigoto negativo bloqueia a entrada viral; HLA-B*5701 e HLA-B*27 conferem melhor controle virológico. Anticorpos anti-GP120 falham em neutralizar o vírus (pico coincide com CD4 baixo) e o HIV prefere CD4 justamente pela expansão clonal das células de memória."
+          "why": "Correta: CCR5 homozigoto negativo bloqueia cepas M-trópicas (imunidade); HLA-B*5701 e B*27 ligam-se a maior controle por CD8+ e menor carga viral. Erros: heterozigose de CCR5 confere progressão mais lenta (não acelera) e anti-GP120 não elimina provírus; HLA-B*5701 atua na apresentação de antígenos (não inibe transcriptase reversa) e CCR5 não bloqueia CXCR4; anti-GP120 tem pico tardio com CD4 baixo e não erradica reservatórios."
         }
       ]
     },
@@ -1513,14 +1518,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual mecanismo imunopatológico intestinal explica esse quadro na progressão do HIV?",
-          "a": "Necrose e fibrose do tecido linfoide associado à mucosa/intestino (MALT/GALT e placas de Peyer), levando à perda da regulação do microbioma e crescimento patogênico excessivo.",
+          "a": "Necrose e fibrose do tecido linfoide associado ao intestino (GALT/MALT e placas de Peyer), com perda da regulação local do microbioma.",
           "opts": [
-            "Necrose e fibrose do tecido linfoide associado à mucosa/intestino (MALT/GALT e placas de Peyer), levando à perda da regulação do microbioma e crescimento patogênico excessivo.",
-            "Hiperplasia protetora das placas de Peyer com excesso de IgA secretora.",
-            "Obstrução linfática aguda por microêmbolos sépticos de meningococo.",
-            "Reação de hipersensibilidade tipo I mediada por IgE contra antirretrovirais."
+            "Necrose e fibrose do tecido linfoide associado ao intestino (GALT/MALT e placas de Peyer), com perda da regulação local do microbioma.",
+            "Hiperplasia reacional persistente das placas de Peyer com hipersecreção de IgA secretora e bloqueio da absorção biliar no íleo.",
+            "Ativação exacerbada de linfócitos T CD4+ de memória na lâmina própria, gerando colite autoimune por excesso de interleucina-2.",
+            "Invasão direta das vilosidades intestinais por imunocomplexos circulantes anti-GP120, causando enteropatia perdedora de proteínas sem perda linfoide."
           ],
-          "why": "O HIV destrói intensamente o MALT e o GALT (placas de Peyer) por necrose e fibrose, eliminando a regulação imune local do microbioma e favorecendo diarreia crônica refratária."
+          "why": "Correta: o HIV replica-se intensamente no GALT/MALT (placas de Peyer), causando necrose, fibrose e perda do controle imunológico sobre o microbioma intestinal. Erros: há depleção/fibrose do tecido linfoide (não hiperplasia com excesso de IgA nem ativação exacerbada de CD4+ na lâmina própria); o dano decorre da destruição direta dos linfócitos CD4+ mucosos, não de imunocomplexos anti-GP120."
         }
       ]
     },
@@ -1535,14 +1540,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a interpretação e conduta corretas diante dos testes rápidos negativos?",
-          "a": "Pode estar no período de janela imunológica/eclipse da síndrome retroviral aguda; solicitar Carga Viral (RNA-HIV) e/ou programar repetição dos testes após 30 dias.",
+          "a": "Pode estar na janela imunológica/eclipse da síndrome retroviral aguda; solicitar Carga Viral (RNA-HIV) e repetir a sorologia após 30 dias.",
           "opts": [
-            "Pode estar no período de janela imunológica/eclipse da síndrome retroviral aguda; solicitar Carga Viral (RNA-HIV) e/ou programar repetição dos testes após 30 dias.",
-            "Infecção por HIV está 100% excluída, pois testes rápidos detectam o vírus já no 3º dia.",
-            "Solicitar teste de fluido oral para confirmar definitivamente o diagnóstico.",
-            "Iniciar profilaxia primária para pneumocistose imediatamente, independentemente de CD4."
+            "Pode estar na janela imunológica/eclipse da síndrome retroviral aguda; solicitar Carga Viral (RNA-HIV) e repetir a sorologia após 30 dias.",
+            "A infecção aguda por HIV está descartada porque os testes rápidos de 3ª geração já detectam anticorpos a partir do 5º dia pós-exposição.",
+            "Deve-se substituir os dois testes negativos por um autoteste de fluido oral, que possui sensibilidade superior para detectar a fase aguda.",
+            "Deve-se iniciar imediatamente o esquema TARV definitivo e apenas repetir o teste rápido em 6 meses para confirmar o diagnóstico inicial."
           ],
-          "why": "Anticorpos podem levar cerca de 30 dias para positivar. No período de eclipse/infecção aguda, apenas a carga viral (RNA) detecta o vírus. O fluido oral serve só como triagem, nunca como confirmação."
+          "why": "Correta: testes rápidos de anticorpos podem negativar na janela imunológica (~30 dias); na suspeita de SRA, solicita-se Carga Viral (RNA-HIV). Erros: anticorpos não positivam em 5 dias após a exposição; fluido oral tem menor sensibilidade (é apenas triagem, nunca substitui investigação de SRA); não se inicia TARV definitiva sem confirmação virológica ou sorológica."
         }
       ]
     },
@@ -1557,14 +1562,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual o ajuste correto no esquema antirretroviral e a orientação sobre a vacina de febre amarela?",
-          "a": "Evitar TDF (TFG < 60) e priorizar TAF (por ter Hepatite B concomitante) + 3TC + DTG; contraindicar vacina de febre amarela (viva atenuada) enquanto CD4 ≤ 350.",
+          "a": "Evitar TDF (TFG < 60) e priorizar TAF (pela Hepatite B) + 3TC + DTG; contraindicar vacina de febre amarela enquanto CD4 ≤ 350.",
           "opts": [
-            "Evitar TDF (TFG < 60) e priorizar TAF (por ter Hepatite B concomitante) + 3TC + DTG; contraindicar vacina de febre amarela (viva atenuada) enquanto CD4 ≤ 350.",
-            "Manter TDF padrão pois protege o rim; aplicar febre amarela pois o corte é CD4 > 100.",
-            "Usar Ritonavir isolado como monoterapia e aplicar todas as vacinas vivas imediatamente.",
-            "Adiar a TARV até o CD4 cair abaixo de 200 e vacinar contra febre amarela hoje."
+            "Evitar TDF (TFG < 60) e priorizar TAF (pela Hepatite B) + 3TC + DTG; contraindicar vacina de febre amarela enquanto CD4 ≤ 350.",
+            "Manter o esquema padrão TDF + 3TC + DTG por ser seguro até TFG de 30 mL/min; liberar vacina de febre amarela pois o CD4 está acima de 200.",
+            "Substituir TDF por Abacavir (ABC) + 3TC + DTG mantendo monoterapia para Hepatite B com 3TC; contraindicar apenas vacinas inativadas.",
+            "Adiar o início da TARV até recuperação espontânea da TFG acima de 60 mL/min e aplicar vacina da febre amarela após 14 dias de observação."
           ],
-          "why": "TFG < 60 contraindica TDF; havendo coinfecção por Hepatite B, prioriza-se TAF (Tenofovir Alafenamida). Nos slides da aula, vacinas vivas atenuadas (como febre amarela e BCG) exigem CD4 > 350."
+          "why": "Correta: TFG < 60 contraindica TDF; com Hepatite B concomitante, prioriza-se TAF (Tenofovir Alafenamida) + 3TC + DTG; e vacinas vivas atenuadas (febre amarela) exigem CD4 > 350 nos slides (200–350 requer cautela/avaliação de risco-benefício). Erros: TDF é nefrotóxico e contraindicado < 60 mL/min; ABC não trata Hepatite B e vacinas inativadas não são contraindicadas; não se adia TARV."
         }
       ]
     },
@@ -1579,14 +1584,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual afirmação está totalmente de acordo com a aula de Imunopatologia da Meningite?",
-          "a": "Na meningite bacteriana aguda priorizam-se antimicrobianos bactericidas com boa penetração na BHE, e o teste de aglutinação em látex detecta rapidamente antígenos de meningococo, pneumococo e hemófilos no LCR.",
+          "a": "Na meningite aguda priorizam-se antimicrobianos bactericidas que cruzam a BHE, e o látex detecta rapidamente antígenos no LCR.",
           "opts": [
-            "Na meningite bacteriana aguda priorizam-se antimicrobianos bactericidas com boa penetração na BHE, e o teste de aglutinação em látex detecta rapidamente antígenos de meningococo, pneumococo e hemófilos no LCR.",
-            "Na meningite bacteriana aguda preferem-se drogas bacteriostáticas para evitar qualquer lise bacteriana.",
-            "A contraimunoeletroforese (CIE) é o teste mais simples e mais usado na rotina atual das emergências.",
-            "A coloração de Gram identifica facilmente Mycobacterium tuberculosis e Cryptococcus neoformans no LCR."
+            "Na meningite aguda priorizam-se antimicrobianos bactericidas que cruzam a BHE, e o látex detecta rapidamente antígenos no LCR.",
+            "Na meningite aguda preferem-se antimicrobianos bacteriostáticos para evitar lise bacteriana rápida e tempestade inflamatória no LCR.",
+            "A contraimunoeletroforese (CIE) substituiu o teste de látex na emergência por ser mais rápida, simples e dispensar equipamentos.",
+            "A coloração de Gram no LCR possui alta sensibilidade para identificar Mycobacterium tuberculosis e Cryptococcus neoformans em minutos."
           ],
-          "why": "Na meningite aguda usam-se bactericidas que cruzam a BHE (bacteriostáticos ficam para replicação lenta como micobactérias). O látex dá resultado em minutos; CIE é complexa e pouco usada; M. tuberculosis usa Ziehl-Neelsen e Cryptococcus usa Tinta da China."
+          "why": "Correta: na meningite bacteriana aguda usam-se drogas bactericidas com boa penetração na BHE, e a aglutinação em látex detecta antígenos (meningococo, pneumococo, Hib) em minutos. Erros: bacteriostáticos são evitados na meningite bacteriana aguda pela baixa defesa humoral/celular no LCR; CIE é complexa e pouco usada hoje; Gram não cora bem M. tuberculosis (usa Ziehl-Neelsen) nem é método de escolha para Cryptococcus (usa Tinta da China/CrAg)."
         }
       ]
     },
@@ -1601,14 +1606,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual grupo de etiologias é classicamente sugerido pelo realce leptomeníngeo basilar na RM?",
-          "a": "Tuberculose meníngea, meningite fúngica ou sarcoidose.",
+          "a": "Tuberculose meníngea, meningite fúngica (ex.: criptocócica) ou sarcoidose.",
           "opts": [
-            "Tuberculose meníngea, meningite fúngica ou sarcoidose.",
-            "Meningite viral por enterovírus de curso benigno.",
-            "Abscesso dentário frontal isolado.",
-            "Infecção aguda por SARS-CoV-2 sem acometimento meníngeo."
+            "Tuberculose meníngea, meningite fúngica (ex.: criptocócica) ou sarcoidose.",
+            "Meningite viral aguda por enterovírus ou meningite bacteriana comunitária leve.",
+            "Encefalite herpética clássica restrita aos núcleos da base e cápsula interna.",
+            "Abscesso cerebral otogênico em fase de cápsula madura com edema perilesional."
           ],
-          "why": "Conforme o slide de RM na meningite, o realce leptomeníngeo basilar (cisternas basais, pré-pontinas e fissuras silvianas) aponta para etiologias crônicas/granulomatosas: tuberculose, meningite fúngica ou sarcoidose."
+          "why": "Correta: segundo os slides de neuroimagem, o realce leptomeníngeo basilar (cisternas basais, pré-pontinas e fissuras silvianas) sugere processos crônicos/granulomatosos: TB, meningite fúngica ou sarcoidose. Erros: meningite viral/bacteriana leve não faz exsudato basal espesso; encefalite herpética acomete lobos temporais mesiais; abscesso otogênico gera lesão parenquimatosa focal com realce anelar."
         }
       ]
     },
@@ -1623,14 +1628,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a conduta diagnóstica e terapêutica imediata correta?",
-          "a": "Realizar 2 testes rápidos de HIV (marcas diferentes) para confirmação imediata, notificar o caso e ofertar início da TARV sem aguardar CD4 ou carga viral.",
+          "a": "Realizar 2 testes rápidos (marcas diferentes) para confirmar o HIV, notificar o caso e ofertar TARV sem aguardar CD4 ou carga viral.",
           "opts": [
-            "Realizar 2 testes rápidos de HIV (marcas diferentes) para confirmação imediata, notificar o caso e ofertar início da TARV sem aguardar CD4 ou carga viral.",
-            "Considerar o autoteste oral definitivo e aguardar 30 dias pelo resultado de CD4, carga viral e genotipagem antes de ofertar TARV.",
-            "Descartar HIV pois o fluido oral tem alto índice de falso-positivo e tratar apenas a candidíase oral.",
-            "Solicitar exclusivamente Western blot e manter o paciente sem tratamento por 6 meses."
+            "Realizar 2 testes rápidos (marcas diferentes) para confirmar o HIV, notificar o caso e ofertar TARV sem aguardar CD4 ou carga viral.",
+            "Aceitar o autoteste de fluido oral como diagnóstico definitivo, notificar o caso e aguardar CD4, carga viral e genotipagem para iniciar TARV.",
+            "Repetir apenas um segundo teste de fluido oral em 30 dias e encaminhar ao infectologista para solicitar Western blot antes da TARV.",
+            "Desconsiderar o autoteste oral pelo risco de falso-positivo na candidíase e tratar apenas a língua saburrosa antes de testar o HIV."
           ],
-          "why": "O autoteste por fluido oral é apenas triagem. A confirmação diagnóstica no SUS é feita na hora com 2 testes rápidos (imunocromatográficos distintos), já permitindo notificação e oferta precoce da TARV."
+          "why": "Correta: o autoteste por fluido oral é apenas triagem; o SUS confirma na hora com 2 testes rápidos distintos, notifica e oferta TARV sem esperar CD4/CV. Erros: fluido oral nunca fecha diagnóstico definitivo nem se deve atrasar TARV esperando exames; Western blot não é necessário para confirmar após 2 TR; candidíase oral reforça a suspeita de HIV, não invalida a investigação."
         }
       ]
     },
@@ -1645,14 +1650,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual a interpretação e a conduta terapêutica exatas?",
-          "a": "TB latente (ILTB), sem necessidade de BAAR ou TRM-TB; notificar ILTB e iniciar esquema 3HP (rifapentina + isoniazida) por 3 meses (12 doses semanais).",
+          "a": "TB latente (ILTB), dispensando BAAR/TRM-TB; notificar ILTB e iniciar esquema 3HP (rifapentina + isoniazida) por 3 meses (12 doses).",
           "opts": [
-            "TB latente (ILTB), sem necessidade de BAAR ou TRM-TB; notificar ILTB e iniciar esquema 3HP (rifapentina + isoniazida) por 3 meses (12 doses semanais).",
-            "TB latente (ILTB); iniciar esquema 3HP composto por rifampicina + isoniazida por 3 meses.",
-            "TB pulmonar ativa subclínica; solicitar 2 BAAR + TRM-TB e iniciar RHZE por 6 meses.",
-            "Reação vacinal pela BCG sem valor clínico; nenhuma conduta é necessária."
+            "TB latente (ILTB), dispensando BAAR/TRM-TB; notificar ILTB e iniciar esquema 3HP (rifapentina + isoniazida) por 3 meses (12 doses).",
+            "TB latente (ILTB), dispensando BAAR/TRM-TB; notificar ILTB e iniciar esquema 3HP (rifampicina + isoniazida) por 3 meses (12 doses).",
+            "Suspeita de TB ativa subclínica pelo contato > 24h; solicitar 2 amostras de BAAR + TRM-TB antes de definir entre RHZE e 6H.",
+            "Reação cruzada pela vacina BCG infantil sem valor clínico; repetir o PPD em 12 meses e manter apenas vigilância ocupacional."
           ],
-          "why": "Assintomática + RX normal exclui TB ativa (dispensa BAAR/TRM-TB). Em contato recente com PPD ≥ 5 mm, notifica-se ILTB e o esquema preferencial é 3HP: isoniazida + RIFAPENTINA (não rifampicina!) por 3 meses (12 doses semanais)."
+          "why": "Correta: assintomática + RX normal exclui TB ativa (não precisa de BAAR/TRM-TB); com PPD ≥ 5 mm em contato, notifica-se ILTB e usa-se 3HP (rifapentina + isoniazida, 12 doses semanais). Erros: a pegadinha clássica troca rifapentina por rifampicina (rifampicina diária é o esquema 4R, não 3HP); sem sintomas e com RX normal não se pede BAAR/TRM-TB; PPD de 12 mm em contato recente supera efeito residual da BCG infantil."
         }
       ]
     },
@@ -1667,14 +1672,14 @@ const DATA = {
       "qs": [
         {
           "q": "Qual sequência descreve corretamente a imunopatogenia e as 3 funções principais do complemento nesse contexto?",
-          "a": "Colonização nasofaríngea → invasão mucosa → sobrevida intravascular → transposição da BHE → inflamação do espaço subaracnóideo/pleocitose PMN → injúria neuronal; o complemento atua por opsonização, lise via MAC e quimiotaxia (C3a/C4a/C5a).",
+          "a": "Colonização nasofaríngea → invasão mucosa → sobrevida intravascular → transposição da BHE → inflamação do ESA/PMN → injúria neuronal; complemento: opsonização, MAC e quimiotaxia.",
           "opts": [
-            "Colonização nasofaríngea → invasão mucosa → sobrevida intravascular → transposição da BHE → inflamação do espaço subaracnóideo/pleocitose PMN → injúria neuronal; o complemento atua por opsonização, lise via MAC e quimiotaxia (C3a/C4a/C5a).",
-            "Invasão direta retrógrada pelo nervo vago → replicação neuronal → necrose caseosa; o complemento atua apenas produzindo IgE.",
-            "Colonização intestinal → filtração glomerular → entrada direta no 4º ventrículo; o complemento impede a liberação de IL-1 e TNF-α.",
-            "Transposição direta da BHE sem fase bacteriêmica → resposta linfocítica exclusiva sem dano endotelial."
+            "Colonização nasofaríngea → invasão mucosa → sobrevida intravascular → transposição da BHE → inflamação do ESA/PMN → injúria neuronal; complemento: opsonização, MAC e quimiotaxia.",
+            "Colonização nasofaríngea → transposição direta da BHE sem fase sanguínea → inflamação linfocítica do ESA → injúria neuronal; complemento: neutralização de IgA, MAC e apoptose.",
+            "Invasão mucosa → sobrevida intravascular → necrose caseosa da dura-máter → rompimento da BHE → pleocitose eosinofílica; complemento: produção de IFN-γ, opsonização e lise.",
+            "Sobrevida intravascular → colonização do plexo coroide → bloqueio da BHE → resposta Th2 com IgE no ESA → injúria neuronal; complemento: apenas ativação tardia de linfócitos B."
           ],
-          "why": "A cascata patogênica começa na nasofaringe, passa pela bacteremia (onde a cápsula tenta driblar o complemento — opsonização, MAC e quimiotaxia por anafilatoxinas C3a/C4a/C5a), cruza a BHE e desencadeia inflamação mediada por macrófagos/micróglia (TNF-α, IL-6, IL-1) e pleocitose neutrofílica."
+          "why": "Correta: a cascata segue nasofaringe → mucosa → corrente sanguínea → BHE → espaço subaracnóideo (ESA) com pleocitose neutrofílica (PMN) → injúria neuronal, e o complemento atua por opsonização (C3b), lise via MAC e quimiotaxia (C3a/C4a/C5a). Erros: há fase bacteriêmica obrigatória antes da BHE e a pleocitose aguda é neutrofílica (não linfocítica/eosinofílica/Th2); complemento não produz IFN-γ nem neutraliza IgA."
         }
       ]
     },
@@ -1689,14 +1694,14 @@ const DATA = {
       "qs": [
         {
           "q": "Quais mecanismos explicam, respectivamente, o escape de novas variantes e o acometimento extrapulmonar da COVID-19?",
-          "a": "Deriva antigênica com mutações na Proteína S (Spike, subunidades S1/S2); e expressão difusa de receptores ACE2 (ECA2) em diversos órgãos e no endotélio.",
+          "a": "Deriva antigênica com mutações na Proteína S (Spike S1/S2); e expressão difusa de receptores ACE2 (ECA2) em múltiplos órgãos e no endotélio.",
           "opts": [
-            "Deriva antigênica com mutações na Proteína S (Spike, subunidades S1/S2); e expressão difusa de receptores ACE2 (ECA2) em diversos órgãos e no endotélio.",
-            "Integração proviral no DNA humano via transcriptase reversa; e tropismo exclusivo por linfócitos T CD4+ via CXCR4.",
-            "Recombinação cromossômica bacteriana na cápsula polissacarídica; e disseminação linfática exclusiva.",
-            "Deleção completa da proteína N; e bloqueio seletivo da bomba Na+/K+ apenas nos alvéolos."
+            "Deriva antigênica com mutações na Proteína S (Spike S1/S2); e expressão difusa de receptores ACE2 (ECA2) em múltiplos órgãos e no endotélio.",
+            "Reorganização segmentar (shift antigênico) na Proteína N (nucleocapsídeo); e tropismo exclusivo por receptores CD4+ em órgãos linfoides e renais.",
+            "Deriva antigênica exclusiva na Proteína M de membrana; e disseminação retrógrada exclusiva por nervos periféricos sem viremia nem ação endotelial.",
+            "Mutação de deleção completa da subunidade S2 da Spike; e entrada celular independente de receptores por fusão lipídica direta nos cardiomiócitos."
           ],
-          "why": "Mutações por deriva antigênica na proteína Spike (especialmente S1/RBD) alteram o sítio de ligação de anticorpos neutralizantes; já o amplo tropismo tecidual (coração, rim, intestino, endotélio, SNC) reflete a distribuição difusa do receptor ECA2."
+          "why": "Correta: o escape imune decorre de deriva antigênica (mutações pontuais) na Spike (S1/RBD e S2), e o dano extrapulmonar resulta da expressão difusa do receptor ECA2 (ACE2) no endotélio, coração, rins, intestino e SNC. Erros: SARS-CoV-2 não tem genoma segmentado (sem shift) nem usa CD4+ (isso é HIV); a proteína alvo dos neutralizantes é a Spike (não M ou N); sem S2 não há fusão de membrana."
         }
       ]
     }
