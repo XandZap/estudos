@@ -467,9 +467,14 @@ const DATA = {
     "eyebrow": "FAMETRO · Medicina · Preparação N2 Institucional",
     "author": "",
     "theme": "",
-    "rev": 1,
+    "rev": 2,
     "date": "02/12/2026",
     "history": [
+      [
+        "Rev. 2",
+        "02/12/2026",
+        "Incorporadas as 20 questões integrais da Prova N2 Institucional 2025.1 (com gabarito comentado), mais 12 questões selecionadas do Exame Final N3 2025.1 e do RX das Questões de Febre (total de 48 questões de provas anteriores), além de 6 novas questões inéditas (36 no total: 10 discursivas com IA + 26 objetivas) e atualização de resumos, cheat sheet e flashcards."
+      ],
       [
         "Rev. 1",
         "02/12/2026",
@@ -519,7 +524,9 @@ const DATA = {
     "glossario"
   ],
   "sources": {
-    "n2": "Prova N2 Institucional · Febre, Inflamação e Infecção (16 questões)",
+    "n2": "Prova N2 Institucional · Febre, Inflamação e Infecção (Prova 2 · 16 questões)",
+    "n2_2025": "Compilado de Provas 2025.1 · N2 Institucional (20 questões) + N3 Final de Febre, Inflamação e Infecção",
+    "rxFebre": "RX das Questões · Provas Anteriores de Febre, Inflamação e Infecção (gabaritadas)",
     "slSNC": "Slides Infecções do SNC: Meningite, Encefalite e Abscesso (FAMETRO 2026/2)",
     "imunoMen": "Aula Imunopatologia da Meningite (Fisiopatologia, Agentes e LCR)",
     "osce": "OSCE Infectologia · Guia Prático de Casos e Exames (Profa. Márcia / Prof. Najibe)",
@@ -924,6 +931,85 @@ const DATA = {
             "Contraindicou punção lombar pelo risco de herniação cerebral.",
             "Prescreveu Cefalosporina de 3ª geração + Metronidazol (500 mg 6/6h) por 4 a 8 semanas.",
             "Indicou drenagem cirúrgica por ser lesão > 2,5 cm com efeito de massa/HIC."
+          ],
+          "rows": 6
+        }
+      ]
+    },
+    {
+      "id": "d9",
+      "topic": "snc_abscesso",
+      "kind": "prova",
+      "title": "Encefalite Herpética · Diagnóstico, Neuroimagem e Tratamento",
+      "imgs": [],
+      "table": {
+        "title": "LCR e RM de Crânio",
+        "rows": [
+          [
+            "Aspecto do LCR",
+            "Límpido e incolor",
+            "Límpido"
+          ],
+          [
+            "Células",
+            "260/mm³ (92% linfócitos)",
+            "≤ 5/mm³",
+            true
+          ],
+          [
+            "Proteínas",
+            "78 mg/dL",
+            "15–45 mg/dL",
+            true
+          ],
+          [
+            "Glicose LCR / Sangue",
+            "58 / 96 mg/dL (0,60)",
+            "≥ 0,60"
+          ],
+          [
+            "RM de Crânio (T2/FLAIR)",
+            "Hiperintensidade em regiões mesiais dos lobos temporais",
+            "Normal",
+            true
+          ]
+        ]
+      },
+      "case": "Mulher de 64 anos, diabética, iniciou há 4 dias febre alta (39,6 °C) e cefaleia. Hoje evoluiu com desorientação temporal, agitação psicomotora, alucinações visuais e uma crise convulsiva tônico-clônica. Sem rigidez de nuca, Kernig ou Brudzinski. Exames na tabela acima.",
+      "look": "Alteração do estado mental/comportamento + febre + convulsão + LCR linfocítico com glicose normal + RM com hiperintensidade em lobos temporais mesiais = Encefalite Herpética (HSV-1).",
+      "qs": [
+        {
+          "type": "disc",
+          "q": "a) Qual o diagnóstico etiológico mais provável e qual exame liquórico confirma o agente? b) Cite o tratamento antiviral de escolha com dose, via, intervalo e duração, além dos fatores prognósticos decisivos.",
+          "model": "<b>a)</b> <b>Encefalite Herpética (HSV-1)</b> — diferenciada clinicamente da meningite pela alteração funcional do parênquima cerebral (desorientação, alucinações, convulsão) sem necessidade de sinais meníngeos, associada à hiperintensidade T2/FLAIR nos <b>lobos temporais mesiais</b>. O exame padrão-ouro de confirmação é a <b>PCR para DNA de HSV no LCR</b>.<br><b>b)</b> Tratamento empírico imediato: <b>Aciclovir 10 mg/kg EV de 8/8 horas por 14 a 21 dias</b> (nunca aguardar o resultado da PCR para iniciar). O prognóstico depende criticamente da <b>precocidade do antiviral</b> (idealmente nas primeiras 6–72h), além da <b>idade (&gt; 60 anos)</b> e do nível de consciência inicial (<b>Glasgow ≤ 6</b>).",
+          "check": [
+            "Diagnosticou encefalite herpética (HSV) relacionando alteração comportamental/convulsão e hiperintensidade temporal mesial.",
+            "Indicou PCR para DNA do HSV no LCR como exame confirmatório de escolha.",
+            "Prescreveu Aciclovir 10 mg/kg EV de 8/8h por 14 a 21 dias imediatamente (sem aguardar PCR).",
+            "Citou a precocidade do tratamento (e/ou idade > 60 anos e Glasgow) como determinante do prognóstico."
+          ],
+          "rows": 6
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "topic": "tb_clinica",
+      "kind": "prova",
+      "title": "TB Pulmonar Bacilífera Estável · Prescrição por Peso e Isolamento",
+      "imgs": [],
+      "case": "Homem de 44 anos, 54 kg, morador de área rural, procura a UBS com tosse produtiva há 5 semanas, febre vespertina, sudorese noturna e perda de 6 kg. Encontra-se hemodinamicamente estável, eupneico em ar ambiente (SpO2 97%) e sem sinais de gravidade. RX de tórax evidencia cavitação em ápice direito. Escarro: BAAR (+++) e TRM-TB detectado sem resistência à rifampicina.",
+      "look": "Pegadinha clássica da N2 2025.1: paciente estável com TB bacilífera NÃO precisa de internação hospitalar apenas para isolamento respiratório! Tratar em ambulatório com orientação de máscara/ventilação e prescrever RHZE conforme faixa de peso (51–70 kg = 4 cp/dia).",
+      "qs": [
+        {
+          "type": "disc",
+          "q": "a) Esse paciente deve ser internado para isolamento respiratório? Justifique e liste as condutas complementares obrigatórias. b) Escreva a prescrição completa do esquema básico para 54 kg (fases, fármacos, número de comprimidos/dia e duração).",
+          "model": "<b>a)</b> <b>Não há indicação de internação hospitalar</b> para isolamento respiratório, pois o paciente está clinicamente estável e sem sinais de gravidade (o tratamento é ambulatorial com orientações de controle de infecção: máscara cirúrgica em serviços de saúde, ambiente ventilado e avaliação de contatos). Condutas obrigatórias: <b>notificação compulsória (SINAN)</b>, <b>teste rápido de HIV</b>, <b>cultura de escarro com teste de sensibilidade (TSA)</b> e acompanhamento com baciloscopia mensal.<br><b>b)</b> Faixa de <b>51 a 70 kg</b> (6 meses no total):<br>• <b>Fase intensiva (2 meses):</b> <b>RHZE</b> (150/75/400/275 mg) — <b>4 comprimidos VO 1×/dia</b>, em jejum/mesmo horário.<br>• <b>Fase de manutenção (4 meses):</b> <b>RH</b> — <b>4 comprimidos (150/75 mg)</b> ou <b>2 comprimidos (300/150 mg) VO 1×/dia</b>, no mesmo horário.",
+          "check": [
+            "Afirmou que NÃO é necessária internação hospitalar para isolamento respiratório em paciente estável.",
+            "Listou notificação compulsória, testagem para HIV e cultura com teste de sensibilidade (TSA).",
+            "Prescreveu corretamente a fase intensiva para 51–70 kg: RHZE 4 comprimidos/dia por 2 meses.",
+            "Prescreveu corretamente a fase de manutenção: RH (4 cp de 150/75 ou 2 cp de 300/150)/dia por 4 meses."
           ],
           "rows": 6
         }
@@ -1520,6 +1606,94 @@ const DATA = {
           "why": "Conforme o slide de RM na meningite, o realce leptomeníngeo basilar (cisternas basais, pré-pontinas e fissuras silvianas) aponta para etiologias crônicas/granulomatosas: tuberculose, meningite fúngica ou sarcoidose."
         }
       ]
+    },
+    {
+      "id": "o23",
+      "topic": "hiv_manejo",
+      "kind": "treino",
+      "title": "Autoteste de HIV por fluido oral positivo · Conduta imediata",
+      "imgs": [],
+      "case": "Homem de 29 anos chega à UBS com febre baixa, sudorese noturna, odinofagia, placas esbranquiçadas removíveis na língua e perda de 4 kg em 2 meses. Traz foto de um autoteste de HIV por fluido oral reagente realizado na noite anterior.",
+      "look": "Autoteste (fluido oral) é triagem — exige confirmação imediata com 2 testes rápidos (marcas diferentes), seguida de notificação e oferta de TARV, SEM aguardar CD4, carga viral ou genotipagem.",
+      "qs": [
+        {
+          "q": "Qual a conduta diagnóstica e terapêutica imediata correta?",
+          "a": "Realizar 2 testes rápidos de HIV (marcas diferentes) para confirmação imediata, notificar o caso e ofertar início da TARV sem aguardar CD4 ou carga viral.",
+          "opts": [
+            "Realizar 2 testes rápidos de HIV (marcas diferentes) para confirmação imediata, notificar o caso e ofertar início da TARV sem aguardar CD4 ou carga viral.",
+            "Considerar o autoteste oral definitivo e aguardar 30 dias pelo resultado de CD4, carga viral e genotipagem antes de ofertar TARV.",
+            "Descartar HIV pois o fluido oral tem alto índice de falso-positivo e tratar apenas a candidíase oral.",
+            "Solicitar exclusivamente Western blot e manter o paciente sem tratamento por 6 meses."
+          ],
+          "why": "O autoteste por fluido oral é apenas triagem. A confirmação diagnóstica no SUS é feita na hora com 2 testes rápidos (imunocromatográficos distintos), já permitindo notificação e oferta precoce da TARV."
+        }
+      ]
+    },
+    {
+      "id": "o24",
+      "topic": "iltb",
+      "kind": "treino",
+      "title": "Pegadinha da ILTB · Composição exata do esquema 3HP e exames",
+      "imgs": [],
+      "case": "Enfermeira de 32 anos, assintomática, vacinada com BCG na infância, teve exposição ocupacional prolongada (> 24h) a paciente com TB pulmonar bacilífera. Apresenta PPD de 12 mm, RX de tórax normal e sorologias para HIV, Hepatite B e C não reagentes.",
+      "look": "Pegadinha real da N2 2025.1: (1) Assintomática com RX normal NÃO precisa de BAAR/TRM-TB; (2) 3HP é Isoniazida + RIFAPENTINA por 3 meses (NÃO rifampicina!).",
+      "qs": [
+        {
+          "q": "Qual a interpretação e a conduta terapêutica exatas?",
+          "a": "TB latente (ILTB), sem necessidade de BAAR ou TRM-TB; notificar ILTB e iniciar esquema 3HP (rifapentina + isoniazida) por 3 meses (12 doses semanais).",
+          "opts": [
+            "TB latente (ILTB), sem necessidade de BAAR ou TRM-TB; notificar ILTB e iniciar esquema 3HP (rifapentina + isoniazida) por 3 meses (12 doses semanais).",
+            "TB latente (ILTB); iniciar esquema 3HP composto por rifampicina + isoniazida por 3 meses.",
+            "TB pulmonar ativa subclínica; solicitar 2 BAAR + TRM-TB e iniciar RHZE por 6 meses.",
+            "Reação vacinal pela BCG sem valor clínico; nenhuma conduta é necessária."
+          ],
+          "why": "Assintomática + RX normal exclui TB ativa (dispensa BAAR/TRM-TB). Em contato recente com PPD ≥ 5 mm, notifica-se ILTB e o esquema preferencial é 3HP: isoniazida + RIFAPENTINA (não rifampicina!) por 3 meses (12 doses semanais)."
+        }
+      ]
+    },
+    {
+      "id": "o25",
+      "topic": "imuno_meningite",
+      "kind": "treino",
+      "title": "Imunopatogenia da meningite · Sequência de invasão e Complemento",
+      "imgs": [],
+      "case": "Na fisiopatologia da meningite bacteriana aguda, bactérias encapsuladas percorrem etapas sequenciais até lesar o SNC, sendo o Sistema Complemento a principal defesa intravascular antes da entrada no líquor.",
+      "look": "Sequência clássica (RX Febre): colonização nasofaríngea → invasão da mucosa → multiplicação/sobrevivência intravascular → rompimento da BHE → inflamação do espaço subaracnóideo (pleocitose PMN) → injúria neuronal. Complemento: opsonização, MAC (lise) e quimiotaxia (C3a/C4a/C5a).",
+      "qs": [
+        {
+          "q": "Qual sequência descreve corretamente a imunopatogenia e as 3 funções principais do complemento nesse contexto?",
+          "a": "Colonização nasofaríngea → invasão mucosa → sobrevida intravascular → transposição da BHE → inflamação do espaço subaracnóideo/pleocitose PMN → injúria neuronal; o complemento atua por opsonização, lise via MAC e quimiotaxia (C3a/C4a/C5a).",
+          "opts": [
+            "Colonização nasofaríngea → invasão mucosa → sobrevida intravascular → transposição da BHE → inflamação do espaço subaracnóideo/pleocitose PMN → injúria neuronal; o complemento atua por opsonização, lise via MAC e quimiotaxia (C3a/C4a/C5a).",
+            "Invasão direta retrógrada pelo nervo vago → replicação neuronal → necrose caseosa; o complemento atua apenas produzindo IgE.",
+            "Colonização intestinal → filtração glomerular → entrada direta no 4º ventrículo; o complemento impede a liberação de IL-1 e TNF-α.",
+            "Transposição direta da BHE sem fase bacteriêmica → resposta linfocítica exclusiva sem dano endotelial."
+          ],
+          "why": "A cascata patogênica começa na nasofaringe, passa pela bacteremia (onde a cápsula tenta driblar o complemento — opsonização, MAC e quimiotaxia por anafilatoxinas C3a/C4a/C5a), cruza a BHE e desencadeia inflamação mediada por macrófagos/micróglia (TNF-α, IL-6, IL-1) e pleocitose neutrofílica."
+        }
+      ]
+    },
+    {
+      "id": "o26",
+      "topic": "imuno_covid",
+      "kind": "treino",
+      "title": "Escape vacinal do SARS-CoV-2 e acometimento extrapulmonar",
+      "imgs": [],
+      "case": "Durante a pandemia de COVID-19, novas variantes do SARS-CoV-2 demonstraram capacidade de escapar parcialmente de anticorpos neutralizantes prévios, além de causar manifestações renais, cardíacas, gastrointestinais e neurológicas.",
+      "look": "N2 2025.1 + RX Febre: escape de variantes ocorre por deriva antigênica (mutações pontuais) na Proteína S (Spike — S1/S2); acometimento multissistêmico decorre da expressão difusa de receptores ACE2/ECA2 em múltiplos órgãos.",
+      "qs": [
+        {
+          "q": "Quais mecanismos explicam, respectivamente, o escape de novas variantes e o acometimento extrapulmonar da COVID-19?",
+          "a": "Deriva antigênica com mutações na Proteína S (Spike, subunidades S1/S2); e expressão difusa de receptores ACE2 (ECA2) em diversos órgãos e no endotélio.",
+          "opts": [
+            "Deriva antigênica com mutações na Proteína S (Spike, subunidades S1/S2); e expressão difusa de receptores ACE2 (ECA2) em diversos órgãos e no endotélio.",
+            "Integração proviral no DNA humano via transcriptase reversa; e tropismo exclusivo por linfócitos T CD4+ via CXCR4.",
+            "Recombinação cromossômica bacteriana na cápsula polissacarídica; e disseminação linfática exclusiva.",
+            "Deleção completa da proteína N; e bloqueio seletivo da bomba Na+/K+ apenas nos alvéolos."
+          ],
+          "why": "Mutações por deriva antigênica na proteína Spike (especialmente S1/RBD) alteram o sítio de ligação de anticorpos neutralizantes; já o amplo tropismo tecidual (coração, rim, intestino, endotélio, SNC) reflete a distribuição difusa do receptor ECA2."
+        }
+      ]
     }
   ],
   "alerts": [
@@ -1930,17 +2104,17 @@ const DATA = {
           "Abscesso Cerebral · Tratamento (4 a 8 semanas)",
           [
             "<b>Primário/contiguidade (polimicrobiana):</b> Cefalosporina 3ª G + Metronidazol 500 mg EV 6/6h (opção: penicilina ou clindamicina).",
-            "<b>Pós-NC/TCE (S. aureus/enterobactérias):</b> Oxacilina (MSSA) ou Vancomicina (MRSA) + Cefalosporina 3ª G.",
+            "<b>Pós-NC/TCE (S. aureus/enterobactérias):</b> Oxacilina (MSSA) ou Vancomicina (MRSA) + Cefalosporina 3ª G (se <b>MRSA + Acinetobacter ESBL</b>: <b>Vancomicina + Polimixina</b>).",
             "<b>HIV (Toxoplasmose):</b> Sulfadiazina + Pirimetamina + Ácido folínico (opção: SMT/TMP ou Clindamicina).",
             "<b>Hematogênico refratário (Nocardia):</b> SMT/TMP + Imipenem (opção: Linezolida + Meropenem). Suporte: corticoide + anticonvulsivante."
           ]
         ],
         [
-          "Encefalite · Critérios Diagnósticos",
+          "Encefalite · Critérios Diagnósticos e HSV",
           [
             "<b>Critério Maior (obrigatório):</b> estado mental alterado &gt; 24h sem causa alternativa identificada.",
             "<b>Critérios Menores (≥ 2):</b> febre &gt; 38 °C em 72h; novos sinais focais; pleocitose no LCR; neuroimagem sugestiva; convulsão nova; EEG compatível.",
-            "<b>Agentes virais:</b> 50% desconhecida; <b>Enterovírus</b> (#1 em crianças), HSV, VZV, arboviroses (Dengue, Mayaro, Oropouche), sarampo/rubéola. Iniciar <b>Aciclovir EV</b> empiricamente."
+            "<b>Encefalite Herpética (HSV):</b> hiperintensidade T2/FLAIR em <b>lobos temporais mesiais</b>; confirmação por <b>PCR DNA HSV no LCR</b>; tratar imediatamente com <b>Aciclovir 10 mg/kg EV 8/8h por 14–21 dias</b> (prognóstico ligado à precocidade 6–72h, idade &gt; 60a e Glasgow ≤ 6)."
           ]
         ]
       ],
@@ -2831,15 +3005,15 @@ const DATA = {
       "snc_abscesso": [
         "⚠ PL é CONTRAINDICADA no abscesso cerebral (herniação em 1,5–30%). Exame: RM/TC c/ contraste (realce anelar).",
         "Contiguidade (único): otite → temporal/cerebelo; sinusite → frontal. ATB: Cefalosporina 3ª G + Metronidazol (4–8 sem).",
-        "Hematogênica (múltiplos): endocardite (2–4%), pulmão, pele. Nocardia: SMT/TMP + Imipenem.",
+        "Pós-TCE/NC: Vanco + Cefepime/Ceftriaxona (MRSA + Acinetobacter ESBL = Vanco + Polimixina). Nocardia: SMT/TMP + Imipenem.",
         "Cirurgia (drenagem/excisão): abscesso > 2,5 cm ou efeito de massa. Tríade de Cushing = PA ↑ + bradicardia + bradipneia.",
-        "Encefalite: 1 critério maior (estado mental alterado > 24h) + ≥ 2 menores (febre > 38 °C, foco, convulsão, pleocitose, imagem, EEG)."
+        "Encefalite Herpética: RM lobos temporais mesiais + PCR HSV no LCR + Aciclovir 10 mg/kg EV 8/8h por 14–21 dias (imediato)."
       ],
       "tb_clinica": [
-        "SR: tosse ≥ 2–3 sem. Exames: 2 BAAR + 1 TRM-TB + cultura/TS + RX + teste rápido HIV.",
+        "SR: tosse ≥ 2–3 sem. Exames: 2 BAAR + 1 TRM-TB + cultura/TS + RX + teste rápido HIV. Estável NÃO interna para isolamento!",
         "⚠ TRM-TB NÃO serve para controle de cura (detecta DNA morto) — usar BAAR mensal e para alta do isolamento.",
         "Duração: 6 meses (2RHZE+4RH); 12 meses (2RHZE+10RH) na TB meníngea (+ corticoide) e Mal de Pott (RM coluna).",
-        "TB pleural: exsudato linfocítico (Light) + ADA > 40 + BAAR− (biópsia confirma). Empiema TB: purulento + BAAR+.",
+        "TB pleural: exsudato linfocítico (Light) + ADA > 40 + BAAR− no escarro (pesquisar no líquido/biópsia pleural). Empiema TB: purulento + BAAR+.",
         "⚠ Hepatotoxicidade: ≥ 3× LSN c/ sintomas ou ≥ 5× assintomático → suspender tudo → reintroduzir R+E → H → Z."
       ],
       "iltb": [
@@ -3219,6 +3393,561 @@ const DATA = {
       ],
       "ans": "A. A intensidade da resposta humoral, isoladamente, é insuficiente para predizer desfechos favoráveis na COVID-19 grave.",
       "why": "Na COVID-19 grave/crítica, a gravidade é impulsionada pela hiperinflamação/imunotrombose; títulos elevados de anticorpos isoladamente não garantem proteção clínica."
+    },
+    {
+      "topic": "snc_meningite",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (1,0)",
+      "title": "N2 2025.1 · Q01 · Meningite pneumocócica (conduta, LCR e ATB)",
+      "enun": "João, 27 anos, febre 38,9 °C, cefaleia intensa, vômitos, fotofobia, confusão mental, rigidez de nuca, Kernig e Brudzinski positivos (leucócitos 16.500, PCR 18). LCR posterior: turvo, 1.200 céls (90% neutrófilos), proteínas 210, glicose 20, Gram com cocos Gram+ em cadeia. (1) Conduta inicial; (2) Diagnóstico e agente; (3) Antibioticoterapia.",
+      "opts": [
+        "1) Neuroimagem, coleta de hemocultura e punção lombar (d); 2) Meningite bacteriana por Streptococcus pneumoniae (e); 3) Ceftriaxona 2 g EV 12/12h (7 dias na correção da prova; 10–14d clássico).",
+        "1) Punção lombar imediata sem neuroimagem mesmo com confusão mental; 2) Meningite viral; 3) Aciclovir oral.",
+        "1) Alta com analgésico e retorno em 48h; 2) Enxaqueca; 3) Sumatriptano.",
+        "1) Apenas hemocultura; 2) Meningite fúngica; 3) Fluconazol VO."
+      ],
+      "ans": "1) Neuroimagem, coleta de hemocultura e punção lombar (d); 2) Meningite bacteriana por Streptococcus pneumoniae (e); 3) Ceftriaxona 2 g EV 12/12h (7 dias na correção da prova; 10–14d clássico).",
+      "why": "Confusão mental indica neuroimagem antes da PL (sem atrasar hemocultura/ATB). LCR purulento + PMN 90% + glicose 20 + cocos Gram+ em cadeia = S. pneumoniae. Esquema: Ceftriaxona 2 g EV 12/12h (+ dexametasona; vancomicina se risco de resistência).",
+      "id": "p17"
+    },
+    {
+      "topic": "snc_meningite",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (1,0)",
+      "title": "N2 2025.1 · Q02 · Meningite meningocócica com meningococcemia",
+      "enun": "Homem de 23 anos, febre 39,2 °C após evento universitário, Kernig/Brudzinski+, petéquias em MMII, sufusões hemorrágicas conjuntivais, PA 90×50, FC 128. LCR turvo, 1.500 céls (90% PMN), glicose 20, proteínas 220, Látex positivo para N. meningitidis. (1) Diagnóstico; (2) ATB; (3) Amostras padrão-ouro além do LCR.",
+      "opts": [
+        "1) Meningite meningocócica com meningococcemia (d); 2) Ceftriaxona 2 g EV 12/12h por 7 dias; 3) Hemocultura e escarificação/raspado de lesão cutânea para Gram e cultura.",
+        "1) Dengue hemorrágica isolada; 2) Hidratação apenas; 3) NS1 e IgM.",
+        "1) Meningite tuberculosa; 2) RHZE por 12 meses; 3) Escarro induzido.",
+        "1) Encefalite herpética; 2) Aciclovir 10 mg/kg; 3) Biópsia cerebral."
+      ],
+      "ans": "1) Meningite meningocócica com meningococcemia (d); 2) Ceftriaxona 2 g EV 12/12h por 7 dias; 3) Hemocultura e escarificação/raspado de lesão cutânea para Gram e cultura.",
+      "why": "Petéquias + sufusões hemorrágicas + hipotensão/taquicardia configuram meningococcemia associada. Além do LCR, hemocultura e raspado/escarificação das petéquias (microêmbolos sépticos) permitem identificar N. meningitidis.",
+      "id": "p18"
+    },
+    {
+      "topic": "tb_clinica",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (1,0)",
+      "title": "N2 2025.1 · Q03 · TB pulmonar bacilífera (52 kg) + marcadores HIV",
+      "enun": "Homem de 46 anos, 52 kg, área rural (AM), tosse há 6 semanas, febre vespertina, sudorese, -7 kg, RX com cavitação apical direita, BAAR (+++), TRM-TB+ sem resistência à R. (1) Conduta inicial; (2) Prescrição para 52 kg; (3) Marcadores laboratoriais do HIV nas fases SRA, Latência e AIDS.",
+      "opts": [
+        "1) TB pulmonar bacilífera, NÃO sendo necessária internação para isolamento respiratório + notificação + HIV + cultura/TSA + início do esquema (c); 2) 2m RHZE 4 cp/d + 4m RH 4 cp (150/75) ou 2 cp (300/150)/d; 3) SRA (ELISA 4ª ger., CV), Latência e AIDS (ELISA 4ª ger., sorologias 1ª–4ª, Western blot, CV) (c).",
+        "1) Internação obrigatória em UTI por 30 dias para isolamento respiratório; 2) RHZE 2 cp/d por 3 meses; 3) Apenas IgM na SRA.",
+        "1) Aguardar cultura por 42 dias antes de tratar; 2) 3HP semanal; 3) Carga viral só serve na AIDS.",
+        "1) Tratar como pneumonia comunitária; 2) Amoxicilina-clavulanato; 3) Western blot negativo na AIDS."
+      ],
+      "ans": "1) TB pulmonar bacilífera, NÃO sendo necessária internação para isolamento respiratório + notificação + HIV + cultura/TSA + início do esquema (c); 2) 2m RHZE 4 cp/d + 4m RH 4 cp (150/75) ou 2 cp (300/150)/d; 3) SRA (ELISA 4ª ger., CV), Latência e AIDS (ELISA 4ª ger., sorologias 1ª–4ª, Western blot, CV) (c).",
+      "why": "Pegadinha corrigida em vermelho na prova: paciente estável com TB bacilífera NÃO precisa de internação para isolamento respiratório! Peso 52 kg entra na faixa 51–70 kg (4 cp/dia). Na SRA do HIV, os exames úteis são CV e ELISA 4ª geração (p24).",
+      "id": "p19"
+    },
+    {
+      "topic": "iltb",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (1,0)",
+      "title": "N2 2025.1 · Q04 · ILTB em enfermeira exposta (pegadinha 3HP)",
+      "enun": "Enfermeira de 31 anos, assintomática, BCG na infância, exposta > 24h a paciente com TB bacilífera. PPD = 11 mm, RX de tórax normal, HIV e hepatites B/C não reagentes. (1) Hipótese e exames; (2) Conduta terapêutica.",
+      "opts": [
+        "1) Possível TB latente, não havendo necessidade de BAAR e TRM-TB (c); 2) Notificar para TB latente e iniciar esquema 3HP (rifapentina e isoniazida) por 3 meses (e).",
+        "1) Possível TB latente; 2) Iniciar esquema 3HP (rifampicina e isoniazida) por 3 meses (d — pegadinha!).",
+        "1) TB pulmonar ativa; 2) Solicitar 2 BAAR + TRM-TB e iniciar RHZE por 6 meses.",
+        "1) Falso-positivo da BCG; 2) Alta sem tratamento."
+      ],
+      "ans": "1) Possível TB latente, não havendo necessidade de BAAR e TRM-TB (c); 2) Notificar para TB latente e iniciar esquema 3HP (rifapentina e isoniazida) por 3 meses (e).",
+      "why": "Assintomática com RX normal exclui TB ativa (não precisa de BAAR/TRM-TB). Atenção à pegadinha entre (d) e (e): 3HP usa RIFAPENTINA + isoniazida (não rifampicina!).",
+      "id": "p20"
+    },
+    {
+      "topic": "hiv_manejo",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (1,0)",
+      "title": "N2 2025.1 · Q05 · Autoteste fluido oral, Circuito Rápido e CrAg+",
+      "enun": "Homem de 28 anos, febre, sudorese, odinofagia, placas esbranquiçadas na língua, -4 kg, autoteste HIV por fluido oral positivo. (1) Conduta inicial; (2) Retorna após 8 meses em má adesão com CD4 = 200, CV = 750.000, cefaleia refratária e \"apagões\"; (3) Evolui com Tax 39 °C, FC 130, PA 90×60, Glasgow 11 e CrAg sérico positivo (LAM−, Histo−).",
+      "opts": [
+        "1) 2 testes rápidos confirmatórios + notificação + oferta de TARV (a); 2) Doença avançada e falha terapêutica → genotipagem + LF-LAM urinário + Ag urinário Histoplasma + CrAg sérico + TR Hep B/C + VDRL (c); 3) Internação + neuroimagem + PL/LCR (CrAg, Gram, Nanquim) + hemocultura + ATB e antifúngico (c).",
+        "1) Aguardar CD4 e genotipagem antes de confirmar HIV; 2) Trocar TARV sem investigar IOs; 3) Fluconazol oral ambulatorial.",
+        "1) Repetir fluido oral em 3 meses; 2) Apenas RX de tórax; 3) PL sem neuroimagem mesmo em Glasgow 11.",
+        "1) Iniciar RHZE empírico; 2) Suspender TARV definitivamente; 3) Alta hospitalar."
+      ],
+      "ans": "1) 2 testes rápidos confirmatórios + notificação + oferta de TARV (a); 2) Doença avançada e falha terapêutica → genotipagem + LF-LAM urinário + Ag urinário Histoplasma + CrAg sérico + TR Hep B/C + VDRL (c); 3) Internação + neuroimagem + PL/LCR (CrAg, Gram, Nanquim) + hemocultura + ATB e antifúngico (c).",
+      "why": "Autoteste oral pede confirmação imediata com 2 testes rápidos (sem esperar CD4/CV). Na AIDS avançada com falha: genotipagem + pacote do Circuito Rápido (LAM, Histoplasma, CrAg). Com sinais de alerta/Glasgow 11 + CrAg sérico+: internação + neuroimagem pré-PL + LCR (CrAg/Nanquim/Gram) + antifúngico.",
+      "id": "p21"
+    },
+    {
+      "topic": "snc_abscesso",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (1,0)",
+      "title": "N2 2025.1 · Q06 · Encefalite Herpética (RM temporal mesial e Aciclovir)",
+      "enun": "Mulher de 62 anos, DM, febre e fadiga por 3 dias evoluindo ao 9º dia com inconsciência, vômito, desorientação, agitação, alucinações visuais, Tax 40 °C, sem sinais meníngeos. LCR límpido, 290 céls (90% linf.), prot 70, glicose 55 (glicemia 100). RM: hiperintensidade T2/FLAIR em regiões mesiais dos lobos temporais. (1) Afirmativas I–IV sobre EHS; (2) Tratamento.",
+      "opts": [
+        "1) I, II, III e IV corretas (d — diferencia-se de meningite por alteração funcional; PCR DNA HSV no LCR é escolha; prognóstico depende da precocidade 6–72h, idade > 60a e Glasgow ≤ 6); 2) Aciclovir 10 mg/kg EV de 8/8h durante 14 a 21 dias.",
+        "1) Apenas I correta; 2) Ceftriaxona 2 g EV por 7 dias.",
+        "1) Apenas II e IV corretas; 2) Ganciclovir oral por 5 dias.",
+        "1) Nenhuma correta; 2) Conduta expectante com dipirona."
+      ],
+      "ans": "1) I, II, III e IV corretas (d — diferencia-se de meningite por alteração funcional; PCR DNA HSV no LCR é escolha; prognóstico depende da precocidade 6–72h, idade > 60a e Glasgow ≤ 6); 2) Aciclovir 10 mg/kg EV de 8/8h durante 14 a 21 dias.",
+      "why": "Clássico de encefalite herpética: alteração comportamental/alucinações + LCR linfocítico com glicose normal + hiperintensidade em lobos temporais mesiais. Padrão-ouro: PCR HSV no LCR; tratamento imediato: Aciclovir 10 mg/kg EV 8/8h por 14–21 dias.",
+      "id": "p22"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q07 · Correceptor do HIV-1 em linfócitos T CD4+",
+      "enun": "Além da molécula CD4, qual correceptor é utilizado por cepas T-trópicas do HIV-1 para entrar em linfócitos T CD4+?",
+      "opts": [
+        "A. CCR2",
+        "B. CXCR4",
+        "C. TLR4",
+        "D. CD28"
+      ],
+      "ans": "B. CXCR4",
+      "why": "O HIV-1 utiliza os correceptores de quimiocinas CCR5 (macrófagos/fase inicial) e CXCR4 (linfócitos T CD4+/cepas T-trópicas).",
+      "id": "p23"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q08 · Proteína viral de entrada do HIV",
+      "enun": "Qual glicoproteína do envelope do HIV é responsável pelo reconhecimento e ligação inicial ao receptor CD4 da célula hospedeira?",
+      "opts": [
+        "A. p24",
+        "B. gp120",
+        "C. Integrase",
+        "D. Nef"
+      ],
+      "ans": "B. gp120",
+      "why": "A gp120 ancora no receptor CD4 (e correceptor CCR5/CXCR4), enquanto a gp41 promove a fusão das membranas.",
+      "id": "p24"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q09 · Liberação de novos vírions do HIV",
+      "enun": "Por qual mecanismo os novos vírions do HIV são liberados da célula hospedeira infectada?",
+      "opts": [
+        "A. Exocitose lisossomal",
+        "B. Lise osmótica imediata sem envelope",
+        "C. Fagocitose reversa",
+        "D. Brotamento da membrana plasmática"
+      ],
+      "ans": "D. Brotamento da membrana plasmática",
+      "why": "Por ser um vírus envelopado, o HIV adquire seu envelope lipídico ao deixar a célula hospedeira por brotamento (budding) da membrana plasmática.",
+      "id": "p25"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q10 · Estado do HIV na fase crônica (latência clínica)",
+      "enun": "Durante a fase crônica (latência clínica) da infecção pelo HIV sem TARV, o vírus encontra-se:",
+      "opts": [
+        "A. Completamente erradicado do organismo.",
+        "B. Integrado ao DNA celular e replicando de forma contínua.",
+        "C. Restrito exclusivamente a hemácias circulantes.",
+        "D. Incapaz de infectar novos linfócitos T CD4+."
+      ],
+      "ans": "B. Integrado ao DNA celular e replicando de forma contínua.",
+      "why": "Na latência clínica não há latência virológica: o provírus permanece integrado ao genoma celular com replicação viral contínua (especialmente em tecidos linfoides).",
+      "id": "p26"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q11 · Monitoramento da carga viral do HIV",
+      "enun": "Qual exame laboratorial é utilizado para quantificar e monitorar a carga viral do HIV?",
+      "opts": [
+        "A. ELISA de 3ª geração",
+        "B. Western blot",
+        "C. Prova tuberculínica",
+        "D. RT-PCR quantitativo"
+      ],
+      "ans": "D. RT-PCR quantitativo",
+      "why": "O monitoramento da viremia (carga viral) é feito por RT-PCR quantitativo do RNA viral plasmático.",
+      "id": "p27"
+    },
+    {
+      "topic": "imuno_tb",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q12 · Células da fagocitose inicial na tuberculose",
+      "enun": "Quais células realizam a fagocitose inicial do Mycobacterium tuberculosis ao chegar aos alvéolos pulmonares?",
+      "opts": [
+        "A. Eosinófilos",
+        "B. Mastócitos",
+        "C. Linfócitos B",
+        "D. Macrófagos alveolares"
+      ],
+      "ans": "D. Macrófagos alveolares",
+      "why": "Os macrófagos alveolares são a primeira linha (\"paciente zero\") a fagocitar os bacilos inalados.",
+      "id": "p28"
+    },
+    {
+      "topic": "imuno_tb",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q13 · Resposta imune dominante na tuberculose",
+      "enun": "Qual perfil de resposta imunológica adaptativa é dominante na contenção do Mycobacterium tuberculosis?",
+      "opts": [
+        "A. Resposta Th2 com IL-4 e IgE",
+        "B. Resposta humoral exclusiva por IgM",
+        "C. Hipersensibilidade tipo I mediada por mastócitos",
+        "D. Resposta Th1 com IFN-γ e TNF-α"
+      ],
+      "ans": "D. Resposta Th1 com IFN-γ e TNF-α",
+      "why": "O controle da TB depende da imunidade celular Th1 (IL-12 → IFN-γ e TNF-α), que ativa macrófagos e sustenta o granuloma.",
+      "id": "p29"
+    },
+    {
+      "topic": "imuno_tb",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q14 · Fator de virulência do M. tuberculosis nos fagócitos",
+      "enun": "Qual mecanismo de virulência permite ao Mycobacterium tuberculosis sobreviver dentro dos macrófagos?",
+      "opts": [
+        "A. Produção de exotoxina bloqueadora de acetilcolina",
+        "B. Formação de cápsula de ácido hialurônico extracelular",
+        "C. Inibição da fusão fagossomo-lisossomo",
+        "D. Integração proviral no DNA nuclear do macrófago"
+      ],
+      "ans": "C. Inibição da fusão fagossomo-lisossomo",
+      "why": "O M. tuberculosis bloqueia a fusão fagossomo-lisossomo (além de alcalinizar o fagolisossomo e escapar para o citoplasma).",
+      "id": "p30"
+    },
+    {
+      "topic": "tb_clinica",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q15 · Coloração utilizada para pesquisa de BAAR",
+      "enun": "Qual coloração é classicamente utilizada na baciloscopia para identificar bacilos álcool-ácido resistentes (BAAR)?",
+      "opts": [
+        "A. Gram",
+        "B. Tinta da China",
+        "C. Ziehl-Neelsen",
+        "D. Giemsa"
+      ],
+      "ans": "C. Ziehl-Neelsen",
+      "why": "A parede rica em ácidos micólicos do M. tuberculosis exige a coloração de Ziehl-Neelsen (bacilos vermelhos em fundo azul).",
+      "id": "p31"
+    },
+    {
+      "topic": "iltb",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q16 · Principal limitação da prova tuberculínica (PPD)",
+      "enun": "Qual é uma das principais limitações do PPD (Mantoux) no rastreamento da ILTB?",
+      "opts": [
+        "A. Exigir coleta de líquido cefalorraquidiano",
+        "B. Detectar apenas infecções virais concomitantes",
+        "C. Não distinguir ILTB de reação cruzada com a vacina BCG",
+        "D. Positivar apenas em pacientes com CD4 < 50"
+      ],
+      "ans": "C. Não distinguir ILTB de reação cruzada com a vacina BCG",
+      "why": "O PPD usa derivado proteico purificado compartilhado com a BCG e micobactérias ambientais — limitação superada pelo IGRA (ESAT-6/CFP-10).",
+      "id": "p32"
+    },
+    {
+      "topic": "imuno_covid",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q17 · Acometimento extrapulmonar na COVID-19",
+      "enun": "O que explica a capacidade do SARS-CoV-2 de acometer múltiplos órgãos extrapulmonares (coração, rins, intestino, endotélio)?",
+      "opts": [
+        "A. Disseminação exclusiva por nervos periféricos",
+        "B. Ligação específica ao receptor CD4 de linfócitos",
+        "C. Expressão difusa de receptores ACE2 em diversos órgãos",
+        "D. Ausência de resposta imune inata fora dos pulmões"
+      ],
+      "ans": "C. Expressão difusa de receptores ACE2 em diversos órgãos",
+      "why": "A ampla distribuição tecidual do receptor ACE2 (ECA2) permite a entrada do SARS-CoV-2 em células endoteliais, cardíacas, renais e entéricas.",
+      "id": "p33"
+    },
+    {
+      "topic": "imuno_covid",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q18 · Significado da linfopenia na COVID-19 grave",
+      "enun": "A linfopenia acentuada observada nos casos graves de COVID-19 reflete principalmente:",
+      "opts": [
+        "A. Proteção imunológica imediata contra reinfecção",
+        "B. Supressão da imunidade celular",
+        "C. Resposta alérgica mediada por eosinófilos",
+        "D. Normalização precoce da inflamação pulmonar"
+      ],
+      "ans": "B. Supressão da imunidade celular",
+      "why": "A queda acentuada de linfócitos (CD4/CD8) indica supressão/exaustão da imunidade celular adaptativa e correlaciona-se diretamente com maior gravidade.",
+      "id": "p34"
+    },
+    {
+      "topic": "imuno_covid",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q19 · Indicação do teste rápido de antígeno na COVID-19",
+      "enun": "Qual é o principal papel clínico do teste rápido de antígeno (swab nasal) na COVID-19?",
+      "opts": [
+        "A. Avaliar memória imunológica 6 meses após vacinação",
+        "B. Substituir o D-dímero no diagnóstico de TEP",
+        "C. Triagem rápida em fase inicial (alta carga viral)",
+        "D. Medir exclusivamente anticorpos IgG neutralizantes"
+      ],
+      "ans": "C. Triagem rápida em fase inicial (alta carga viral)",
+      "why": "O teste de antígeno tem maior sensibilidade na fase sintomática inicial (primeira semana), sendo ideal para triagem rápida e isolamento precoce.",
+      "id": "p35"
+    },
+    {
+      "topic": "imuno_covid",
+      "source": "N2 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva",
+      "title": "N2 2025.1 · Q20 · Consequência da disfunção endotelial na COVID-19",
+      "enun": "Na COVID-19 grave, a lesão e disfunção endotelial associadas à hiperinflamação favorecem diretamente:",
+      "opts": [
+        "A. Hipocoagulabilidade protetora sem risco de trombose",
+        "B. Cicatrização alveolar acelerada",
+        "C. Trombogênese e eventos tromboembólicos",
+        "D. Bloqueio completo da cascata do complemento"
+      ],
+      "ans": "C. Trombogênese e eventos tromboembólicos",
+      "why": "A disfunção endotelial somada às NETs e à tempestade de citocinas promove estado pró-trombótico (imunotrombose, TVP/TEP, microtrombos pulmonares).",
+      "id": "p36"
+    },
+    {
+      "topic": "snc_abscesso",
+      "source": "N3 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (N3)",
+      "title": "N3 2025.1 · Q01 · Abscesso cerebral pós-TCE (sem punção lombar!)",
+      "enun": "Paciente pós-TCE com sinais focais, febre e hipertensão intracraniana compatível com abscesso cerebral. Qual a conduta inicial correta?",
+      "opts": [
+        "A. TC de crânio com contraste, hemocultura, antibioticoterapia empírica + dexametasona + anticonvulsivante (SEM punção lombar).",
+        "B. Punção lombar imediata antes da neuroimagem e alta com antibiótico oral.",
+        "C. Apenas observação neurológica sem antimicrobiano até biópsia.",
+        "D. Iniciar exclusivamente aciclovir EV."
+      ],
+      "ans": "A. TC de crânio com contraste, hemocultura, antibioticoterapia empírica + dexametasona + anticonvulsivante (SEM punção lombar).",
+      "why": "No abscesso cerebral a punção lombar é contraindicada pelo risco de herniação; a conduta envolve TC de crânio, hemoculturas, ATB empírico de amplo espectro, corticoide (edema) e anticonvulsivante.",
+      "id": "p37"
+    },
+    {
+      "topic": "snc_abscesso",
+      "source": "N3 2025.1",
+      "year": "2025.1",
+      "type": "Caso (N3)",
+      "title": "N3 2025.1 · Q02 · Meningoencefalite viral · Conduta empírica",
+      "enun": "Paciente com quadro de meningoencefalite aguda apresenta LCR límpido, 150 células (60% linfócitos), glicose 80 mg/dL e proteínas 128 mg/dL. Qual a conduta terapêutica indicada?",
+      "opts": [
+        "A. Alta imediata sem tratamento específico.",
+        "B. RHZE + piridoxina por 12 meses.",
+        "C. Aciclovir 10 mg/kg EV de 8/8h por 14–21 dias + dexametasona + hemocultura.",
+        "D. Anfotericina B lipossomal + flucitosina."
+      ],
+      "ans": "C. Aciclovir 10 mg/kg EV de 8/8h por 14–21 dias + dexametasona + hemocultura.",
+      "why": "Na meningoencefalite viral com LCR linfocítico e glicose normal, inicia-se Aciclovir 10 mg/kg EV 8/8h empiricamente (14–21 dias se HSV confirmado) para não atrasar o tratamento de eventual encefalite herpética.",
+      "id": "p38"
+    },
+    {
+      "topic": "tb_clinica",
+      "source": "N3 2025.1",
+      "year": "2025.1",
+      "hot": true,
+      "type": "Caso (N3)",
+      "title": "N3 2025.1 · Q06 · PVHIV com BAAR negativas e TRM-TB positivo",
+      "enun": "PVHIV em uso de TARV, CD4 = 200, CV = 170.000, com sintomas respiratórios, 2 amostras de BAAR negativas e TRM-TB detectado com resistência à rifampicina não detectada. Qual a conduta?",
+      "opts": [
+        "A. Diagnosticar TB pulmonar ativa: iniciar esquema básico 2RHZE/4RH e MANTER a TARV (ajustando DTG se aplicável).",
+        "B. Descartar TB ativa pelas duas baciloscopias negativas e iniciar 3HP.",
+        "C. Suspender a TARV definitivamente e aguardar cultura.",
+        "D. Repetir BAAR em 6 meses sem tratamento."
+      ],
+      "ans": "A. Diagnosticar TB pulmonar ativa: iniciar esquema básico 2RHZE/4RH e MANTER a TARV (ajustando DTG se aplicável).",
+      "why": "O TRM-TB tem sensibilidade muito superior à baciloscopia (especialmente em PVHIV paucibacilares). Confirmada TB sensível à R, inicia-se 2RHZE/4RH e mantém-se a TARV.",
+      "id": "p39"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "N3 2025.1",
+      "year": "2025.1",
+      "type": "Objetiva (N3)",
+      "title": "N3 2025.1 · Q09/Q14/Q15 · Persistência do HIV e Estratégia End TB",
+      "enun": "O que explica a persistência do HIV mesmo com TARV supressiva, e quais são pilares centrais da Estratégia End TB?",
+      "opts": [
+        "A. Persistência em reservatórios latentes de células T de memória; End TB: cuidados integrados centrados na pessoa + pesquisa/inovação (novas vacinas, diagnósticos e medicamentos).",
+        "B. Persistência exclusiva em plaquetas; End TB baseada apenas em isolamento hospitalar compulsório.",
+        "C. Ausência de integração no DNA; End TB voltada apenas à vacina BCG em adultos.",
+        "D. Resistência natural de 100% das cepas ao dolutegravir; End TB sem metas diagnósticas."
+      ],
+      "ans": "A. Persistência em reservatórios latentes de células T de memória; End TB: cuidados integrados centrados na pessoa + pesquisa/inovação (novas vacinas, diagnósticos e medicamentos).",
+      "why": "Os reservatórios em linfócitos T CD4+ de memória com provírus integrado impedem a cura esterilizante do HIV. Já a Estratégia End TB apoia-se em cuidados integrados centrados no paciente, políticas de proteção social e pesquisa/inovação.",
+      "id": "p40"
+    },
+    {
+      "topic": "snc_meningite",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "type": "Objetiva (RX)",
+      "title": "RX Febre · Q01 · Notificação compulsória na meningite meningocócica",
+      "enun": "Diante de quatro pacientes em pronto-socorro (casos 1 e 4 com febre, rigidez de nuca, púrpuras e choque; caso 2 com sinusite simples; caso 3 com dengue sem sinais meníngeos), quais configuram suspeita de doença meningocócica de notificação compulsória imediata?",
+      "opts": [
+        "A. Casos 1 e 4 (quadro meníngeo associado a púrpuras/choque).",
+        "B. Apenas o caso 3 (dengue).",
+        "C. Apenas o caso 2 (sinusite).",
+        "D. Nenhum dos casos exige notificação imediata."
+      ],
+      "ans": "A. Casos 1 e 4 (quadro meníngeo associado a púrpuras/choque).",
+      "why": "A suspeita de meningite meningocócica/meningococcemia (febre + rigidez de nuca + petéquias/púrpuras/choque) exige notificação compulsória imediata (em até 24h) para bloqueio com quimioprofilaxia.",
+      "id": "p41"
+    },
+    {
+      "topic": "hiv_manejo",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "hot": true,
+      "type": "Objetiva (RX)",
+      "title": "RX Febre · Q13/Q51 · Vacinas vivas atenuadas em PVHIV > 13 anos",
+      "enun": "Qual é a recomendação do Ministério da Saúde para vacinas vivas atenuadas (ex.: febre amarela, tríplice viral) em adultos/adolescentes (> 13 anos) vivendo com HIV conforme a contagem de CD4?",
+      "opts": [
+        "A. CD4 > 350: indicar vacinação; CD4 entre 200 e 350: avaliar risco-benefício; CD4 < 200: NÃO vacinar.",
+        "B. Indicar sempre, independentemente do CD4.",
+        "C. Contraindicar sempre em qualquer PVHIV, mesmo com CD4 > 500.",
+        "D. Indicar apenas quando CD4 < 200 para estimular imunidade."
+      ],
+      "ans": "A. CD4 > 350: indicar vacinação; CD4 entre 200 e 350: avaliar risco-benefício; CD4 < 200: NÃO vacinar.",
+      "why": "Regra clássica cobrada repetidamente no RX: > 350 indicar; 200–350 avaliar risco-benefício (risco epidemiológico vs imunossupressão); < 200 contraindicada.",
+      "id": "p42"
+    },
+    {
+      "topic": "imuno_covid",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "type": "Objetiva (RX)",
+      "title": "RX Febre · Q20/Q21/Q32 · Deriva antigênica na Proteína S (Spike)",
+      "enun": "Qual proteína do SARS-CoV-2 concentra as principais mutações de escape vacinal/imune e qual o mecanismo evolutivo envolvido?",
+      "opts": [
+        "A. Proteína S (Spike, subunidades S1/S2) por deriva antigênica (acúmulo gradual de mutações pontuais).",
+        "B. Proteína N (nucleocapsídeo) por transdução bacteriana.",
+        "C. Enzima transcriptase reversa por integração nuclear.",
+        "D. Proteína M por recombinação com DNA humano."
+      ],
+      "ans": "A. Proteína S (Spike, subunidades S1/S2) por deriva antigênica (acúmulo gradual de mutações pontuais).",
+      "why": "Mutações por deriva antigênica na Spike (especialmente S1/RBD) reduzem a afinidade de anticorpos neutralizantes pré-existentes e explicam o surgimento de variantes.",
+      "id": "p43"
+    },
+    {
+      "topic": "imuno_hiv",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "type": "Objetiva (RX)",
+      "title": "RX Febre · Q22/Q43/Q50 · Paciente de Berlim, gp41/gp120 e janela 4ª geração",
+      "enun": "Sobre o HIV, assinale a associação totalmente correta conforme as questões clássicas do RX:",
+      "opts": [
+        "A. Paciente de Berlim recebeu transplante de doador com mutação CCR5Δ32 (técnica de alto risco, não aplicável em massa); ancoragem viral envolve gp120 e gp41; janela da 4ª geração é ~15 dias (na SRA usa-se carga viral).",
+        "B. A mutação CCR5Δ32 está presente em 50% da população brasileira e o transplante é rotina no SUS.",
+        "C. Apenas p24 ancora o vírus no CD4 e a janela de 4ª geração é de 90 dias.",
+        "D. A carga viral não serve para diagnóstico na síndrome retroviral aguda."
+      ],
+      "ans": "A. Paciente de Berlim recebeu transplante de doador com mutação CCR5Δ32 (técnica de alto risco, não aplicável em massa); ancoragem viral envolve gp120 e gp41; janela da 4ª geração é ~15 dias (na SRA usa-se carga viral).",
+      "why": "Sintetiza três questões recorrentes do RX: CCR5Δ32 (rara, ~1% em europeus; transplante é complexo/arriscado), gp120/gp41 na entrada e janela ~15d na 4ª geração (CV diagnostica na SRA).",
+      "id": "p44"
+    },
+    {
+      "topic": "imuno_meningite",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "hot": true,
+      "type": "Objetiva (RX)",
+      "title": "RX Febre · Q24/Q34/Q35 · Imunopatogenia da meningite e Complemento",
+      "enun": "Na meningite bacteriana, quais células/citocinas coordenam os danos inflamatórios iniciais, qual a sequência de invasão e quais as funções do Sistema Complemento?",
+      "opts": [
+        "A. Macrófagos/micróglia com TNF-α, IL-6 e IL-1; sequência: colonização nasofaríngea → invasão mucosa → sobrevida intravascular → rompimento BHE → inflamação ESA/pleocitose PMN → injúria neuronal; Complemento: opsonização, MAC e quimiotaxia (C3a/C4a/C5a).",
+        "B. Eosinófilos com IL-4 e IL-5; entrada direta pelo nervo óptico; Complemento atua apenas produzindo muco.",
+        "C. Linfócitos B com IgE; sem passagem pela corrente sanguínea; Complemento inibe fagocitose.",
+        "D. Neutrófilos sem participação de citocinas; BHE permanece intacta durante todo o quadro."
+      ],
+      "ans": "A. Macrófagos/micróglia com TNF-α, IL-6 e IL-1; sequência: colonização nasofaríngea → invasão mucosa → sobrevida intravascular → rompimento BHE → inflamação ESA/pleocitose PMN → injúria neuronal; Complemento: opsonização, MAC e quimiotaxia (C3a/C4a/C5a).",
+      "why": "Reúne as três questões centrais de imunopatologia da meningite no RX (Q24, Q34 e Q35): TNF-α/IL-6/IL-1 pelos macrófagos, cascata completa nasofaringe → BHE → ESA → injúria, e tríade do complemento (opsonização, MAC, quimiotaxia).",
+      "id": "p45"
+    },
+    {
+      "topic": "imuno_tb",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "type": "Objetiva (RX)",
+      "title": "RX Febre · Q30/Q31 · IL-12p70, IFN-γ e fatores intrínsecos na TB",
+      "enun": "Quais mediadores impulsionam a expansão clonal Th1 na tuberculose e quais fatores intrínsecos determinam a evolução clínica da infecção?",
+      "opts": [
+        "A. IL-12p70 (expansão clonal de T naive) + IFN-γ (Th1); evolução depende da extensão da lesão, carga bacilar, virulência, hipersensibilidade, imunidade inata e adaptativa.",
+        "B. Exclusivamente IL-4 e IgE; evolução depende apenas da idade do paciente.",
+        "C. Exclusivamente complemento C5a; a virulência da cepa não influencia a evolução.",
+        "D. Apenas anticorpos IgG séricos; imunidade celular não participa da contenção."
+      ],
+      "ans": "A. IL-12p70 (expansão clonal de T naive) + IFN-γ (Th1); evolução depende da extensão da lesão, carga bacilar, virulência, hipersensibilidade, imunidade inata e adaptativa.",
+      "why": "A resposta eficaz depende do eixo IL-12p70 → expansão clonal Th1 → IFN-γ, modulada pelos 6 fatores intrínsecos clássicos da aula de imunopatologia da TB.",
+      "id": "p46"
+    },
+    {
+      "topic": "tb_clinica",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "type": "Caso (RX)",
+      "title": "RX Febre · Q66 · TB pleural com escarro BAAR/TRM negativos",
+      "enun": "Paciente indígena (Ticuna, São Gabriel da Cachoeira) com derrame pleural exsudativo apresenta escarro com BAAR e TRM-TB negativos. Qual a interpretação e conduta correta?",
+      "opts": [
+        "A. Escarro negativo NÃO afasta TB pleural; realizar pesquisa (BAAR, TRM-TB, cultura, ADA e citologia/biópsia) no líquido pleural.",
+        "B. Escarro negativo exclui definitivamente tuberculose em qualquer forma clínica.",
+        "C. Iniciar apenas antibiótico para pneumonia típica sem puncionar o derrame.",
+        "D. Solicitar apenas PPD para confirmar TB pleural ativa."
+      ],
+      "ans": "A. Escarro negativo NÃO afasta TB pleural; realizar pesquisa (BAAR, TRM-TB, cultura, ADA e citologia/biópsia) no líquido pleural.",
+      "why": "Na TB pleural, o comprometimento é predominantemente pleural (paucibacilar no escarro). Escarro negativo não descarta TB — é obrigatório investigar o líquido pleural (ADA > 40, exsudato linfocítico, BAAR/TRM-TB/cultura e biópsia pleural).",
+      "id": "p47"
+    },
+    {
+      "topic": "snc_abscesso",
+      "source": "RX Provas Anteriores",
+      "year": "RX Febre",
+      "hot": true,
+      "type": "Caso (RX)",
+      "title": "RX Febre · Q73 · Abscesso cerebral pós-TCE por MRSA + Acinetobacter ESBL",
+      "enun": "Paciente com abscesso cerebral pós-TCE e cultura identificando Staphylococcus aureus resistente à meticilina (MRSA) e Acinetobacter baumannii produtor de ESBL. Qual o esquema antimicrobiano direcionado correto?",
+      "opts": [
+        "A. Ceftriaxona + Metronidazol.",
+        "B. Vancomicina + Polimixina.",
+        "C. Penicilina cristalina + Gentamicina.",
+        "D. Ampicilina + Aciclovir."
+      ],
+      "ans": "B. Vancomicina + Polimixina.",
+      "why": "MRSA exige cobertura com Vancomicina, enquanto Acinetobacter baumannii multirresistente/ESBL requer Polimixina (colistina/polimixina B).",
+      "id": "p48"
     }
   ],
   "flash": [
@@ -3413,6 +4142,42 @@ const DATA = {
       "type": "rec",
       "front": "O que sugere realce leptomeníngeo basilar na RM e o que sugere o sinal do alvo excêntrico?",
       "back": "<b>Realce basal:</b> TB, meningite fúngica ou sarcoidose. <b>Alvo excêntrico:</b> neurotoxoplasmose (em núcleos da base/tálamo no HIV)."
+    },
+    {
+      "topic": "snc_abscesso",
+      "type": "caso",
+      "front": "Qual o achado clássico de RM, exame confirmatório e tratamento da Encefalite Herpética?",
+      "back": "RM T2/FLAIR: hiperintensidade em <b>lobos temporais mesiais</b>. Confirmação: <b>PCR DNA HSV no LCR</b>. Tratamento imediato: <b>Aciclovir 10 mg/kg EV 8/8h por 14–21 dias</b>."
+    },
+    {
+      "topic": "tb_clinica",
+      "type": "rec",
+      "front": "Paciente estável com TB pulmonar bacilífera precisa de internação para isolamento respiratório?",
+      "back": "<b>NÃO!</b> Pegadinha da N2 2025.1: paciente estável trata em ambulatório com orientação de controle de infecção, notificação, HIV, cultura/TSA e RHZE por peso (51–70 kg = 4 cp/d)."
+    },
+    {
+      "topic": "hiv_manejo",
+      "type": "rec",
+      "front": "Qual a regra para vacinas vivas atenuadas (febre amarela, tríplice viral) em PVHIV > 13 anos?",
+      "back": "<b>CD4 > 350:</b> indicar; <b>CD4 200–350:</b> avaliar risco-benefício; <b>CD4 < 200:</b> NÃO vacinar."
+    },
+    {
+      "topic": "hiv_manejo",
+      "type": "caso",
+      "front": "Paciente chega com autoteste de HIV (fluido oral) positivo: qual a conduta imediata?",
+      "back": "Confirmar na hora com <b>2 testes rápidos</b> (marcas distintas), <b>notificar</b> e <b>ofertar TARV</b> — sem aguardar CD4, carga viral ou genotipagem."
+    },
+    {
+      "topic": "imuno_covid",
+      "type": "rec",
+      "front": "Qual proteína do SARS-CoV-2 sofre deriva antigênica para escape vacinal e o que explica a doença extrapulmonar?",
+      "back": "Escape: mutações na <b>Proteína S (Spike S1/S2)</b> por deriva antigênica. Extrapulmonar: expressão difusa de receptores <b>ACE2 (ECA2)</b> em múltiplos órgãos."
+    },
+    {
+      "topic": "snc_abscesso",
+      "type": "rec",
+      "front": "Qual o esquema direcionado para abscesso cerebral pós-TCE por MRSA + Acinetobacter baumannii ESBL?",
+      "back": "<b>Vancomicina + Polimixina</b>."
     }
   ],
   "glossary": [
