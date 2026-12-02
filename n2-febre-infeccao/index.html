@@ -467,9 +467,14 @@ const DATA = {
     "eyebrow": "FAMETRO · Medicina · Preparação N2 Institucional",
     "author": "",
     "theme": "",
-    "rev": 2,
+    "rev": 3,
     "date": "02/12/2026",
     "history": [
+      [
+        "Rev. 3",
+        "02/12/2026",
+        "Correção do tooltip do glossário (agora funciona em todas as ocorrências, tabelas e fluxogramas) e expansão do glossário para mais de 110 siglas e abreviações clínicas/imunológicas (LCR, Prot, Glic, Lact, PMN, Linf, TC, RM, EV, VO, IM, CD4, CD8, citocinas, fármacos e exames)."
+      ],
       [
         "Rev. 2",
         "02/12/2026",
@@ -4355,6 +4360,541 @@ const DATA = {
       "term": "FLAIR",
       "def": "Sequência de RM que evidencia hiperintensidade no LCR (\"LCR sujo\") na meningite, embora inespecífica.",
       "topic": "neuro_imagem"
+    },
+    {
+      "term": "Prot",
+      "def": "Abreviação de proteínas totais (no LCR: normal 15–45 mg/dL; > 100–200 mg/dL sugere meningite bacteriana ou TB).",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "Glic",
+      "def": "Abreviação de glicose (no LCR: normal 45–80 mg/dL ou ≥ 60% da glicemia; < 40 mg/dL ou razão ≤ 0,4 indica consumo bacteriano/fúngico/TB).",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "Lact",
+      "def": "Abreviação de lactato no LCR (normal < 18–25 mg/dL; > 35 mg/dL diferencia meningite bacteriana de viral).",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "Linf",
+      "def": "Abreviação de linfócitos; predominam no LCR das meningites virais, tuberculosas e fúngicas.",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "SNC",
+      "def": "Sistema Nervoso Central (encéfalo e medula espinal).",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "TC",
+      "def": "Tomografia Computadorizada (exame rápido de neuroimagem, indicada antes da PL se houver sinais de alarme/HIC).",
+      "topic": "neuro_imagem"
+    },
+    {
+      "term": "RM",
+      "def": "Ressonância Magnética (exame de maior acurácia para encefalite herpética, abscesso cerebral e realce leptomeníngeo basal).",
+      "topic": "neuro_imagem"
+    },
+    {
+      "term": "RX",
+      "def": "Radiografia (ex.: RX de tórax para rastreio de cavitações na TB ou exclusão de TB ativa antes da ILTB).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "T2",
+      "def": "Ponderação de Ressonância Magnética sensível a edema/inflamação (ex.: hiperintensidade temporal mesial na encefalite herpética).",
+      "topic": "neuro_imagem"
+    },
+    {
+      "term": "ATB",
+      "def": "Antibiótico / antibioticoterapia.",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "EV",
+      "def": "Via endovenosa (intravenosa).",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "VO",
+      "def": "Via oral.",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "IM",
+      "def": "Via intramuscular.",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "PIC",
+      "def": "Pressão intracraniana (sua elevação gera cefaleia, vômitos em jato, papiledema e Tríade de Cushing).",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "EHS",
+      "def": "Encefalite Herpética (por HSV-1/HSV-2); cursa com alteração comportamental/alucinações e hiperintensidade temporal mesial.",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "HSV",
+      "def": "Vírus Herpes Simplex (principal causa tratável de encefalite viral necrosante; tratar com Aciclovir EV).",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "VZV",
+      "def": "Vírus Varicela-Zóster (causa de encefalite e meningite viral).",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "MRSA",
+      "def": "Staphylococcus aureus resistente à meticilina; exige Vancomicina (ex.: pós-neurocirurgia, DVE ou TCE).",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "MSSA",
+      "def": "Staphylococcus aureus sensível à meticilina; tratado com Oxacilina.",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "ESBL",
+      "def": "Beta-lactamase de espectro estendido (mecanismo de resistência em bacilos Gram-negativos hospitalares).",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "EEG",
+      "def": "Eletroencefalograma; auxilia no diagnóstico de encefalite (critério menor) e crises epilépticas.",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "TCE",
+      "def": "Traumatismo cranioencefálico (fator de risco para abscesso cerebral e meningite pós-traumática).",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "PA",
+      "def": "Pressão arterial.",
+      "topic": "snc_abscesso"
+    },
+    {
+      "term": "FC",
+      "def": "Frequência cardíaca.",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "Tax",
+      "def": "Temperatura axilar.",
+      "topic": "snc_meningite"
+    },
+    {
+      "term": "TB",
+      "def": "Tuberculose (infecção causada pelo complexo Mycobacterium tuberculosis).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "SR",
+      "def": "Sintomático Respiratório (indivíduo com tosse há ≥ 2–3 semanas; deve ser investigado para TB).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "RH",
+      "def": "Esquema de manutenção da tuberculose: Rifampicina + Isoniazida (4 meses na pulmonar; 10 meses na meníngea/Mal de Pott).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "B6",
+      "def": "Piridoxina (vitamina B6, 50 mg/dia); previne neuropatia periférica causada pela Isoniazida em gestantes, HIV, DM e etilistas.",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "TS",
+      "def": "Teste de sensibilidade aos antimicrobianos (antibiograma para M. tuberculosis).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "TSA",
+      "def": "Teste de Sensibilidade aos Antimicrobianos (feito na cultura de escarro para detectar resistência).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "LSN",
+      "def": "Limite Superior da Normalidade (referência para transaminases na hepatotoxicidade pelo esquema RHZE).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "TB-MDR",
+      "def": "Tuberculose Multidrogarresistente (resistência simultânea pelo menos à Rifampicina e à Isoniazida).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "SINAN",
+      "def": "Sistema de Informação de Agravos de Notificação (onde se notifica TB, ILTB, HIV e meningite).",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "BCG",
+      "def": "Bacilo de Calmette-Guérin; vacina contra formas graves de TB na infância (pode causar falso-positivo no PPD, mas não no IGRA).",
+      "topic": "iltb"
+    },
+    {
+      "term": "4R",
+      "def": "Esquema alternativo de ILTB com Rifampicina diária por 4 meses (120 doses).",
+      "topic": "iltb"
+    },
+    {
+      "term": "6H",
+      "def": "Esquema alternativo de ILTB com Isoniazida diária por 6 meses (180 doses).",
+      "topic": "iltb"
+    },
+    {
+      "term": "9H",
+      "def": "Esquema alternativo de ILTB com Isoniazida diária por 9 meses (270 doses).",
+      "topic": "iltb"
+    },
+    {
+      "term": "RN",
+      "def": "Recém-nascido (coabitante de caso bacilífero trata ILTB mesmo sem PPD/IGRA após afastar TB ativa).",
+      "topic": "iltb"
+    },
+    {
+      "term": "DM",
+      "def": "Diabetes mellitus.",
+      "topic": "iltb"
+    },
+    {
+      "term": "ILPI",
+      "def": "Instituição de Longa Permanência para Idosos.",
+      "topic": "iltb"
+    },
+    {
+      "term": "ESAT-6",
+      "def": "Antígeno recombinante específico do complexo M. tuberculosis usado no teste IGRA (ausente na vacina BCG).",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "CFP-10",
+      "def": "Antígeno recombinante específico do complexo M. tuberculosis usado no teste IGRA (ausente na vacina BCG).",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "Th1",
+      "def": "Linfócito T auxiliar tipo 1; coordena a imunidade celular contra micobactérias via IFN-γ e TNF-α.",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "IFN-γ",
+      "def": "Interferon-gama; citocina-chave da resposta Th1 que ativa macrófagos para conter o M. tuberculosis.",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "IFN",
+      "def": "Interferon (citocina antiviral e imunomoduladora; IFN tipo I precoce freia o SARS-CoV-2).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "TNF-α",
+      "def": "Fator de Necrose Tumoral alfa; citocina pró-inflamatória essencial no granuloma da TB e na tempestade inflamatória da meningite/COVID-19.",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "IL-1",
+      "def": "Interleucina-1; citocina pró-inflamatória pirogênica liberada por macrófagos/micróglia na fase aguda.",
+      "topic": "imuno_meningite"
+    },
+    {
+      "term": "IL-6",
+      "def": "Interleucina-6; citocina pró-inflamatória elevada na meningite, COVID-19 grave e exaustão imune TB-HIV.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "IL-8",
+      "def": "Interleucina-8 (CXCL8); quimiocina que recruta neutrófilos para o foco infeccioso.",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "IL-10",
+      "def": "Interleucina-10; citocina imunorreguladora/anti-inflamatória elevada na desregulação imune da COVID-19 grave.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "IL-12",
+      "def": "Interleucina-12; produzida por células dendríticas/macrófagos para induzir expansão clonal Th1 e produção de IFN-γ.",
+      "topic": "imuno_tb"
+    },
+    {
+      "term": "MAC",
+      "def": "Complexo de Ataque à Membrana (C5b-9) do Sistema Complemento; promove lise direta de bactérias.",
+      "topic": "imuno_meningite"
+    },
+    {
+      "term": "ACE2",
+      "def": "Angiotensin-Converting Enzyme 2 (ECA2); receptor celular utilizado pela proteína Spike do SARS-CoV-2.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "VLPs",
+      "def": "Virus-Like Particles (Partículas Semelhantes a Vírus); envoltórios ocos sem RNA usados como isca pelo SARS-CoV-2.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "PAI-1",
+      "def": "Inibidor do Ativador do Plasminogênio 1; quando elevado na COVID-19 grave, reduz a fibrinólise e favorece trombose.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "SAPS 3",
+      "def": "Simplified Acute Physiology Score 3; escore de gravidade em UTI baseado em dados basais/comorbidades (menos dinâmico que o SOFA na COVID-19).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "TEV",
+      "def": "Tromboembolismo venoso (inclui TVP e TEP).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "TEP",
+      "def": "Tromboembolismo pulmonar (embolia pulmonar).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "TVP",
+      "def": "Trombose venosa profunda.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "SpO2",
+      "def": "Saturação periférica de oxigênio (em COVID-19, SpO2 < 95% é sinal de gravidade/hipoxemia).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "PaO2",
+      "def": "Pressão parcial de oxigênio arterial (PaO2 < 70 mmHg na pneumocistose indica associação de corticoide).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "PaCO2",
+      "def": "Pressão parcial de gás carbônico arterial (PaCO2 > 50 mmHg com pH < 7,35 indica suporte ventilatório/UTI).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "D-dímero",
+      "def": "Produto de degradação da fibrina; principal marcador laboratorial de tromboinflamação e gravidade na COVID-19.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "INR",
+      "def": "Razão Normalizada Internacional (avalia via extrínseca da coagulação; prolonga na CIVD por consumo de fatores ou CI de PL se > 1,5).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "TP",
+      "def": "Tempo de Protrombina.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "PCR",
+      "def": "Reação em Cadeia da Polimerase (técnica molecular de alta sensibilidade) ou Proteína C Reativa (marcador inflamatório sérico, conforme o contexto).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "RT-qPCR",
+      "def": "PCR quantitativo com transcrição reversa em tempo real; padrão-ouro diagnóstico na COVID-19.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "RT-PCR",
+      "def": "PCR com transcrição reversa (utilizado para quantificar carga viral do HIV e detectar vírus de RNA).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "LDH",
+      "def": "Lactato desidrogenase; enzima intracelular liberada em lise celular e inflamação pulmonar (elevada na COVID-19 grave e pneumocistose).",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "AST",
+      "def": "Aspartato aminotransferase (TGO); enzima hepática monitorada na hepatotoxicidade por RHZE e na COVID-19 grave.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "ALT",
+      "def": "Alanina aminotransferase (TGP); enzima hepática mais específica para lesão hepatocelular.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "UTI",
+      "def": "Unidade de Terapia Intensiva.",
+      "topic": "imuno_covid"
+    },
+    {
+      "term": "HIV",
+      "def": "Vírus da Imunodeficiência Humana (retrovírus que infecta linfócitos T CD4+, macrófagos e células dendríticas).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "AIDS",
+      "def": "Síndrome da Imunodeficiência Adquirida (CD4 < 200 cél/mm³ ou presença de doenças oportunistas definidoras).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "CD4",
+      "def": "Linfócito T auxiliar (CD4+) ou seu receptor celular de entrada do HIV; valores < 200 definem imunossupressão avançada/AIDS.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "CD8",
+      "def": "Linfócito T citotóxico (CD8+); destrói células infectadas por vírus e define o set point viral precoce no HIV.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "NK",
+      "def": "Célula Natural Killer; linfócito da imunidade inata que destrói células infectadas com redução de MHC-I.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "MHC",
+      "def": "Complexo Principal de Histocompatibilidade (apresenta antígenos aos linfócitos T; reduzido pelas proteínas VPU e NEF do HIV).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "SRA",
+      "def": "Síndrome Retroviral Aguda; fase inicial do HIV (quadro mono-like com viremia altíssima; diagnosticada por carga viral ou ELISA 4ª geração).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "CV",
+      "def": "Carga Viral (quantidade de cópias de RNA viral por mL de sangue).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "ELISA",
+      "def": "Ensaio Imunoenzimático; método sorológico (4ª geração detecta antígeno p24 + anticorpos anti-HIV, reduzindo a janela para ~15 dias).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "gp120",
+      "def": "Glicoproteína de superfície do envelope do HIV que se liga ao receptor CD4 da célula hospedeira.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "gp41",
+      "def": "Glicoproteína transmembrana do envelope do HIV responsável pela fusão das membranas viral e celular.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "p24",
+      "def": "Proteína estrutural do capsídeo do HIV detectada precocemente pelos testes de 4ª geração.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "CCR5",
+      "def": "Correceptor de quimiocina usado por cepas M-trópicas do HIV; sua mutação homozigota CCR5Δ32 confere resistência à infecção.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "CXCR4",
+      "def": "Correceptor de quimiocina usado por cepas T-trópicas do HIV para infectar linfócitos T CD4+.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "VPU",
+      "def": "Proteína acessória do HIV que degrada moléculas CD4 na célula infectada para evitar reconhecimento imune.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "NEF",
+      "def": "Proteína acessória do HIV que reduz a expressão de CD4 e MHC-I na superfície celular, escapando de CD8+ e NK.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "MALT",
+      "def": "Tecido Linfoide Associado a Mucosas.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "NfL",
+      "def": "Neurofilamento de cadeia leve; biomarcador liquórico/sérico de lesão axonal elevado no HAND.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "BDNF",
+      "def": "Fator Neurotrófico Derivado do Cérebro; encontra-se reduzido no transtorno neurocognitivo associado ao HIV (HAND).",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "TDF",
+      "def": "Tenofovir Disoproxila Fumarato (inibidor nucleotídeo da transcriptase reversa; evitar se TFG < 60 mL/min).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "3TC",
+      "def": "Lamivudina (inibidor nucleosídeo da transcriptase reversa; compõe o esquema 1ª linha TDF + 3TC + DTG).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "EFZ",
+      "def": "Efavirenz (alternativa ao Dolutegravir na coinfecção TB-HIV ou em situações específicas).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "TFG",
+      "def": "Taxa de Filtração Glomerular (função renal; se < 60 mL/min, contraindica TDF).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "LF-LAM",
+      "def": "Lateral Flow Lipoarabinomannan (TB-LAM); teste rápido urinário para rastreio de TB ativa em HIV avançado.",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "LAM",
+      "def": "Lipoarabinomanano (antígeno da parede micobacteriana detectado na urina pelo teste TB-LAM).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "VDRL",
+      "def": "Venereal Disease Research Laboratory; teste não treponêmico para rastreio e seguimento de sífilis.",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "SMX-TMP",
+      "def": "Sulfametoxazol + Trimetoprim (tratamento de escolha da pneumocistose e profilaxia de infecções oportunistas).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "SMT/TMP",
+      "def": "Sulfametoxazol + Trimetoprim (tratamento de escolha da pneumocistose, opção na toxoplasmose e esquema para Nocardia).",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "PCDT",
+      "def": "Protocolo Clínico e Diretrizes Terapêuticas do Ministério da Saúde.",
+      "topic": "hiv_manejo"
+    },
+    {
+      "term": "MS",
+      "def": "Ministério da Saúde.",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "OMS",
+      "def": "Organização Mundial da Saúde.",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "UBS",
+      "def": "Unidade Básica de Saúde.",
+      "topic": "tb_clinica"
+    },
+    {
+      "term": "DNA",
+      "def": "Ácido desoxirribonucleico.",
+      "topic": "imuno_hiv"
+    },
+    {
+      "term": "RNA",
+      "def": "Ácido ribonucleico.",
+      "topic": "imuno_hiv"
     }
   ]
 };
@@ -4440,7 +4980,7 @@ function renderFigure(key){
   const thStyle=f.topic?`th" style="${ts(f.topic)}`:'';
   let inner='';
   if(f.type==='flow'&&Array.isArray(f.steps)){
-    inner=`<div class="flow">${f.steps.map((s,i)=>`<div class="flow-step">${esc(s)}</div>${i<f.steps.length-1?'<div class="flow-arr" aria-hidden="true">↓</div>':''}`).join('')}</div>`;
+    inner=`<div class="flow">${f.steps.map((s,i)=>`<div class="flow-step" data-gl>${esc(s)}</div>${i<f.steps.length-1?'<div class="flow-arr" aria-hidden="true">↓</div>':''}`).join('')}</div>`;
   }else if(f.type==='svg'&&f.svg) inner=f.svg;
   const cap=f.cap?`<figcaption class="no-gl src">${esc(f.cap)}</figcaption>`:'';
   return `<figure class="fig ${thStyle}" aria-label="${esc(f.cap||'Diagrama')}">${inner}${cap}</figure>`;
@@ -4477,12 +5017,12 @@ const GL_SKIP="button, .chip, .badge, .lbl, .src, label.ck, summary, a, h1, h2, 
 function gloss(root){
   if(!GL_RE||!root)return;
   root.querySelectorAll('[data-gl]').forEach(box=>{
-    const used={};const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;return p&&!p.closest(GL_SKIP)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    const w=document.createTreeWalker(box,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;return p&&!p.closest(GL_SKIP)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
     const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
     nodes.forEach(node=>{
       const txt=node.nodeValue;let m,last=0,frag=null;GL_RE.lastIndex=0;
       while((m=GL_RE.exec(txt))){
-        const term=m[2];if(used[term])continue;used[term]=1;frag=frag||document.createDocumentFragment();
+        const term=m[2];frag=frag||document.createDocumentFragment();
         const start=m.index+m[1].length;frag.appendChild(document.createTextNode(txt.slice(last,start)));
         const ab=document.createElement('abbr');ab.className='gl';ab.tabIndex=0;ab.setAttribute('data-def',GL_MAP[term]);ab.textContent=term;
         frag.appendChild(ab);last=start+term.length;
@@ -4755,7 +5295,7 @@ const defList=a=>Array.isArray(a)?`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul
 function defSheet(o,half){
   const k=o.k,t=TH[k]||{p:'#eee',d:'#333',name:k};
   let vis='';
-  if(o.table)vis+=`<div class="labcard" style="border:1px solid var(--line)"><h3>${esc(o.table.title)}</h3><table>${o.table.rows.map(r=>`<tr><td>${esc(r[0])}</td><td ${r[3]?'class="flag"':''}>${esc(r[1])}</td></tr>`).join('')}</table>${o.table.note?`<small class="muted">${esc(o.table.note)}</small>`:''}</div>`;
+  if(o.table)vis+=`<div class="labcard" style="border:1px solid var(--line)" data-gl><h3>${esc(o.table.title)}</h3><table>${o.table.rows.map(r=>`<tr><td>${esc(r[0])}</td><td ${r[3]?'class="flag"':''}>${esc(r[1])}</td></tr>`).join('')}</table>${o.table.note?`<small class="muted">${esc(o.table.note)}</small>`:''}</div>`;
   if(o.fig||o.figure)vis+=renderFigure(o.fig||o.figure);
   (o.imgs||o.photos||[]).forEach(x=>{if(Array.isArray(x))vis+=`<figure class="ph"><button class="ph-btn" type="button" data-zoom="${esc(x[0])}"><img src="${IMG(x[0])}" alt="${esc(x[1])}" loading="lazy" onerror="this.closest('.ph').style.display='none'"></button><figcaption class="no-gl">${x[1]}</figcaption></figure>`;else vis+=photoFig(x,'loading="lazy"')});
   const caseTxt=o.case||o.caseTxt, qTxt=o.question||o.bancada, qAns=o.ans||o.bancadaAns;
