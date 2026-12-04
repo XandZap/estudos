@@ -467,9 +467,14 @@ const DATA = {
     "eyebrow": "FAMETRO · Medicina · Preparação N2 Institucional",
     "author": "",
     "theme": "",
-    "rev": 4,
-    "date": "02/12/2026",
+    "rev": 5,
+    "date": "04/12/2026",
     "history": [
+      [
+        "Rev. 5",
+        "04/12/2026",
+        "Questões discursivas da aba Provas anteriores agora permitem digitar resposta, corrigir com IA, visualizar resposta-modelo e marcar checklist de autoavaliação, igual ao modo Prova/Treino."
+      ],
       [
         "Rev. 4",
         "02/12/2026",
@@ -3147,6 +3152,12 @@ const DATA = {
       "enun": "Homem, 34 anos, diagnóstico recente de HIV, já em uso regular de TARV, vem ao ambulatório sem queixas portando resultados de exames iniciais que demonstram: Contagem de linfócitos T-CD4 350 cél/mm³; Carga Viral do HIV: Indetectável; Radiografia de tórax: Sem alterações; Prova Tuberculínica (PPD) 12 mm.\na. Qual a avaliação necessária para excluir TB ativa? (0,5)\nb. Qual a conduta após exclusão da TB ativa? (especifique drogas, dose e tempo de tratamento)? (0,5)",
       "opts": [],
       "ans": "a) Rastreio clínico rigoroso (descartar tosse, febre, sudorese noturna e perda ponderal) associado à radiografia de tórax normal (se houvesse sintomas ou RX alterado, coletar TRM-TB/baciloscopia/cultura). b) Tratar ILTB: esquema preferencial 3HP — Isoniazida 900 mg + Rifapentina 900 mg VO, 1×/semana, por 12 doses (12–15 semanas); alternativas: 4R (Rifampicina 600 mg/dia por 120 doses/4m) ou 6H/9H (Isoniazida 300 mg/dia por 180 ou 270 doses).",
+      "check": [
+        "Avaliou ausência de sintomas de TB ativa (tosse, febre, sudorese noturna, perda ponderal) associada à radiografia de tórax normal.",
+        "Indicou tratamento de ILTB (PVHIV com CD4 ≤ 350 e PPD 12 mm).",
+        "Prescreveu o esquema preferencial 3HP: Isoniazida 900 mg + Rifapentina 900 mg, 1×/semana, por 12 doses.",
+        "Citou alternativa válida (4R com Rifampicina 600 mg/dia por 4 meses ou 6H/9H com Isoniazida 300 mg/dia)."
+      ],
       "why": "Antes de tratar ILTB é obrigatório excluir TB ativa (sintomas + RX). PVHIV com CD4 ≤ 350 (e ainda com PPD 12 mm) tem indicação formal de tratamento da ILTB; o 3HP é o esquema preferencial."
     },
     {
@@ -3160,6 +3171,12 @@ const DATA = {
       "enun": "Paciente, 19 anos, estudante universitário, residente em república estudantil, previamente hígido chega à emergência com cefaleia holocraniana intensa há 24h, febre 39,5°C, calafrios, vômitos, confusão mental, desorientação temporal, petéquias e púrpuras em MMII e tronco, Kernig e Brudzinski positivos. O emergencista pensa em meningite e precisa realizar punção lombar (PL).\na. Qual as contraindicações para PL? (0,25)\nb. Quais as alterações liquóricas que poderão confirmar a hipótese diagnóstica? (0,25)\nc. Qual o tratamento indicado para esse paciente? (especifique droga(s), dose, intervalo de dose e tempo de tratamento) (0,5)",
       "opts": [],
       "ans": "a) Sinais de HIC/efeito de massa (papiledema, déficit focal, Glasgow baixo, convulsão recente, anisocoria), imunossupressão/doença prévia do SNC (exigem TC antes), coagulopatia (plaquetas < 50.000, INR > 1,5), infecção no local da punção, instabilidade hemodinâmica/respiratória. b) LCR turvo/purulento, pressão elevada, pleocitose > 1.000 céls/mm³ com predomínio de neutrófilos (> 80%), hiperproteinorraquia (> 100–200 mg/dL), hipoglicorraquia (< 40 mg/dL; razão ≤ 0,4), lactato > 35 mg/dL e Gram com diplococos Gram-negativos (cultura/látex/PCR positivos). c) Ceftriaxona 2 g EV de 12/12h (por 7 dias na meningite meningocócica; empírico inicial associa Vancomicina 15–20 mg/kg 8/8h ou 12/12h + Dexametasona antes/junto da 1ª dose, retirando-a se confirmado meningococo) + precaução para gotículas 24h + notificação imediata + quimioprofilaxia de contatos íntimos.",
+      "check": [
+        "Listou contraindicações da PL (sinais de HIC/TC prévia, coagulopatia, infecção local, instabilidade clínica).",
+        "Descreveu LCR bacteriano: turvo, > 1.000 céls com predomínio de neutrófilos (> 80%), proteína alta, glicose baixa (< 40 ou razão ≤ 0,4), lactato alto e/ou diplococos Gram-negativos.",
+        "Prescreveu Ceftriaxona 2 g EV 12/12h por 7 dias (e/ou empírico inicial com Vancomicina + Dexametasona precoce).",
+        "Incluiu precaução para gotículas (24h), notificação compulsória imediata e quimioprofilaxia dos contatos íntimos."
+      ],
       "why": "Quadro clássico de doença meningocócica em adulto jovem de república estudantil (petéquias + síndrome meníngea aguda). Na prova, especifique sempre droga, dose, intervalo e duração."
     },
     {
@@ -3173,6 +3190,11 @@ const DATA = {
       "enun": "Uma mulher de 34 anos com HIV apresenta contagem de CD4+ de 41 células/mm³ e diagnóstico recente de tuberculose ganglionar disseminada. Após oito semanas de tratamento antituberculose é iniciada terapia antirretroviral. Dois meses depois, apesar da redução da carga viral e melhora laboratorial global, desenvolve aumento volumoso de linfonodos previamente regressivos, febre persistente e novas áreas de necrose ganglionar. Biópsia dos linfonodos demonstra escassez de bacilos viáveis, porém intenso infiltrado de linfócitos T CD4+, macrófagos ativados e elevadas concentrações de IFN-γ.\nPergunta: Qual evento imunológico é mais diretamente responsável pelo quadro?",
       "opts": [],
       "ans": "Síndrome Inflamatória da Reconstituição Imune (SIRI) paradoxal: recuperação rápida e desregulada da imunidade celular Th1 (linfócitos T CD4+, ativação macrofágica e liberação exacerbada de IFN-γ) direcionada contra antígenos residuais do Mycobacterium tuberculosis após a supressão viral pela TARV.",
+      "check": [
+        "Identificou a Síndrome Inflamatória da Reconstituição Imune (SIRI) paradoxal.",
+        "Explicou a restauração/recuperação rápida da imunidade celular (CD4+ / resposta Th1) após início da TARV.",
+        "Relacionou o infiltrado de CD4+, macrófagos ativados e IFN-γ à reação exacerbada contra antígenos micobacterianos residuais (com escassez de bacilos viáveis)."
+      ],
       "why": "Redução da carga viral + melhora global + escassez de bacilos viáveis + infiltrado maciço de CD4+/macrófagos/IFN-γ caracterizam a SIRI paradoxal."
     },
     {
@@ -3186,6 +3208,11 @@ const DATA = {
       "enun": "Um homem de 73 anos com COVID-19 grave apresenta síndrome do desconforto respiratório agudo, choque distributivo e lesão renal aguda. Durante a segunda semana de internação, exames laboratoriais demonstram elevação persistente de IFN-γ, TNF-α e IL-1β. Ao mesmo tempo, observa-se aumento de marcadores de lesão endotelial e ativação da coagulação.\nPergunta: Qual mecanismo integra melhor esses achados?",
       "opts": [],
       "ans": "Tempestade de citocinas (hiperinflamação sistêmica desregulada) acoplada à disfunção endotelial e imunotrombose (tromboinflamação / sepse viral), levando à ativação da coagulação, lesão microvascular, SDRA, choque e falência de múltiplos órgãos.",
+      "check": [
+        "Identificou a tempestade de citocinas / hiperinflamação sistêmica desregulada (IFN-γ, TNF-α, IL-1β).",
+        "Conectou à disfunção/lesão endotelial e ativação da coagulação (imunotrombose / tromboinflamação).",
+        "Relacionou o conjunto ao quadro de sepse viral com SDRA, choque distributivo e disfunção orgânica múltipla."
+      ],
       "why": "A elevação persistente de citocinas pró-inflamatórias (IFN-γ, TNF-α, IL-1β) junto à lesão endotelial e coagulopatia define o ciclo de tempestade de citocinas e imunotrombose na COVID-19 grave."
     },
     {
@@ -5387,25 +5414,52 @@ function renderCheat(){
 }
 
 /* ---------- provas antigas ---------- */
-let provaFilter='todos', provaSrc='todos', provaOpen=new Set(), provaPick={};
+let provaFilter='todos', provaSrc='todos', provaOpen=new Set(), provaPick={}, provaText={}, provaSelf={}, provaAI={};
+async function gradeProvaAI(id){
+  const q=(DATA.provas||[]).find(x=>x.id===id);
+  const st=provaAI[id]||(provaAI[id]={});
+  if(!q||!M.aiEndpoint||st.busy)return;
+  st.busy=true;st.err='';renderProvas();gloss(app);
+  try{
+    const chk=q.check&&q.check.length?q.check:[];
+    const res=await fetch(M.aiEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({context:q.title||'',question:q.enun||'',model:q.ans||'',check:chk,answer:provaText[id]||''})});
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const j=await res.json();
+    if(!Array.isArray(j.ok))throw new Error('Formato inválido');
+    if(chk.length)provaSelf[id]=chk.map((_,i)=>Boolean(j.ok[i]));
+    st.fb=j.feedback||'';
+  }catch(e){
+    st.err='Não foi possível corrigir com IA agora. Você pode marcar os tópicos manualmente.';
+  }finally{
+    st.busy=false;renderProvas();gloss(app);
+  }
+}
 function renderProvas(){
   const listAll=DATA.provas||[];
   const tKeys=['todos',...ORDER.filter(k=>listAll.some(q=>q.topic===k))];
   const sVals=[...new Set(listAll.map(q=>q.year||q.source).filter(Boolean))];
   const list=listAll.filter(q=>(provaFilter==='todos'||q.topic===provaFilter)&&(provaSrc==='todos'||(q.year||q.source)===provaSrc));
-  app.innerHTML=`${secHead('Provas antigas','Questões originais para conferir estilo de cobrança, gabarito e comentário.')}
+  app.innerHTML=`${secHead('Provas antigas','Questões originais para conferir estilo de cobrança, responder e corrigir na hora.')}
   <div class="filters">${tKeys.map(k=>`<button type="button" class="chip" aria-pressed="${provaFilter===k}" data-pk="${k}">${k==='todos'?'Todas ('+listAll.length+')':esc(D[k]||k)}</button>`).join('')}</div>
   ${sVals.length>1?`<div class="filters">${['todos',...sVals].map(s=>`<button type="button" class="chip" aria-pressed="${provaSrc===s}" data-ps="${esc(s)}">${s==='todos'?'Todas as fontes':esc(s)}</button>`).join('')}</div>`:''}
-  <section class="examlist">${list.map(q=>{const open=provaOpen.has(q.id),pk=provaPick[q.id];
+  <section class="examlist">${list.map(q=>{const open=provaOpen.has(q.id),pk=provaPick[q.id],isDisc=!q.opts||!q.opts.length,ai=provaAI[q.id]||{},txt=provaText[q.id]||'',chk=q.check||[],self=provaSelf[q.id]||[];
+    const aiHtml=isDisc&&open&&M.aiEndpoint&&String(M.aiEndpoint).trim()&&txt.trim()
+      ?`<div class="ai-row"><button type="button" class="btn soft" style="min-height:38px;padding:6px 12px;font-size:.86rem" data-paib="${esc(q.id)}" ${ai.busy?'disabled':''}>${ai.busy?'Avaliando…':ai.fb?'Reavaliar com IA':'Corrigir com IA'}</button></div>${ai.fb?`<div class="ai-fb" data-gl><b>Correção IA:</b> ${esc(ai.fb)}</div>`:''}${ai.err?`<p class="small muted">${esc(ai.err)}</p>`:''}`:'';
+    const chkHtml=isDisc&&open&&chk.length
+      ?`<div class="chk"><p class="muted">Marque o que a sua resposta trouxe:</p>${chk.map((c,i)=>`<label><input type="checkbox" data-psq="${esc(q.id)}" data-pci="${i}" ${self[i]?'checked':''}> <span>${esc(c)}</span></label>`).join('')}</div>`:'';
     return `<article class="examq"><div class="meta">${chipTh(q.topic)}<span>${esc(q.source||'')}${q.year?' · '+esc(q.year):''}${q.type?' · '+esc(q.type):''}</span>${q.hot?'<span class="badge hot">Cai muito</span>':''}</div>
     <h3>${esc(q.title)}</h3><p class="enun" data-gl>${esc(q.enun)}</p>
-    ${q.opts&&q.opts.length?`<ul class="altlist">${q.opts.map((o,oi)=>{let cls='';if(open){if(o===q.ans)cls='ans';else if(o===pk)cls='bad'}return `<li class="${cls}"><button type="button" data-po="${esc(q.id)}" data-oi="${oi}" ${open?'disabled':''}>${esc(o)}</button></li>`}).join('')}</ul>`:''}
-    <div><button type="button" class="btn ghost" data-pq="${esc(q.id)}">${open?'Esconder gabarito':'Ver gabarito e comentário'}</button></div>
-    ${open?`<div class="why" data-gl><b>Gabarito:</b> ${esc(q.ans)}${q.why?`<br><br><b>Comentário:</b> ${esc(q.why)}`:''}</div>`:''}</article>`}).join('')}</section>`;
+    ${isDisc?`<textarea class="ta" data-pta="${esc(q.id)}" rows="${q.rows||5}" placeholder="Escreva sua resposta…" aria-label="Resposta da ${esc(q.title)}" ${open?'readonly':''}>${esc(txt)}</textarea>`
+      :`<ul class="altlist">${q.opts.map((o,oi)=>{let cls='';if(open){if(o===q.ans)cls='ans';else if(o===pk)cls='bad'}return `<li class="${cls}"><button type="button" data-po="${esc(q.id)}" data-oi="${oi}" ${open?'disabled':''}>${esc(o)}</button></li>`}).join('')}</ul>`}
+    <div><button type="button" class="btn ${isDisc&&!open?'':'ghost'}" data-pq="${esc(q.id)}">${open?(isDisc?'Editar resposta / esconder':'Esconder gabarito'):(isDisc?'Corrigir':'Ver gabarito e comentário')}</button></div>
+    ${open?`<div class="why" data-gl><b>${isDisc?'Resposta-modelo':'Gabarito'}:</b> ${esc(q.ans)}${q.why?`<br><br><b>Comentário:</b> ${esc(q.why)}`:''}</div>${aiHtml}${chkHtml}`:''}</article>`}).join('')}</section>`;
   app.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{provaFilter=b.dataset.pk;renderProvas();gloss(app)});
   app.querySelectorAll('[data-ps]').forEach(b=>b.onclick=()=>{provaSrc=b.dataset.ps;renderProvas();gloss(app)});
+  app.querySelectorAll('[data-pta]').forEach(a=>a.oninput=()=>{provaText[a.dataset.pta]=a.value});
   app.querySelectorAll('[data-pq]').forEach(b=>b.onclick=()=>{const id=b.dataset.pq;provaOpen.has(id)?provaOpen.delete(id):provaOpen.add(id);renderProvas();gloss(app)});
   app.querySelectorAll('[data-po]').forEach(b=>b.onclick=()=>{const id=b.dataset.po,q=listAll.find(x=>x.id===id);if(q){provaPick[id]=q.opts[+b.dataset.oi];provaOpen.add(id);renderProvas();gloss(app)}});
+  app.querySelectorAll('[data-paib]').forEach(b=>b.onclick=()=>gradeProvaAI(b.dataset.paib));
+  app.querySelectorAll('[data-psq]').forEach(c=>c.onchange=()=>{const id=c.dataset.psq;provaSelf[id]=provaSelf[id]||[];provaSelf[id][+c.dataset.pci]=c.checked});
 }
 
 /* ---------- flashcards (Leitner + priorização intercalada por estrelas) ---------- */
