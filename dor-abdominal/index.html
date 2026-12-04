@@ -467,9 +467,11 @@ const DATA = {
     eyebrow:"FAMETRO · Medicina 4º Período · N2 Direcionada",
     author:"",
     theme:"#9E1B32",
-    rev:2,
+    rev:3,
     date:"04/12/2026",
+    aiEndpoint:"https://corretor-estudos.alexandreroberto-94.workers.dev",
     history:[
+      ["Rev. 3","04/12/2026","Revisão completa das questões objetivas da aba Testes conforme as novas diretrizes: alternativas equilibradas em tamanho e estrutura, distratores técnicos de alto raciocínio no mesmo tema e comentários destrinchando o erro de cada alternativa incorreta."],
       ["Rev. 2","04/12/2026","Reorganização 100% direcionada para a prova: foco diagnóstico/marcadores em Autoimunes (sem terapêutica complexa), estadiamento simplificado de Encefalopatia (Graus 1–4), PBE × PDS (monomicrobiana × polimicrobiana), Ceftriaxona na PBE, Red Spots >12 mmHg (sem cobrança de cálculo Child/MELD), vocabulário técnico e classificação completa de Hérnias (paraestomal, ventral, canal inguinal, Manobra de Landivar, Regra das 6h, funda, crianças sem tela) e Forrest em destaque."],
       ["Rev. 1","02/12/2026","Versão inicial cobrindo Parte Clínica e Parte Cirúrgica com simulado, provas antigas, comparativos, Resumo F, Cheat sheet A4 e flashcards."]
     ],
@@ -486,8 +488,7 @@ const DATA = {
     condLabel:"Conduta-chave",
     difLabel:"Diferencial (parecidos)",
     refLabel:"Referência",
-    timing:"none",
-    aiEndpoint:"https://corretor-estudos.alexandreroberto-94.workers.dev"
+    timing:"none"
   },
   tabs:["prova","treino","provas","resumo","cards","def","comparativo","feynman","cheat","flash","ranking","glossario"],
   sources:{
@@ -619,22 +620,22 @@ const DATA = {
           a:"HAI Tipo 2, CBP (marcador: AMA) e CEP",
           opts:[
             "HAI Tipo 2, CBP (marcador: AMA) e CEP",
-            "HAI Tipo 1, CEP (marcador: anti-SLA) e CBP",
-            "HAI Tipo 3, CBP (marcador: FAN/AML) e CEP",
-            "CBP, HAI Tipo 2 (marcador: AMA) e CEP"
+            "HAI Tipo 1, CEP (marcador: AMA) e CBP",
+            "HAI Tipo 3, CBP (marcador: FAN) e CEP",
+            "HAI Tipo 2, CEP (marcador: AML) e CBP"
           ],
-          why:"HAI Tipo 2 = anti-LKM1 e anti-LC1 (Tipo 1 = FAN e AML; Tipo 3 = anti-SLA, forma mais agressiva). CBP = mulheres ≥ 35–40 anos, pequenos ductos intra-hepáticos, marcador AMA. CEP = homens jovens, grandes vias biliares intra e extra-hepáticas."
+          why:"Correta: HAI Tipo 2 cursa com anti-LKM1 e anti-LC1; CBP acomete mulheres ≥ 35–40 anos nos pequenos ductos intra-hepáticos e é confirmada pelo AMA; CEP afeta homens jovens nas grandes vias biliares intra e extra-hepáticas. Erros das incorretas: 'HAI Tipo 1, CEP (AMA) e CBP' troca os marcadores da HAI-1 (FAN/AML) e inverte CBP com CEP; 'HAI Tipo 3, CBP (FAN) e CEP' erra o subtipo da HAI (Tipo 3 é anti-SLA) e atribui FAN à CBP em vez de AMA; 'HAI Tipo 2, CEP (AML) e CBP' inverte o alvo anatômico de CBP/CEP e atribui AML (marcador de HAI-1) à CEP."
         },
         {
           q:"Qual marcador sorológico caracteriza o subtipo de Hepatite Autoimune associado à apresentação clínica mais agressiva?",
-          a:"Anti-SLA (HAI Tipo 3)",
+          a:"Anti-SLA — marcador da Hepatite Autoimune Tipo 3",
           opts:[
-            "Anti-SLA (HAI Tipo 3)",
-            "FAN e AML (HAI Tipo 1)",
-            "AMA (Colangite Biliar Primária)",
-            "Anti-LC1 (HAI Tipo 1)"
+            "Anti-SLA — marcador da Hepatite Autoimune Tipo 3",
+            "FAN e AML — marcadores da Hepatite Autoimune Tipo 1",
+            "Anti-LKM1 — marcador da Hepatite Autoimune Tipo 2",
+            "Anti-LC1 — marcador da Hepatite Autoimune Tipo 1"
           ],
-          why:"O Anti-SLA marca a Hepatite Autoimune Tipo 3, classicamente associada à apresentação clínica mais agressiva."
+          why:"Correta: o Anti-SLA identifica a HAI Tipo 3, classicamente ligada à apresentação clínica mais agressiva. Erros das incorretas: FAN e AML realmente marcam a HAI Tipo 1, mas esta é a forma clássica/mais comum, não a definida como mais agressiva pelo Anti-SLA; Anti-LKM1 marca a HAI Tipo 2 (associada ao Anti-LC1), não a Tipo 3; e Anti-LC1 pertence à HAI Tipo 2, não à Tipo 1."
         }
       ]
     },
@@ -645,25 +646,25 @@ const DATA = {
       qs:[
         {
           q:"Qual evento celular representa o ponto central da fisiopatogenia da cirrose hepática?",
-          a:"Células estreladas de Ito no espaço de Disse perdem o estoque de vitamina A, diferenciam-se em miofibroblastos e secretam colágeno",
+          a:"Células estreladas de Ito no espaço de Disse perdem vitamina A, diferenciam-se em miofibroblastos e secretam colágeno",
           opts:[
-            "Células estreladas de Ito no espaço de Disse perdem o estoque de vitamina A, diferenciam-se em miofibroblastos e secretam colágeno",
-            "Células de Kupffer no espaço porta transformam-se em hepatócitos e impedem a deposição de colágeno",
-            "Hepatócitos da veia centrolobular passam a armazenar vitamina A em excesso, obstruindo o fluxo biliar centrípeto",
-            "Ductos biliares da tríade portal produzem albumina em excesso, elevando a pressão oncótica"
+            "Células estreladas de Ito no espaço de Disse perdem vitamina A, diferenciam-se em miofibroblastos e secretam colágeno",
+            "Células de Kupffer no espaço de Disse perdem vitamina A, diferenciam-se em hepatócitos e secretam elastina",
+            "Células estreladas de Ito na tríade portal acumulam vitamina A, diferenciam-se em macrófagos e obstruem os ductos",
+            "Hepatócitos da veia centrolobular perdem glicogênio, diferenciam-se em miofibroblastos e interrompem o fluxo biliar"
           ],
-          why:"As células estreladas de Ito residem no espaço de Disse armazenando vitamina A; sob estresse crônico, diferenciam-se em miofibroblastos e secretam colágeno, causando fibrose e distorção arquitetural."
+          why:"Correta: as células estreladas de Ito residem no espaço de Disse estocando vitamina A; sob agressão crônica perdem esse estoque, viram miofibroblastos e secretam colágeno em excesso. Erros das incorretas: células de Kupffer são macrófagos sinusoidais (não estocam vitamina A nem viram hepatócitos); as células de Ito ficam no espaço de Disse (não na tríade portal) e perdem — não acumulam — vitamina A; e hepatócitos não se diferenciam em miofibroblastos para gerar a fibrose."
         },
         {
           q:"Qual das alternativas descreve corretamente o mecanismo duplo de formação da ascite na cirrose?",
-          a:"Queda da pressão coloidosmótica (hipoalbuminemia) associada à retenção hidrossalina pela ativação do SRAA (vasodilatação esplâncnica mediada por óxido nítrico)",
+          a:"Hipoalbuminemia reduzindo a pressão oncótica associada à vasodilatação esplâncnica por óxido nítrico com ativação do SRAA",
           opts:[
-            "Queda da pressão coloidosmótica (hipoalbuminemia) associada à retenção hidrossalina pela ativação do SRAA (vasodilatação esplâncnica mediada por óxido nítrico)",
-            "Aumento da síntese de albumina hepática associado à vasoconstrição esplâncnica mediada por estrogênio",
-            "Exclusivamente obstrução linfática intestinal sem participação renal ou da albumina",
-            "Aumento do volume arterial efetivo circulante levando à inibição completa do SRAA"
+            "Hipoalbuminemia reduzindo a pressão oncótica associada à vasodilatação esplâncnica por óxido nítrico com ativação do SRAA",
+            "Hipoalbuminemia elevando a pressão oncótica associada à vasoconstrição esplâncnica por óxido nítrico com inibição do SRAA",
+            "Hiperalbuminemia compensatória associada à vasodilatação renal por estrogênio com bloqueio da retenção de sódio e água",
+            "Hipoalbuminemia reduzindo a pressão hidrostática portal associada à hipervolemia arterial efetiva com supressão do SRAA"
           ],
-          why:"A ascite na cirrose tem mecanismo duplo: (1) perda funcional de albumina (↓ pressão oncótica) e (2) hipertensão portal com liberação de óxido nítrico → vasodilatação esplâncnica → hipovolemia arterial efetiva → ativação do SRAA com retenção de sódio e água."
+          why:"Correta: a ascite decorre de queda da albumina (↓ pressão coloidosmótica/oncótica) somada à hipertensão portal com liberação de óxido nítrico → vasodilatação esplâncnica → hipovolemia arterial efetiva → ativação do SRAA e retenção de Na⁺/H₂O. Erros das incorretas: hipoalbuminemia reduz (não eleva) a pressão oncótica e o NO causa vasodilatação (não vasoconstrição) ativando o SRAA; na cirrose há queda (não aumento) de albumina e o SRAA retém sódio e água; a hipertensão portal eleva (não reduz) a pressão hidrostática e gera hipovolemia (não hipervolemia) arterial efetiva."
         }
       ]
     },
@@ -674,14 +675,14 @@ const DATA = {
       qs:[
         {
           q:"A presença de ginecomastia, eritema palmar, rarefação de pelos e hipogonadismo decorre diretamente de qual alteração funcional?",
-          a:"Falha na biotransformação hepática de estrogênio, com acúmulo sérico hormonal",
+          a:"Falha na biotransformação hepática de estrogênio, levando ao acúmulo hormonal periférico",
           opts:[
-            "Falha na biotransformação hepática de estrogênio, com acúmulo sérico hormonal",
-            "Acúmulo sistêmico de amônia por falha do ciclo da ureia",
-            "Redução da pressão coloidosmótica pela hipoalbuminemia",
-            "Deficiência isolada de fatores de coagulação"
+            "Falha na biotransformação hepática de estrogênio, levando ao acúmulo hormonal periférico",
+            "Falha na depuração hepática de amônia, levando ao desequilíbrio endócrino periférico",
+            "Queda na síntese hepática de albumina, levando à redução da pressão coloidosmótica",
+            "Queda na produção de fatores de coagulação, levando ao extravasamento capilar palmar"
           ],
-          why:"O fígado insuficiente falha em metabolizar/biotransformar o estrogênio circulante, gerando hiperestrogenismo com os estigmas clássicos: eritema palmar, ginecomastia, rarefação de pelos e hipogonadismo."
+          why:"Correta: a falência hepatocitária impede a metabolização adequada do estrogênio, causando hiperestrogenismo (eritema palmar, ginecomastia, rarefação de pelos e hipogonadismo). Erros das incorretas: o acúmulo de amônia causa encefalopatia hepática (confusão/flapping), não estigmas de hiperestrogenismo; a queda de albumina reduz a pressão oncótica e contribui para ascite/edema; e o déficit de fatores de coagulação explica as equimoses/sangramentos, não o eritema palmar."
         }
       ]
     },
@@ -702,25 +703,25 @@ const DATA = {
       qs:[
         {
           q:"Qual a conduta terapêutica imediata diante desse resultado?",
-          a:"Iniciar antibioticoterapia EV empírica (Ceftriaxona ou quinolona como Ciprofloxacino/Levofloxacino) associada à expansão com Albumina venosa",
+          a:"Iniciar antibioticoterapia EV empírica (Ceftriaxona ou quinolona) associada à expansão com Albumina venosa",
           opts:[
-            "Iniciar antibioticoterapia EV empírica (Ceftriaxona ou quinolona como Ciprofloxacino/Levofloxacino) associada à expansão com Albumina venosa",
-            "Aguardar o resultado da cultura em 72 horas para só então iniciar antibiótico caso cresça E. coli",
-            "Diagnosticar bacteriascite e repetir paracentese em 48 horas sem antibiótico",
-            "Indicar laparotomia exploradora imediata antes mesmo do resultado da cultura"
+            "Iniciar antibioticoterapia EV empírica (Ceftriaxona ou quinolona) associada à expansão com Albumina venosa",
+            "Aguardar a cultura por 72 horas para iniciar Ceftriaxona EV somente se houver crescimento monomicrobiano",
+            "Classificar como bacteriascite e repetir a paracentese diagnóstica em 48 horas sem antibiótico empírico",
+            "Indicar laparotomia exploradora de urgência associada à cobertura polimicrobiana antes da cultura"
           ],
-          why:"Com PMN ≥ 250/mm³ (aqui 360/mm³), inicia-se imediatamente antibiótico EV contra bacilos Gram-negativos entéricos (Ceftriaxona ou Ciprofloxacino/Levofloxacino) + Albumina venosa para restaurar pressão oncótica e prevenir disfunção renal."
+          why:"Correta: 60% de 600 = 360 PMN/mm³ (≥ 250/mm³), o que obriga tratamento imediato sem aguardar cultura com Ceftriaxona EV (ou Ciprofloxacino/Levofloxacino) + Albumina venosa. Erros das incorretas: nunca se espera 72h pela cultura quando PMN ≥ 250/mm³ (mesmo cultura negativa = Ascite Neutrofílica, tratada igual); bacteriascite exige PMN < 250/mm³ com cultura positiva; e laparotomia só entra se houver suspeita de Peritonite Bacteriana Secundária (ex.: cultura polimicrobiana ou perfuração)."
         },
         {
           q:"Se a cultura posterior revelar crescimento de 3 espécies bacterianas distintas (polimicrobiana), qual diagnóstico deve ser suspeitado?",
-          a:"Peritonite Bacteriana Secundária (PDS), suspeitando de perfuração de víscera oca ou contaminação iatrogênica",
+          a:"Peritonite Bacteriana Secundária (PDS), indicando possível perfuração de víscera oca ou contaminação",
           opts:[
-            "Peritonite Bacteriana Secundária (PDS), suspeitando de perfuração de víscera oca ou contaminação iatrogênica",
-            "Peritonite Bacteriana Espontânea (PBE) clássica, que é tipicamente polimicrobiana",
-            "Bacteriascite benigna autolimitada",
-            "Ascite neutrofílica estéril"
+            "Peritonite Bacteriana Secundária (PDS), indicando possível perfuração de víscera oca ou contaminação",
+            "Peritonite Bacteriana Espontânea (PBE) clássica, que evolui tipicamente com flora polimicrobiana",
+            "Ascite Neutrofílica bacteriana, indicando resposta inflamatória sem infecção intra-abdominal",
+            "Bacteriascite polimicrobiana benigna, indicando apenas repetição da paracentese em 48 horas"
           ],
-          why:"A PBE clássica é MONOMICROBIANA (1 único germe). Crescimento de 2 ou mais espécies (polimicrobiana) caracteriza Peritonite Bacteriana Secundária (PDS), exigindo investigar perfuração de víscera oca ou contaminação."
+          why:"Correta: crescimento de 2 ou mais germes (polimicrobiano) caracteriza Peritonite Bacteriana Secundária (PDS), obrigando investigar perfuração de víscera oca ou contaminação iatrogênica. Erros das incorretas: PBE clássica é monomicrobiana (1 único germe); Ascite Neutrofílica tem PMN ≥ 250/mm³ com cultura negativa; e Bacteriascite tem PMN < 250/mm³ (aqui é 360/mm³) com cultura positiva."
         }
       ]
     },
@@ -739,14 +740,14 @@ const DATA = {
       qs:[
         {
           q:"De acordo com o fluxograma do líquido ascítico, como esse quadro é classificado?",
-          a:"Bacteriascite (PMN < 250/mm³ com cultura positiva)",
+          a:"Bacteriascite, pois há PMN < 250/mm³ (100/mm³) com cultura positiva",
           opts:[
-            "Bacteriascite (PMN < 250/mm³ com cultura positiva)",
-            "PBE clássica (pois a cultura foi positiva para E. coli)",
-            "Ascite neutrofílica (pois há 500 células/mm³)",
-            "Peritonite bacteriana secundária"
+            "Bacteriascite, pois há PMN < 250/mm³ (100/mm³) com cultura positiva",
+            "PBE clássica, pois há citometria ≥ 500/mm³ com cultura monomicrobiana",
+            "Ascite neutrofílica, pois há 500 células/mm³ com predomínio de mononucleares",
+            "Peritonite secundária, pois há E. coli isolada na cultura do líquido ascítico"
           ],
-          why:"Sempre calcule o valor absoluto de PMN (500 × 20% = 100 PMN/mm³). PMN < 250/mm³ + cultura positiva = Bacteriascite."
+          why:"Correta: deve-se sempre calcular o valor absoluto de PMN (20% de 500 = 100 PMN/mm³); PMN < 250/mm³ com cultura positiva define Bacteriascite. Erros das incorretas: o ponto de corte da PBE clássica é PMN ≥ 250/mm³ (não citometria total ≥ 500); Ascite Neutrofílica exige PMN ≥ 250/mm³ e cultura negativa; e Peritonite Bacteriana Secundária exige flora polimicrobiana (≥ 2 germes), não E. coli isolada."
         }
       ]
     },
@@ -757,14 +758,14 @@ const DATA = {
       qs:[
         {
           q:"Qual a substância neurotóxica central envolvida, os dois principais gatilhos presentes e o estadiamento clínico simplificado?",
-          a:"Amônia; sobrecarga proteica e constipação intestinal; Graus 2 ou 3 (marcados pela presença de asterixis/flapping)",
+          a:"Amônia; sobrecarga proteica e constipação intestinal; Graus 2 ou 3 (definidos por asterixis/flapping)",
           opts:[
-            "Amônia; sobrecarga proteica e constipação intestinal; Graus 2 ou 3 (marcados pela presença de asterixis/flapping)",
-            "Ureia; hipoalbuminemia e jejum; Grau 1 (definido pela presença de flapping)",
-            "Bilirrubina indireta; diarreia e anemia; Grau 4 (definido por flapping)",
-            "Estrogênio; ascite e esplenomegalia; Grau 1 (inversão sono-vigília)"
+            "Amônia; sobrecarga proteica e constipação intestinal; Graus 2 ou 3 (definidos por asterixis/flapping)",
+            "Amônia; restrição proteica e diarreia osmótica; Grau 1 (definido por asterixis/flapping)",
+            "Ureia; sobrecarga proteica e constipação intestinal; Grau 4 (definido por asterixis/flapping)",
+            "Bilirrubina direta; hipoalbuminemia e constipação; Graus 2 ou 3 (definidos por coma vigil)"
           ],
-          why:"A amônia atua como falso neurotransmissor/neurotoxina cerebral. Os dois gatilhos clássicos destacados são sobrecarga proteica e constipação intestinal. No estadiamento simplificado: Grau 1 = inversão sono-vigília/alterações discretas; Graus 2 e 3 = asterixis (flapping); Grau 4 = coma."
+          why:"Correta: a amônia não depurada atua como neurotoxina; sobrecarga proteica e constipação intestinal são os dois gatilhos clássicos; e no estadiamento simplificado, asterixis (flapping) marca Graus 2 e 3. Erros das incorretas: restrição proteica/diarreia não são os gatilhos do caso e Grau 1 corresponde a inversão sono-vigília/alterações discretas (sem flapping); a toxina é amônia (não ureia) e Grau 4 é coma; bilirrubina direta não é o mediador neurotóxico central e o paciente desperta ao chamado (não está em coma)."
         }
       ]
     },
@@ -794,25 +795,25 @@ const DATA = {
       qs:[
         {
           q:"O que a presença de sinais vermelhos (red spots) indica hemodinamicamente e qual a profilaxia primária indicada?",
-          a:"Pressão portal acima de 12 mmHg com iminência de ruptura; indicar Propranolol ou Ligadura Elástica Endoscópica (mandatória em médio/grosso calibre ou red spots)",
+          a:"Pressão portal > 12 mmHg com ruptura iminente; indicar Propranolol ou Ligadura Elástica Endoscópica",
           opts:[
-            "Pressão portal acima de 12 mmHg com iminência de ruptura; indicar Propranolol ou Ligadura Elástica Endoscópica (mandatória em médio/grosso calibre ou red spots)",
-            "Pressão portal abaixo de 5 mmHg sem risco imediato; apenas observar clinicamente",
-            "Sangramento ativo arterial; iniciar noradrenalina periférica e IBP oral",
-            "Varizes cicatrizadas; indicar balão de Sengstaken-Blakemore profilático"
+            "Pressão portal > 12 mmHg com ruptura iminente; indicar Propranolol ou Ligadura Elástica Endoscópica",
+            "Pressão portal < 10 mmHg com baixo risco agudo; manter vigilância endoscópica anual sem profilaxia",
+            "Pressão portal > 12 mmHg com ruptura iminente; iniciar Terlipressina EV e balão esofágico profilático",
+            "Pressão portal entre 5 e 10 mmHg com fibrose estável; indicar apenas IBP em dose plena e dieta pastosa"
           ],
-          why:"Red spots indicam pressão portal > 12 mmHg e ruptura iminente. Na profilaxia primária usa-se betabloqueador não seletivo (Propranolol) ou ligadura elástica endoscópica (mandatória em varizes médio/grosso calibre ou red spots)."
+          why:"Correta: red spots traduzem gradiente/pressão portal > 12 mmHg e risco iminente de ruptura, indicando profilaxia primária com betabloqueador não seletivo (Propranolol) ou ligadura elástica endoscópica (mandatória em médio/grosso calibre ou red spots). Erros das incorretas: pressão < 10 mmHg não gera red spots nem permite apenas vigilância; Terlipressina EV e balão são medidas de hemorragia aguda/refratária, nunca profilaxia primária; e IBP/dieta não reduzem pressão portal nem previnem ruptura varicosa."
         },
         {
           q:"Se esse paciente evoluir com hematêmese aguda no pronto-socorro, por que NÃO se deve usar noradrenalina como vasoconstritor para hemostasia portal?",
-          a:"Porque vasoconstritores periféricos sobrecarregam o compartimento central e aumentam a perda sanguínea; deve-se usar vasoconstritor esplâncnico seletivo (Terlipressina, Octreotide ou Somatostatina)",
+          a:"Porque vasoconstritores periféricos sobrecarregam o compartimento central e agravam o sangramento; usa-se vasoconstritor esplâncnico seletivo",
           opts:[
-            "Porque vasoconstritores periféricos sobrecarregam o compartimento central e aumentam a perda sanguínea; deve-se usar vasoconstritor esplâncnico seletivo (Terlipressina, Octreotide ou Somatostatina)",
-            "Porque a noradrenalina causa vasodilatação portal intensa, sendo substituída por IBP oral",
-            "Porque vasoconstritores são contraindicados na HDA varicosa, bastando apenas lactulose",
-            "Porque a noradrenalina impede a passagem da ligadura elástica na EDA"
+            "Porque vasoconstritores periféricos sobrecarregam o compartimento central e agravam o sangramento; usa-se vasoconstritor esplâncnico seletivo",
+            "Porque a noradrenalina causa vasodilatação esplâncnica direta e eleva a pressão portal; usa-se betabloqueador não seletivo EV na urgência",
+            "Porque qualquer vasoconstritor é contraindicado na HDA varicosa aguda pelo risco de isquemia mesentérica; usa-se apenas IBP e lactulose",
+            "Porque a noradrenalina inibe o efeito da Ceftriaxona na circulação portal; usa-se somatostatina apenas após a falha da ligadura elástica"
           ],
-          why:"Na HDA varicosa aguda usam-se vasoconstritores esplâncnicos seletivos (Terlipressina, Somatostatina ou Octreotide) para reduzir seletivamente o fluxo/pressão portal, + Ceftriaxona EV + Lactulose + EDA ≤ 12h."
+          why:"Correta: vasoconstritores periféricos como a noradrenalina deslocam sangue para o compartimento central e aumentam a perda sanguínea varicosa; na urgência usam-se vasoconstritores esplâncnicos seletivos (Terlipressina, Octreotide ou Somatostatina). Erros das incorretas: betabloqueador não seletivo é profilaxia (não droga de urgência na instabilidade) e a noradrenalina não faz vasodilatação esplâncnica; vasoconstritores esplâncnicos são pilar obrigatório na HDA varicosa (não contraindicados); e somatostatina/terlipressina iniciam-se imediatamente antes da EDA, não apenas após falha da ligadura."
         }
       ]
     },
@@ -823,25 +824,25 @@ const DATA = {
       qs:[
         {
           q:"Qual é o manejo inicial correto e o esquema farmacológico imediato para provável Doença Ulcerosa Péptica (DUP)?",
-          a:"Proteção de via aérea (IOT), 2 acessos calibrosos, cristaloide/hemotransfusão e IBP venoso (80 mg EV em bolus + 8 mg/h em bomba) antes da EDA",
+          a:"Intubação orotraqueal (IOT), 2 acessos calibrosos, cristaloide/hemotransfusão e IBP EV (80 mg bolus + 8 mg/h) antes da EDA",
           opts:[
-            "Proteção de via aérea (IOT), 2 acessos calibrosos, cristaloide/hemotransfusão e IBP venoso (80 mg EV em bolus + 8 mg/h em bomba) antes da EDA",
-            "EDA imediata antes de puncionar acessos ou intubar, seguida de omeprazol 20 mg VO",
-            "Terlipressina EV, balão de Sengstaken-Blakemore e colonoscopia",
-            "Apenas observação clínica com jejum por 24 horas e alta se parar de vomitar"
+            "Intubação orotraqueal (IOT), 2 acessos calibrosos, cristaloide/hemotransfusão e IBP EV (80 mg bolus + 8 mg/h) antes da EDA",
+            "EDA imediata à beira-leito antes da IOT, seguida de 1 acesso periférico e IBP oral (40 mg/dia) após estabilização",
+            "Intubação orotraqueal (IOT), 2 acessos calibrosos, cristaloide e Terlipressina EV em bolus antes da EDA de urgência",
+            "Jejum com 2 acessos calibrosos, cristaloide e IBP EV (40 mg bolus único), postergando a IOT para depois da EDA"
           ],
-          why:"Protocolo ABCDE precede a EDA: proteger via aérea (Glasgow 8 + risco de broncoaspiração), 2 acessos calibrosos, cristaloide + sangue, e IBP EV (80 mg ataque + 8 mg/h infusão contínua)."
+          why:"Correta: o ABCDE sempre precede a EDA — Glasgow 8 + hematêmese maciça exigem IOT imediata contra broncoaspiração, 2 acessos calibrosos, cristaloide/hemotransfusão e IBP EV em dose plena (80 mg ataque + 8 mg/h em bomba). Erros das incorretas: realizar EDA antes de proteger via aérea e estabilizar é conduta proibida e IBP na urgência é EV, não VO; Terlipressina é para HDA varicosa (cirrose), não DUP por AINEs; e postergar IOT em Glasgow 8 com hematêmese causa broncoaspiração, além de o esquema de IBP ser 80 mg + 8 mg/h."
         },
         {
           q:"Quais são os dois sítios anatômicos típicos e suas respectivas artérias no sangramento grave por DUP?",
           a:"Parede posterior do duodeno (artéria gastroduodenal) e fundo gástrico (artéria gástrica esquerda)",
           opts:[
             "Parede posterior do duodeno (artéria gastroduodenal) e fundo gástrico (artéria gástrica esquerda)",
-            "Terço proximal do esôfago (artéria subclávia) e cólon direito (artéria mesentérica inferior)",
-            "Junção esofagogástrica (veia ázigos) e reto (artéria ilíaca interna)",
-            "Íleo terminal (artéria ileocólica) e ceco (artéria esplênica)"
+            "Parede anterior do duodeno (artéria mesentérica superior) e antro gástrico (artéria esplênica)",
+            "Parede posterior do duodeno (artéria hepática própria) e piloro (artéria gastroepiploica direita)",
+            "Segunda porção do duodeno (artéria cólica média) e cárdia (artéria frênica inferior esquerda)"
           ],
-          why:"Na DUP, úlceras da parede posterior do duodeno erosam a artéria gastroduodenal, e úlceras do fundo/pequena curvatura gástrica relacionam-se à artéria gástrica esquerda."
+          why:"Correta: úlceras da parede posterior do bulbo duodenal erosam a artéria gastroduodenal, e úlceras do fundo/pequena curvatura gástrica erosam a artéria gástrica esquerda. Erros das incorretas: úlceras da parede anterior do duodeno tendem a perfurar livremente (e não erosam a mesentérica superior); a artéria posterior ao bulbo duodenal é a gastroduodenal (não hepática própria); e a artéria cólica média irriga o cólon transverso, não o duodeno."
         }
       ]
     },
@@ -852,14 +853,14 @@ const DATA = {
       qs:[
         {
           q:"Assinale a correlação CORRETA entre classificação de Forrest e conduta:",
-          a:"Casos A (IA) e B (IIA) exigem hemostasia endoscópica obrigatória + internação ≥ 72h; Caso C (IIB) mantém internado em observação sem intervenção; Caso D (IIC) permite alta se estável",
+          a:"Casos A (IA) e B (IIA): hemostasia endoscópica + internação ≥ 72h; Caso C (IIB): internado sem intervenção; Caso D (IIC): alta se estável",
           opts:[
-            "Casos A (IA) e B (IIA) exigem hemostasia endoscópica obrigatória + internação ≥ 72h; Caso C (IIB) mantém internado em observação sem intervenção; Caso D (IIC) permite alta se estável",
-            "Apenas o Caso A (IA) precisa de hemostasia endoscópica; os demais recebem alta imediata",
-            "Casos B (IIA) e C (IIB) são classificados como baixo risco e dispensam internação",
-            "Caso D (IIC) exige cirurgia de urgência com gastrectomia por risco >90%"
+            "Casos A (IA) e B (IIA): hemostasia endoscópica + internação ≥ 72h; Caso C (IIB): internado sem intervenção; Caso D (IIC): alta se estável",
+            "Apenas Caso A (IA): hemostasia endoscópica + internação ≥ 72h; Casos B (IIA) e C (IIB): observação 24h; Caso D (IIC): alta imediata",
+            "Casos A (IA), B (IIA) e C (IIB): hemostasia endoscópica obrigatória + UTI; Caso D (IIC): manter internado ≥ 72h sem intervenção",
+            "Caso A (IB): cirurgia de urgência; Caso B (IIA): alta com IBP oral; Caso C (IIB): hemostasia obrigatória; Caso D (III): alta se estável"
           ],
-          why:"Forrest IA (jato), IB (babante) e IIA (vaso visível) têm risco >90% de ressangramento → hemostasia endoscópica obrigatória + internação ≥ 72h. IIB (coágulo aderido) tem risco intermediário → manter internado em observação. IIC (hematina) e III (base limpa) → sem intervenção e alta se estável."
+          why:"Correta: Forrest IA (jato), IB (babante) e IIA (vaso visível) têm risco >90% de ressangramento → hemostasia endoscópica obrigatória + internação ≥ 72h; IIB (coágulo aderido) fica internado em observação sem intervenção; IIC (hematina) e III (base limpa) permitem alta se estáveis. Erros das incorretas: IIA (vaso visível) exige hemostasia obrigatória (não apenas observação); IIB não tem indicação obrigatória de hemostasia e IIC não precisa de internação ≥ 72h; e sangramento em jato é IA (não IB), não vai direto para cirurgia, e hematina é IIC (não III)."
         }
       ]
     },
@@ -870,14 +871,14 @@ const DATA = {
       qs:[
         {
           q:"Qual condição apresenta aspecto endoscópico de 'estômago em melancia' e qual tratamento endoscópico é usado especificamente para varizes de FUNDO GÁSTRICO?",
-          a:"GAVE (Ectasia Vascular Antral Gástrica); injeção de cianoacrilato (cola hemostática)",
+          a:"GAVE (Ectasia Vascular Antral Gástrica); injeção endoscópica de cianoacrilato",
           opts:[
-            "GAVE (Ectasia Vascular Antral Gástrica); injeção de cianoacrilato (cola hemostática)",
-            "Lesão de Dieulafoy; ligadura elástica isolada",
-            "Síndrome de Mallory-Weiss; balão de Sengstaken-Blakemore por 72 horas",
-            "Síndrome de Zollinger-Ellison; injeção de adrenalina isolada"
+            "GAVE (Ectasia Vascular Antral Gástrica); injeção endoscópica de cianoacrilato",
+            "Lesão de Dieulafoy (artéria submucosa); ligadura elástica endoscópica isolada",
+            "Síndrome de Mallory-Weiss (laceração EG); escleroterapia com adrenalina diluída",
+            "Síndrome de Zollinger-Ellison (gastrinoma); coagulação térmica com plasma de argônio"
           ],
-          why:"GAVE tem aspecto clássico de 'estômago em melancia'. Para varizes de fundo gástrico, a curvatura anatômica impede ligadura elástica eficaz, usando-se injeção de cianoacrilato (adesivo tecidual hemostático)."
+          why:"Correta: GAVE gera estrias vasculares antrais com aspecto de 'estômago em melancia', e varizes de fundo gástrico exigem injeção de cianoacrilato (cola hemostática) porque a curvatura impede ligadura elástica eficaz. Erros das incorretas: Lesão de Dieulafoy é artéria submucosa calibrosa aberrante sem aspecto de melancia e ligadura elástica é para varizes esofágicas (não fundo gástrico); Mallory-Weiss é laceração longitudinal na junção EG pós-vômitos e adrenalina não trata varizes fúndicas; Zollinger-Ellison causa úlceras múltiplas/refratárias por gastrinoma, não estômago em melancia."
         }
       ]
     },
@@ -910,22 +911,22 @@ const DATA = {
           a:"Hemorragia Digestiva Alta (HDA) maciça com trânsito acelerado pelo efeito catártico do sangue",
           opts:[
             "Hemorragia Digestiva Alta (HDA) maciça com trânsito acelerado pelo efeito catártico do sangue",
-            "Fissura anal simples sem necessidade de investigação alta",
-            "Divertículo de Meckel (principal causa em idosos com choque)",
-            "Exclusivamente doença hemorroidária interna"
+            "Diverticulite aguda complicada com indicação de colonoscopia imediata para controle do foco",
+            "Divertículo de Meckel sangrante, principal causa de enterorragia com choque em pacientes idosos",
+            "Angiodisplasia de cólon esquerdo, que sempre evolui com instabilidade hemodinâmica antes da HDA"
           ],
-          why:"Pegadinha clássica de prova: HDA muito volumosa acelera o peristaltismo (efeito catártico) e sai como sangue vivo no reto sem tempo de virar melena. Choque + sangue vivo retal obriga a suspeitar de HDA maciça."
+          why:"Correta: enterorragia com choque hemodinâmico exige descartar HDA maciça primeiro, pois grande volume sanguíneo acelera o peristaltismo (efeito catártico) e sai vermelho vivo sem virar melena. Erros das incorretas: diverticulite aguda é contraindicação absoluta à colonoscopia (risco de perfuração) e geralmente não causa choque hemorrágico maciço; Divertículo de Meckel é causa clássica em crianças/jovens (não idosos); e angiodisplasia é a 2ª causa de HDB (mais no cólon direito, sangramento venoso/capilar geralmente menos maciço que diverticulose ou HDA)."
         },
         {
           q:"Afastada HDA, o paciente estabiliza e investiga-se HDB. Se a colonoscopia for inconclusiva por excesso de sangue/resíduos, qual exame tem MAIOR SENSIBILIDADE e qual permite LOCALIZAÇÃO EXATA + EMBOLIZAÇÃO?",
-          a:"Maior sensibilidade: Cintilografia com hemácias marcadas; Localização exata + embolização: Arteriografia mesentérica",
+          a:"Maior sensibilidade: Cintilografia com hemácias marcadas; Localização + embolização: Arteriografia mesentérica",
           opts:[
-            "Maior sensibilidade: Cintilografia com hemácias marcadas; Localização exata + embolização: Arteriografia mesentérica",
-            "Maior sensibilidade: Angio-TC; Localização exata + embolização: Cintilografia",
-            "Maior sensibilidade: Arteriografia; Localização exata + embolização: Angio-TC",
-            "Maior sensibilidade: Colonoscopia sem preparo; Localização exata + embolização: IBP EV"
+            "Maior sensibilidade: Cintilografia com hemácias marcadas; Localização + embolização: Arteriografia mesentérica",
+            "Maior sensibilidade: Angio-TC abdominal contrastada; Localização + embolização: Cintilografia com hemácias",
+            "Maior sensibilidade: Arteriografia mesentérica seletiva; Localização + embolização: Angio-TC abdominal contrastada",
+            "Maior sensibilidade: Colonoscopia repetida sem preparo; Localização + embolização: Cintilografia com hemácias"
           ],
-          why:"Cintilografia tem a maior sensibilidade (detecta sangramentos lentos, mas não localiza com precisão nem trata); Angio-TC é rápida e vê blush (não trata); Arteriografia localiza exatamente o vaso e emboliza na hora."
+          why:"Correta: a Cintilografia com hemácias marcadas detecta sangramentos lentos (maior sensibilidade, porém baixa precisão anatômica e não trata), enquanto a Arteriografia mesentérica localiza exatamente o vaso e permite embolização terapêutica. Erros das incorretas: a Angio-TC é rápida e mostra blush arterial, mas é menos sensível que a cintilografia e não trata; a Arteriografia exige débito maior (menor sensibilidade) e a Angio-TC é apenas diagnóstica; e colonoscopia sem preparo piora a visibilidade enquanto a cintilografia não realiza embolização."
         }
       ]
     },
@@ -936,14 +937,14 @@ const DATA = {
       qs:[
         {
           q:"Qual afirmação está CORRETA sobre classificação das hérnias e diástase dos retos?",
-          a:"A hérnia paraestomal diferencia-se da incisional porque o orifício foi criado intencionalmente para o estoma; já a diástase dos retos não é hérnia, não encarcera e tem correção estética",
+          a:"A hérnia paraestomal difere da incisional pelo orifício criado intencionalmente; a diástase dos retos não é hérnia e não encarcera",
           opts:[
-            "A hérnia paraestomal diferencia-se da incisional porque o orifício foi criado intencionalmente para o estoma; já a diástase dos retos não é hérnia, não encarcera e tem correção estética",
-            "A diástase dos músculos retos abdominais é uma hérnia epigástrica com alto risco de estrangulamento",
-            "A hérnia epigástrica localiza-se na borda lateral da bainha do músculo reto abdominal",
-            "Os três componentes obrigatórios de uma hérnia são: pele, fáscia superficial e músculo reto"
+            "A hérnia paraestomal difere da incisional pelo orifício criado intencionalmente; a diástase dos retos não é hérnia e não encarcera",
+            "A diástase dos retos constitui uma hérnia epigástrica de colo estreito com alto risco de encarceramento e indicação cirúrgica formal",
+            "A hérnia epigástrica ocorre na borda lateral da bainha do músculo reto abdominal, entre a linha semilunar e a crista ilíaca",
+            "Os três componentes obrigatórios de toda hérnia verdadeira são a pele íntegra, a fáscia superficial e o conteúdo visceral"
           ],
-          why:"Componentes da hérnia: orifício/colo, saco herniário (peritônio) e conteúdo. Epigástrica = linha média entre xifoide e umbigo (Spiegel = borda lateral da bainha do reto). Paraestomal = orifício intencional do estoma. Diástase = afastamento da linha alba, sem orifício, não é hérnia."
+          why:"Correta: a hérnia paraestomal surge em um orifício criado intencionalmente para o estoma (diferindo da incisional), e a diástase dos retos é mero afastamento da linha alba sem orifício herniário (não encarcera, correção estética). Erros das incorretas: diástase não é hérnia epigástrica nem tem risco de encarceramento; a borda lateral da bainha do reto corresponde à hérnia de Spiegel (a epigástrica fica na linha média entre xifoide e umbigo); e os 3 componentes obrigatórios são orifício/colo, saco herniário (peritônio) e conteúdo."
         }
       ]
     },
@@ -960,20 +961,20 @@ const DATA = {
             "Hérnia inguinal INDIRETA — localizada LATERAL aos vasos epigástricos inferiores",
             "Hérnia inguinal DIRETA — localizada MEDIAL aos vasos epigástricos inferiores",
             "Hérnia inguinal INDIRETA — localizada MEDIAL aos vasos epigástricos inferiores",
-            "Hérnia femoral — localizada acima do ligamento inguinal"
+            "Hérnia inguinal DIRETA — localizada LATERAL aos vasos epigástricos inferiores"
           ],
-          why:"Na manobra de Landivar: impulso na PONTA do dedo = hérnia INDIRETA (desce pelo canal inguinal, LATERAL aos vasos epigástricos); impulso na POLPA LATERAL do dedo = hérnia DIRETA (vem da parede posterior / Triângulo de Hesselbach, MEDIAL aos vasos)."
+          why:"Correta: na manobra de Landivar, impulso na PONTA do dedo indica hérnia INDIRETA (desce pelo anel inguinal interno, LATERAL aos vasos epigástricos inferiores). Erros das incorretas: hérnia DIRETA é realmente medial aos vasos (Triângulo de Hesselbach), mas atinge a POLPA LATERAL do dedo, não a ponta; a hérnia INDIRETA nunca é medial aos vasos epigástricos; e a hérnia DIRETA nunca é lateral aos vasos epigástricos."
         },
         {
           q:"Quais estruturas delimitam o Triângulo de Hesselbach (sítio da hérnia inguinal direta)?",
-          a:"Medial: borda lateral do músculo reto abdominal; Lateral: vasos epigástricos inferiores; Inferior: ligamento inguinal",
+          a:"Medial: borda lateral do reto abdominal; Lateral: vasos epigástricos inferiores; Inferior: ligamento inguinal",
           opts:[
-            "Medial: borda lateral do músculo reto abdominal; Lateral: vasos epigástricos inferiores; Inferior: ligamento inguinal",
-            "Medial: ligamento inguinal; Lateral: músculo grande dorsal; Inferior: crista ilíaca",
-            "Medial: vasos femorais; Lateral: ducto deferente; Inferior: linha semilunar",
-            "Medial: 12ª costela; Lateral: músculos paraespinhais; Inferior: músculo oblíquo interno"
+            "Medial: borda lateral do reto abdominal; Lateral: vasos epigástricos inferiores; Inferior: ligamento inguinal",
+            "Medial: vasos epigástricos inferiores; Lateral: borda lateral do reto abdominal; Inferior: ligamento de Cooper",
+            "Medial: ligamento inguinal; Lateral: músculo grande dorsal; Inferior: crista ilíaca e músculo oblíquo externo",
+            "Medial: borda medial do reto abdominal; Lateral: vasos femorais; Inferior: trato iliopúbico de Thompson"
           ],
-          why:"Triângulo de Hesselbach: borda lateral do reto (medial), vasos epigástricos inferiores (lateral) e ligamento inguinal (inferior). Os outros triângulos citados nos distratores são os lombares (Grynfeltt e Petit)."
+          why:"Correta: o Triângulo de Hesselbach é delimitado medialmente pela borda lateral do reto abdominal, lateralmente pelos vasos epigástricos inferiores e inferiormente pelo ligamento inguinal. Erros das incorretas: a segunda alternativa inverte os limites medial e lateral e troca o limite inferior pelo ligamento de Cooper; grande dorsal/crista ilíaca/oblíquo externo delimitam o trígono lombar inferior (Petit), não Hesselbach; e a quarta erra todos os limites (é a borda lateral do reto, vasos epigástricos inferiores e ligamento inguinal)."
         }
       ]
     },
@@ -988,10 +989,10 @@ const DATA = {
           opts:[
             "Nyhus Tipo 3C; indicação cirúrgica formal e imediata, mesmo assintomática",
             "Nyhus Tipo 3A; observação vigilante (watchful waiting) por ser assintomática",
-            "Nyhus Tipo II; uso contínuo de funda elástica como tratamento curativo",
-            "Nyhus Tipo 4C; aguardar surgimento de dor para indicar cirurgia"
+            "Nyhus Tipo 3B; correção eletiva adiada com uso de funda elástica até dor",
+            "Nyhus Tipo 4C; acompanhamento clínico ambulatorial com ultrassonografia anual"
           ],
-          why:"Hérnia femoral primária = Nyhus 3C (defeito da parede posterior). Por apresentar canal estreito/inelástico e o maior risco de encarceramento e estrangulamento, tem indicação cirúrgica obrigatória e imediata mesmo assintomática."
+          why:"Correta: abaulamento abaixo do ligamento inguinal e medial aos vasos femorais define hérnia femoral primária (Nyhus 3C), com indicação cirúrgica formal e imediata mesmo assintomática pelo altíssimo risco de estrangulamento. Erros das incorretas: Nyhus 3A é hérnia inguinal direta (e watchful waiting jamais se aplica à femoral); Nyhus 3B é indireta com dilatação/destruição da parede posterior (e funda elástica não é tratamento curativo); e Nyhus 4C é hérnia femoral RECIDIVADA (não primária) e nunca se acompanha clinicamente."
         }
       ]
     },
@@ -1002,25 +1003,25 @@ const DATA = {
       qs:[
         {
           q:"Assinale a conduta CORRETA para os três casos:",
-          a:"Criança: reparo SEM tela (não acompanha o estirão de crescimento); Bilateral e Recidiva pós-aberta: abordagem posterior laparoscópica (TAPP ou TEP)",
+          a:"Criança: reparo sem tela (crescimento); Bilateral e Recidiva pós-aberta: abordagem posterior laparoscópica (TAPP ou TEP)",
           opts:[
-            "Criança: reparo SEM tela (não acompanha o estirão de crescimento); Bilateral e Recidiva pós-aberta: abordagem posterior laparoscópica (TAPP ou TEP)",
-            "Criança: tela de polipropileno obrigatória; Bilateral: dois acessos abertos separados sempre preferíveis",
-            "Recidiva pós-Lichtenstein: obrigatoriamente reabrir pela mesma cicatriz anterior; Criança: TEP",
-            "Em todos os casos, o uso de tela é contraindicado pelo risco absoluto de rejeição"
+            "Criança: reparo sem tela (crescimento); Bilateral e Recidiva pós-aberta: abordagem posterior laparoscópica (TAPP ou TEP)",
+            "Criança: tela de polipropileno profilática; Bilateral e Recidiva pós-aberta: duas incisões anteriores tipo Lichtenstein",
+            "Criança: reparo laparoscópico TEP com tela; Bilateral: Lichtenstein bilateral; Recidiva pós-aberta: reabrir cicatriz anterior",
+            "Criança: reparo sem tela (crescimento); Bilateral: Lichtenstein aberto obrigatório; Recidiva pós-aberta: conduta expectante"
           ],
-          why:"Em crianças, tela é formalmente contraindicada pois a fibrose não acompanha o crescimento. Em hérnias bilaterais, recidivas após cirurgia aberta (plano anatômico virgem) e mulheres (cobre inguinal + femoral), a videolaparoscopia (TAPP ou TEP) é a escolha de destaque."
+          why:"Correta: em crianças, a tela é contraindicada pois a fibrose não acompanha o estirão de crescimento; em bilaterais e recidivas pós-cirurgia aberta, a via posterior laparoscópica (TAPP ou TEP) é de escolha (trata ambos os lados pelos mesmos portais e acessa plano virgem). Erros das incorretas: nunca se coloca tela em crianças; reabrir pela via anterior na recidiva pós-Lichtenstein enfrenta fibrose e maior risco de lesão nervosa/vascular; e recidiva pós-aberta tem indicação de correção por via posterior, não conduta expectante."
         },
         {
           q:"Qual a diferença técnica entre TAPP e TEP?",
-          a:"TAPP entra na cavidade peritoneal (pneumoperitônio) e abre o peritônio por dentro; TEP acessa diretamente o espaço pré-peritoneal sem entrar na cavidade livre",
+          a:"TAPP entra na cavidade peritoneal e abre o peritônio por dentro; TEP acessa o espaço pré-peritoneal sem entrar na cavidade livre",
           opts:[
-            "TAPP entra na cavidade peritoneal (pneumoperitônio) e abre o peritônio por dentro; TEP acessa diretamente o espaço pré-peritoneal sem entrar na cavidade livre",
-            "TAPP é uma técnica aberta anterior e TEP é uma técnica sem tela",
-            "TEP entra na cavidade peritoneal e TAPP é totalmente extraperitoneal",
-            "Ambas são técnicas abertas feitas sob anestesia local"
+            "TAPP entra na cavidade peritoneal e abre o peritônio por dentro; TEP acessa o espaço pré-peritoneal sem entrar na cavidade livre",
+            "TAPP acessa o espaço pré-peritoneal sem pneumoperitônio; TEP entra na cavidade peritoneal e fecha o peritônio ao final",
+            "TAPP é uma técnica aberta anterior com tela de polipropileno; TEP é uma técnica laparoscópica sem uso de tela protética",
+            "TAPP é indicada exclusivamente para crianças e mulheres; TEP é indicada exclusivamente para hérnias estranguladas perfuradas"
           ],
-          why:"TAPP = Transabdominal Pré-Peritoneal (entra na cavidade peritoneal). TEP = Totalmente Extraperitoneal (disseca o espaço pré-peritoneal sem entrar na cavidade peritoneal livre)."
+          why:"Correta: TAPP (Transabdominal Pré-Peritoneal) entra na cavidade peritoneal para abrir o peritônio e posicionar a tela; TEP (Totalmente Extraperitoneal) disseca diretamente o espaço pré-peritoneal sem violar a cavidade livre. Erros das incorretas: a segunda alternativa inverte exatamente as definições de TAPP e TEP; ambas são técnicas videolaparoscópicas COM tela (técnica aberta anterior com tela é Lichtenstein); e nenhuma das duas é usada em crianças ou em hérnias perfuradas contaminadas."
         }
       ]
     },
@@ -1031,14 +1032,14 @@ const DATA = {
       qs:[
         {
           q:"Por que a tentativa de redução manual está terminantemente contraindicada nesse paciente e o que fazer se a alça reduzir espontaneamente durante a raquianestesia?",
-          a:"Pelo risco de reduzir alça necrosada/perfurada para a cavidade livre causando peritonite e sepse; se houver redução inadvertida sob raqui, é obrigatório converter para laparotomia/laparoscopia para inspecionar as alças",
+          a:"Pelo risco de reduzir alça necrosada para a cavidade livre (peritonite/sepse); se reduzir sob raqui, fazer laparotomia ou laparoscopia para inspecionar as alças",
           opts:[
-            "Pelo risco de reduzir alça necrosada/perfurada para a cavidade livre causando peritonite e sepse; se houver redução inadvertida sob raqui, é obrigatório converter para laparotomia/laparoscopia para inspecionar as alças",
-            "Porque hérnias > 6h só podem ser operadas após 7 dias de antibiótico; se reduzir sob raqui, dá-se alta ao paciente",
-            "Porque a redução manual só é permitida após 24 horas; se reduzir sob raqui, basta colocar uma tela por via aberta",
-            "Porque o quadro caracteriza hérnia domiciliada crônica sem risco de necrose"
+            "Pelo risco de reduzir alça necrosada para a cavidade livre (peritonite/sepse); se reduzir sob raqui, fazer laparotomia ou laparoscopia para inspecionar as alças",
+            "Pelo risco de romper a tela pré-peritoneal no saco herniário; se reduzir sob raqui, concluir apenas a hernioplastia aberta com tela e dar alta em 24 horas",
+            "Porque a redução manual só é permitida após 12 horas de analgesia EV; se reduzir sob raqui, manter observação clínica por 48 horas sem invadir a cavidade",
+            "Pelo risco de lesar o funículo espermático durante a manobra de taxe; se reduzir sob raqui, converter para reparo eletivo ambulatorial após antibioticoterapia"
           ],
-          why:"Após 6 horas ou diante de dor intensa/hiperemia (estrangulamento), reduzir manualmente pode jogar conteúdo necrótico/fecal no peritônio livre (peritonite/sepse). Se reduzir inadvertidamente na indução anestésica, impõe-se laparotomia/laparoscopia para checar viabilidade intestinal e ressecar necrose (e sem usar tela se houver perfuração/contaminação)."
+          why:"Correta: com > 6 horas ou sinais de estrangulamento (dor intensa, hiperemia), a redução manual pode jogar alça necrosada/perfurada no peritônio livre causando peritonite e sepse; se houver redução inadvertida na raquianestesia, impõe-se laparotomia/laparoscopia para checar a viabilidade intestinal. Erros das incorretas: o risco não é ruptura de tela e nunca se encerra o procedimento sem inspecionar a alça reduzida; o limite da Regra das 6 Horas é 6h (não 12h) e observação clínica pode mascarar peritonite fecal; e jamais se adia para reparo ambulatorial diante de possível isquemia intestinal."
         }
       ]
     },
@@ -1049,14 +1050,14 @@ const DATA = {
       qs:[
         {
           q:"Assinale a associação CORRETA entre hérnia especial e sua definição:",
-          a:"Hérnia de Spiegel: interparietal na linha semilunar com fáscia superficial íntegra, exigindo Tomografia Computadorizada (TC) para diagnóstico definitivo",
+          a:"Hérnia de Spiegel: interparietal na linha semilunar com fáscia superficial íntegra, diagnosticada por Tomografia Computadorizada",
           opts:[
-            "Hérnia de Spiegel: interparietal na linha semilunar com fáscia superficial íntegra, exigindo Tomografia Computadorizada (TC) para diagnóstico definitivo",
-            "Hérnia de Garengeot: conteúdo do saco herniário é o divertículo de Meckel na região inguinal",
-            "Hérnia de Petit: hérnia lombar superior (trígono superior), enquanto Grynfeltt é a lombar inferior",
-            "Hérnia de Richter: sempre causa obstrução intestinal completa antes de qualquer sofrimento vascular"
+            "Hérnia de Spiegel: interparietal na linha semilunar com fáscia superficial íntegra, diagnosticada por Tomografia Computadorizada",
+            "Hérnia de Garengeot: conteúdo do saco herniário é o divertículo de Meckel encarcerado na região inguinal",
+            "Hérnia de Petit: hérnia lombar superior (trígono superior), enquanto a de Grynfeltt corresponde à lombar inferior",
+            "Hérnia de Richter: encarceramento circunferencial da alça causando obstrução intestinal completa antes de qualquer isquemia"
           ],
-          why:"Spiegel = linha semilunar, interparietal, diagnóstico por TC. Grynfeltt = lombar superior ('G' vem antes → em cima); Petit = lombar inferior ('P' embaixo). Littré = Meckel; Amyand = apêndice inguinal; Garengeot = apêndice femoral; Richter = borda antimesentérica (necrose sem obstrução completa)."
+          why:"Correta: a hérnia de Spiegel ocorre na linha semilunar, é interparietal (sob a fáscia superficial íntegra) e exige TC para diagnóstico definitivo. Erros das incorretas: Garengeot é apêndice cecal em hérnia FEMORAL (divertículo de Meckel é Littré, e apêndice na inguinal é Amyand); Petit é lombar INFERIOR e Grynfeltt é lombar SUPERIOR ('G' vem antes → em cima; 'P' → embaixo); e Richter pinça apenas a borda antimesentérica da alça, causando necrose/perfuração SEM obstrução intestinal completa."
         }
       ]
     },
@@ -1067,14 +1068,14 @@ const DATA = {
       qs:[
         {
           q:"Quais são os respectivos diagnósticos dos dois pacientes e o manejo inicial adequado?",
-          a:"1º: Seroma (complicação precoce mais frequente — conduta expectante na maioria, puncionar só se volumoso/sintomático); 2º: Inguinodinia (dor > 3 meses — analgésicos, moduladores neurais como tricíclicos/carbamazepina e bloqueios)",
+          a:"1º: Seroma (conduta expectante na maioria, puncionar só se volumoso/sintomático); 2º: Inguinodinia (analgésicos, moduladores neurais e bloqueios)",
           opts:[
-            "1º: Seroma (complicação precoce mais frequente — conduta expectante na maioria, puncionar só se volumoso/sintomático); 2º: Inguinodinia (dor > 3 meses — analgésicos, moduladores neurais como tricíclicos/carbamazepina e bloqueios)",
-            "1º: Infecção com biofilme — retirada imediata da tela; 2º: Recidiva precoce — reoperar imediatamente",
-            "1º: Hematoma estrangulado — laparotomia; 2º: Retenção urinária — sondagem vesical",
-            "1º: Hérnia de Spiegel; 2º: Diástase dos retos"
+            "1º: Seroma (conduta expectante na maioria, puncionar só se volumoso/sintomático); 2º: Inguinodinia (analgésicos, moduladores neurais e bloqueios)",
+            "1º: Infecção profunda com biofilme (retirada imediata da tela de polipropileno); 2º: Recidiva herniária precoce (reoperação imediata por via aberta)",
+            "1º: Hematoma escrotal expansivo (drenagem cirúrgica de urgência no bloco); 2º: Inguinodinia precoce (neurólise cirúrgica como primeira linha)",
+            "1º: Seroma infectado (antibioticoterapia EV + troca da tela no 10º dia); 2º: Orquite isquêmica crônica (orquiectomia eletiva por via inguinal)"
           ],
-          why:"Seroma é a complicação precoce mais frequente (regride espontaneamente na maioria; puncionar só se muito volumoso/sintomático). Inguinodinia é dor > 3 meses de caráter neuropático por lesão/aprisionamento dos nervos ílio-hipogástrico, ílio-inguinal ou ramo genital do genitofemoral — trata-se com moduladores neurais (tricíclicos, carbamazepina), bloqueios e neurólise apenas em refratários."
+          why:"Correta: abaulamento mole, indolor e afebril no 10º PO é Seroma (complicação precoce mais frequente; maioria regride espontaneamente, puncionando só se volumoso/sintomático), e dor neuropática > 3 meses é Inguinodinia (lesão/aprisionamento dos nervos ílio-hipogástrico, ílio-inguinal ou ramo genital do genitofemoral — tratada inicialmente com analgésicos, moduladores neurais como tricíclicos/carbamazepina e bloqueios). Erros das incorretas: sem febre/hiperemia não há infecção com biofilme nem seroma infectado (não se retira tela à toa); dor em queimação > 3 meses sem abaulamento típico é inguinodinia (não recidiva nem orquite isquêmica); e neurólise cirúrgica é reservada apenas a casos refratários, nunca primeira linha."
         }
       ]
     },
@@ -1135,20 +1136,20 @@ const DATA = {
       ]
     },
     {
-      id:"q24", topic:"cirrose", kind:"treino", title:"Fatores de Risco de Hérnia × Sinais de Cirrose",
+      id:"q24", topic:"hernias_ing", kind:"treino", title:"Fatores de Risco e Preparo Pré-Operatório na Hérnia Inguinal Direta",
       case:"Homem de 63 anos, tabagista pesado com DPOC (tosse crônica) e HPB, apresenta abaulamento redutível em região inguinal direita e pergunta por que precisa parar de fumar e tratar a tosse antes da cirurgia eletiva.",
       look:"Tabagismo degrada colágeno e piora cicatrização; tosse crônica/HPB/constipação elevam pressão intra-abdominal → risco de deiscência e recidiva!",
       qs:[
         {
           q:"Qual o papel do tabagismo e do aumento crônico da pressão intra-abdominal na fisiopatologia e no preparo cirúrgico da hérnia inguinal direta?",
-          a:"A nicotina degrada/altera o colágeno e compromete a cicatrização; tosse crônica, constipação e HPB elevam a pressão intra-abdominal, devendo ser controlados no pré-operatório eletivo para evitar deiscência e recidiva",
+          a:"A nicotina degrada o colágeno e prejudica a cicatrização; tosse crônica e HPB elevam a pressão intra-abdominal, aumentando deiscência e recidiva",
           opts:[
-            "A nicotina degrada/altera o colágeno e compromete a cicatrização; tosse crônica, constipação e HPB elevam a pressão intra-abdominal, devendo ser controlados no pré-operatório eletivo para evitar deiscência e recidiva",
-            "O tabagismo causa apenas hérnia indireta congênita em crianças e não interfere na cicatrização pós-operatória",
-            "A HPB e a constipação reduzem a pressão intra-abdominal, protegendo a parede posterior",
-            "Não há necessidade de preparo pré-operatório eletivo, pois a tela impede 100% das recidivas mesmo com tosse intensa"
+            "A nicotina degrada o colágeno e prejudica a cicatrização; tosse crônica e HPB elevam a pressão intra-abdominal, aumentando deiscência e recidiva",
+            "O tabagismo induz persistência do conduto peritoniovaginal na vida adulta; tosse crônica e HPB elevam apenas o risco de hérnia indireta congênita",
+            "A nicotina aumenta a fibrose protetora da parede posterior; apenas a HPB e a constipação precisam ser compensadas antes da cirurgia eletiva",
+            "Tosse crônica e HPB aumentam a pressão intra-abdominal, mas o uso de tela de polipropileno elimina totalmente o risco de recidiva sem preparo prévio"
           ],
-          why:"Envelhecimento e tabagismo degradam o colágeno; tosse crônica (DPOC), constipação, HPB, obesidade e ascite elevam a pressão intra-abdominal. Controlá-los antes da cirurgia eletiva previne deiscência e recidiva."
+          why:"Correta: o tabagismo degrada o colágeno e compromete a cicatrização, enquanto tosse crônica (DPOC), HPB e constipação elevam a pressão intra-abdominal — controlá-los no pré-operatório eletivo reduz deiscência e recidiva. Erros das incorretas: persistência do conduto peritoniovaginal é defeito congênito da hérnia INDIRETA (não causado pelo tabagismo); a nicotina degrada (não fortalece) o colágeno da fáscia transversal; e a tela reduz, mas nunca elimina 100% o risco de recidiva se o paciente mantiver esforços intensos e tabagismo."
         }
       ]
     }
